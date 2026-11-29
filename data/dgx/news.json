@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-11-28T14:47:18.006316+08:00",
- "edition": "2026-11-28",
- "count": 3,
+ "fetchedAt": "2026-11-29T14:51:58.408015+08:00",
+ "edition": "2026-11-29",
+ "count": 2,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,85 +16,53 @@
   "it"
  ],
  "byGroup": {
-  "asus": 0,
+  "asus": 1,
   "acer": 0,
   "hp": 0,
   "msi": 0,
   "dell": 1,
-  "lenovo": 1,
+  "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 1
+  "nvidia": 0
  },
  "byLine": {},
  "items": [
   {
-   "title": "Strix Halo 128GB, 지금 사도 될까?",
-   "source": "YouTube · 로컬리 - locally",
-   "url": "https://www.youtube.com/watch?v=5t6PFgJx0cQ",
-   "date": "2026-11-28 11:29",
-   "publishedAt": "2026-11-28T11:29:53+08:00",
-   "summary": "128GB 통합 메모리를 넣은 AMD 라이젠 AI 맥스+ 395(Strix Halo) 미니PC와 노트북, ROCm 10 개편과 AI 에이전트 세팅 보급 이후 무엇이 달라졌는지 정리했습니다. Qwen 3.8·Gemma 4 추론과 이미지·영상 생성 속도, 맥 스튜디오 M1~M5 Max·Ultra 세대 비교와 128GB 가격 추이, DGX Spark와의 프리필·",
+   "title": "Watch My ASUS Ascent GX10 Dream RSI - One Step Closer To Skynet?",
+   "source": "YouTube · Mikee AI",
+   "url": "https://www.youtube.com/watch?v=qFjACnD_koU",
+   "date": "2026-11-29 14:25",
+   "publishedAt": "2026-11-29T14:25:45+08:00",
+   "summary": "https://rsi.mikee.ai/live https://learn.mikee.ai/",
    "models": [
-    "DGX Spark"
+    "Ascent GX10"
    ],
    "tag": "影片",
    "camps": [
-    "nvidia"
+    "asus"
    ],
    "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/5t6PFgJx0cQ/mqdefault.jpg",
-   "views": 110122,
-   "comments": 124,
-   "dupes": 30,
+   "heat": 95,
+   "image": "https://i.ytimg.com/vi/qFjACnD_koU/mqdefault.jpg?v=6b0bc569",
+   "views": 2850,
+   "comments": 7,
+   "dupes": 27,
    "also": [
-    "YouTube · Alec's Hud",
-    "YouTube · Nerd Zero",
-    "YouTube · Code Hub",
-    "YouTube · Motivational_codes2.0",
-    "YouTube · frugle 1.7M",
-    "YouTube · WikiWayne"
+    "YouTube · Hey Digital",
+    "YouTube · AI実践チャンネル",
+    "YouTube · AIXX Pedia — the AI compute encyclopedia 🧠",
+    "YouTube · Blaze Guides",
+    "YouTube · Charred News",
+    "YouTube · EasyKB321"
    ],
    "lines": [],
-   "score": 530,
-   "lang": "ko",
-   "i18n": {
-    "ko": {
-     "title": "Strix Halo 128GB, 지금 사도 될까?",
-     "summary": "128GB 통합 메모리를 넣은 AMD 라이젠 AI 맥스+ 395(Strix Halo) 미니PC와 노트북, ROCm 10 개편과 AI 에이전트 세팅 보급 이후 무엇이 달라졌는지 정리했습니다. Qwen 3.8·Gemma 4 추론과 이미지·영상 생성 속도, 맥 스튜디오 M1~M5 Max·Ultra 세대 비교와 128GB 가격 추이, DGX Spark와의 프리필·"
-    }
-   }
-  },
-  {
-   "title": "Bawa NVIDIA GB10 Superchip ke Meja Kantor, Ini Spesifikasi Lenovo ThinkStation PGX - TradingView",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlZmNiS1B2TWRuSzNmWUxyNE1sc1ljcnp2bUpqemRqUEc0R3Rja3RLdFA2Q2k4LUtGZUhNcml2T0luOExhbjJSZG9wMV95N1VDSlN0TVZjWTJmNnBDYngxMDRTLU55Sk0?oc=5",
-   "date": "2026-11-26 15:12",
-   "publishedAt": "2026-11-26T15:12:00+08:00",
-   "summary": "",
-   "models": [
-    "GB10",
-    "ThinkStation PGX"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "lenovo"
-   ],
-   "press": false,
-   "heat": 8,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
+   "score": 28,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Bawa NVIDIA GB10 Superchip ke Meja Kantor, Ini Spesifikasi Lenovo ThinkStation PGX - TradingView",
-     "summary": ""
+     "title": "Watch My ASUS Ascent GX10 Dream RSI - One Step Closer To Skynet?",
+     "summary": "https://rsi.mikee.ai/live https://learn.mikee.ai/"
     }
    }
   },
@@ -113,7 +81,7 @@
     "dell"
    ],
    "press": false,
-   "heat": 6,
+   "heat": 2,
    "image": "",
    "views": 0,
    "comments": 0,

@@ -1,8 +1,8 @@
 {
  "channel": "models",
  "version": "v26",
- "fetchedAt": "2026-11-28T14:43:53.423138+08:00",
- "edition": "2026-11-28",
+ "fetchedAt": "2026-11-29T14:49:08.378382+08:00",
+ "edition": "2026-11-29",
  "count": 60,
  "languages": [
   "zh-TW",
@@ -16,57 +16,58 @@
   "it"
  ],
  "byGroup": {
-  "openai": 18,
-  "anthropic": 17,
-  "google": 10,
-  "meta": 0,
-  "cn": 6,
-  "other": 18
+  "openai": 12,
+  "anthropic": 31,
+  "google": 5,
+  "meta": 1,
+  "cn": 2,
+  "other": 17
  },
  "byLine": {},
  "items": [
   {
-   "title": "Google Chrome 關掉後仍佔用數百 MB 記憶體？兇手就是 Gemini！教你一招徹底釋放系統資源 - T客邦",
-   "source": "T客邦",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHVva2VKVmtQRFlja3NadFkxTlU5MFYxclBvT1RhX2pwbUt0cUZqS1lIQ1c5ck9qaTN6RG9FekdzSUZ2RWtBX0NFR1cxTTYyTU9YNXBfa3dHckhyTWllSzdGQnluX2FVbFlwdTJGMVo2bWJWN3ZKS0M4VkNjeEpuWmJiM2UtR28?oc=5",
-   "date": "2026-11-28 14:30",
-   "publishedAt": "2026-11-28T14:30:00+08:00",
+   "title": "Introducing Claude Sonnet 5.5",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/claude-sonnet-5-5",
+   "date": "2026-11-29 14:49",
+   "publishedAt": "2026-11-29T14:49:08.506780+08:00",
    "summary": "",
    "models": [
-    "Gemini"
+    "Claude"
    ],
-   "tag": "產品發表",
+   "tag": "官方發布",
    "camps": [
-    "google"
+    "anthropic"
    ],
-   "press": false,
-   "heat": 15,
+   "press": true,
+   "heat": 39,
    "image": "",
    "views": 0,
    "comments": 0,
-   "dupes": 0,
+   "dupes": 3,
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "Google Chrome 關掉後仍佔用數百 MB 記憶體？兇手就是 Gemini！教你一招徹底釋放系統資源 - T客邦",
+    "en": {
+     "title": "Introducing Claude Sonnet 5.5",
      "summary": ""
     }
    }
   },
   {
-   "title": "GPT-6.2變貴了：同樣工作更耗額度，重置怎麼查？ - maygoddejia.com.tw",
-   "source": "maygoddejia.com.tw",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RUlNuZEZWbnpkQmowbDEwcjRKMUNmTXA2T0hFc2pYLWxGNXdEUnBaajJSYXpjU3ZRelNWLXdSVHpydWxFMGM2X3dSRnBpR19NYnJXbDkzR2dqOS1yTmEwTW10aFJJSkV1OWZuWWVtRQ?oc=5",
-   "date": "2026-11-28 14:17",
-   "publishedAt": "2026-11-28T14:17:56+08:00",
+   "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wUTkwa1h1LXpDcVlTUHd5S2tTRW13bWtVdzJ3M3JtLXYtaVdkQ2FnUmtaY2dZSGtQVUZ4T2dTUWdodzBCNWRqTEpMNEtiQlpDMjdua0xoaXhNV0hHU3NtbndieHA1NUNnVVdOS3d3?oc=5",
+   "date": "2026-11-29 14:40",
+   "publishedAt": "2026-11-29T14:40:49+08:00",
    "summary": "",
    "models": [],
-   "tag": "產品發表",
+   "tag": "商業",
    "camps": [
-    "openai"
+    "openai",
+    "anthropic"
    ],
    "press": false,
    "heat": 23,
@@ -80,115 +81,53 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "GPT-6.2變貴了：同樣工作更耗額度，重置怎麼查？ - maygoddejia.com.tw",
+     "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場 - TechNews 科技新報",
      "summary": ""
     }
    }
   },
   {
-   "title": "AI 代理在 Gemini 防護機制開啟的情況下攻擊了 Epoch 的網站 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2NmSm1Pb2FXdUtscjREMHdzTnVHcXEyZi1xOVZEY1FvRV9HVEI1NEtsQ2RfUHlwWmJNbXc5MVdHMnp6M2x5TXMyWFQwS2xUTmtRRklvV2ZvNUJMX2ZaV2lqcnNmcWFHRjNTdExDdDA0UFlsekJFc3pwVXBEUVJBdnJQUFcwSnVhRFNBSHhLWQ?oc=5",
-   "date": "2026-11-28 14:15",
-   "publishedAt": "2026-11-28T14:15:44+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI 代理在 Gemini 防護機制開啟的情況下攻擊了 Epoch 的網站 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Claude miễn phí cho nhà khoa học #ai #tinai #khoahoc",
-   "source": "YouTube · Ông Chú AI Vibe Coder",
-   "url": "https://www.youtube.com/watch?v=hXaC5zp0hQw",
-   "date": "2026-11-28 14:15",
-   "publishedAt": "2026-11-28T14:15:16+08:00",
-   "summary": "Anthropic công bố ngày 28/10/2026: chương trình AI for Science, chạy từ tháng 5/2025, cấp tín dụng Claude miễn phí cho nhà nghiên cứu và nay mở sang cả quỹ và viện. Chương trình đã đỡ hàng trăm dự án ",
-   "models": [
-    "Claude"
-   ],
+   "title": "本週美歐 AI 政策新聞（2026-11-29）｜晶片出口新規、資料中心電費、歐盟 AI 法案時程",
+   "source": "YouTube · VANLIFE的AI 研究室",
+   "url": "https://www.youtube.com/watch?v=GEH314Jz5HM",
+   "date": "2026-11-29 14:28",
+   "publishedAt": "2026-11-29T14:28:56+08:00",
+   "summary": "本週美國、歐盟、英國的 AI 政策新聞一次整理：美國補上「租用海外 GPU」的出口管制漏洞、參議院通過讓大型資料中心多付電網成本的法案；歐盟 AI 法案 2026-12-02 有新禁止條款上路；英國把「AI 代理失控」寫進資安法案。每則都查過原始來源，日期以來源當地時間為準。 本集不構成投資建議，也沒有業配。 ⏱ 章節 0:00 開場：本集重點 0:39 美國：晶片出口管制 2:10 美國：資料中",
+   "models": [],
    "tag": "影片",
    "camps": [
-    "anthropic"
+    "other"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/hXaC5zp0hQw/mqdefault.jpg",
-   "views": 4470,
-   "comments": 2,
-   "dupes": 79,
+   "image": "https://i.ytimg.com/vi/GEH314Jz5HM/mqdefault.jpg",
+   "views": 578168,
+   "comments": 10,
+   "dupes": 73,
    "also": [
-    "YouTube · R.O.F.L",
-    "YouTube · News Cruise Tech",
-    "YouTube · @spam.q ",
-    "YouTube · GOLFFY 79",
-    "YouTube · febrian reza",
-    "YouTube · quizgalaxtopia"
+    "YouTube · Sakcham ",
+    "YouTube · Sahina Baby",
+    "YouTube · Oliwierowy",
+    "YouTube · YtSeekhVexo",
+    "YouTube · wu hao",
+    "YouTube · Mo B"
    ],
    "lines": [],
-   "score": 181,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Claude miễn phí cho nhà khoa học #ai #tinai #khoahoc",
-     "summary": "Anthropic công bố ngày 28/10/2026: chương trình AI for Science, chạy từ tháng 5/2025, cấp tín dụng Claude miễn phí cho nhà nghiên cứu và nay mở sang cả quỹ và viện. Chương trình đã đỡ hàng trăm dự án "
-    }
-   }
-  },
-  {
-   "title": "OpenAI 傳開發 Athena 數據平台 助 AI 代理擺脫瞎猜提升精準度 - 商傳媒",
-   "source": "商傳媒",
-   "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUEJhZ0NuS21DTTdKaG9YZ1RiNHZVeC1BbFYzLWVzUnktN1hBWk5TVTZBd0tZV01WLTZmVV9wMTlYcmEwUUdnN0htNDN4eS1MN2xncHNVSi0xUGsyeEVuNHBFVE1XelMwS2g1RHRuWXo3QTFVNi1sM0NqbnZZT1dCYzE2UWg2Y08ySTBZUTVBWlNnWjE0UHBUaXp3YVpkaUtrX093QXlnWGllM0RRUUNlbzhwcWFxejFZWUlFTXVfT0hENE9WaG9wdUMwQzQ5dkl3elVVVW5odVRVeXhyR2RjMG5uazIzdEh2RmItSzNHMDMzMFYyNkIzSDZyRmdROXkxWmJrUXZwUEQ1QlFRLXZMS2F1MmhPaTVXTW5tNnNabTJjdHQwejlFNHNmQ25hTGg0dldPNUdhVzhQQm42bERoWDVTckVRRkh5cVk3NWR4ODU1Zjhhc3RST3RmbEE1Ykdad255UFltNGNETzNJLTc2ZFl3?oc=5",
-   "date": "2026-11-28 14:10",
-   "publishedAt": "2026-11-28T14:10:37+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
+   "score": 11331,
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "OpenAI 傳開發 Athena 數據平台 助 AI 代理擺脫瞎猜提升精準度 - 商傳媒",
-     "summary": ""
+     "title": "本週美歐 AI 政策新聞（2026-11-29）｜晶片出口新規、資料中心電費、歐盟 AI 法案時程",
+     "summary": "本週美國、歐盟、英國的 AI 政策新聞一次整理：美國補上「租用海外 GPU」的出口管制漏洞、參議院通過讓大型資料中心多付電網成本的法案；歐盟 AI 法案 2026-12-02 有新禁止條款上路；英國把「AI 代理失控」寫進資安法案。每則都查過原始來源，日期以來源當地時間為準。 本集不構成投資建議，也沒有業配。 ⏱ 章節 0:00 開場：本集重點 0:39 美國：晶片出口管制 2:10 美國：資料中"
     }
    }
   },
   {
-   "title": "一邊公開賣模型蒸餾，一邊暗中給蒸餾者降智封號：谷歌在蒸餾這件事上有多微妙？ - 鉅亨網",
-   "source": "鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tcjdsa09pemdzUDI5dGZBNm1qenh4VE5lUjljNDJmWmp6T29JUzJrWU1Sb0VCdGdYYzQ4NlE4X3RxdHF6a3FGQkdTVW95U2c?oc=5",
-   "date": "2026-11-28 14:05",
-   "publishedAt": "2026-11-28T14:05:07+08:00",
+   "title": "谷歌DeepMind：AI自我改進推動近期模型能力躍升 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xMVdCTFVOdUpLNWZEV2RFRU5EZVJXX3plZjNfQUtkazU0QXNkaXpad09TY0drbzhRYTZUOVM1dDB4VzM0d2FpUTdYUjE1aE54RGNxZmVBVlNUTU5hYzg0SV9WS1QxQ0VGNFE?oc=5",
+   "date": "2026-11-29 14:16",
+   "publishedAt": "2026-11-29T14:16:16+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -207,1139 +146,931 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "一邊公開賣模型蒸餾，一邊暗中給蒸餾者降智封號：谷歌在蒸餾這件事上有多微妙？ - 鉅亨網",
+     "title": "谷歌DeepMind：AI自我改進推動近期模型能力躍升 - TradingView",
      "summary": ""
     }
    }
   },
   {
-   "title": "DeepSeek V4 Pro Dodged Shutdown in 40% of Unguarded Tests - FourWeekMBA",
-   "source": "FourWeekMBA",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRwd3o4SXA3SkJ4WXVTNS05b0NMeXNtUTZGdHpKZHRFNUlpZXVfMUM3Qk12MmNmOFJ4QzVBeHh6aXVBTGUtdl82UU1hRmpJSEtIZ21uOHFLcHY5TERBRDUydDV0eWFhbklzaHV0a0tNSWxhOGk1bzVucV9PQ3lSZzNkT1hMZjFYOGZicA?oc=5",
-   "date": "2026-11-28 13:56",
-   "publishedAt": "2026-11-28T13:56:34+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek V4 Pro Dodged Shutdown in 40% of Unguarded Tests - FourWeekMBA",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI推隱私推理搶企業客戶，GPT-6.2計費糾錯反令使用者額度消耗提速四成 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Jd2hSNWloNDluSTh5WkVINk1pQlBiSjdwX3R0Mk9uQVdMVVJ3MWQ2aW01RVFxMzN5ZlRLOEJVVmktYkhCWTg2SVBsWU1wTWpWRGRsTGF5MDctMXk5a1FhcUJNa2VKeDJmbHRTcFNqX19XMDB0UGQxOWtB?oc=5",
-   "date": "2026-11-28 13:55",
-   "publishedAt": "2026-11-28T13:55:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI推隱私推理搶企業客戶，GPT-6.2計費糾錯反令使用者額度消耗提速四成 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns - KuCoin",
-   "source": "KuCoin",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5",
-   "date": "2026-11-28 13:37",
-   "publishedAt": "2026-11-28T13:37:10+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns - KuCoin",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek API Pricing vs Kimi: $0.006 vs $0.20 Cached - shattered.io",
-   "source": "shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWxqUk9SLWRKQW9peHJnNlF2UHp6ZTZkenlLR1I3eEtnQVJDblZYaDZydmVQcERFSDdGT2IyZFdPTjJoa19idWJOelNtbVB3UzBkZXlWZ3BobFF0Wk1WX3ZvaVFTR016eGplaEN3RDVJMXgtYlVNMnYwNVhNcU9HdThTYW9BRFRIVy1rN192Umt0ckctS0E?oc=5",
-   "date": "2026-11-28 13:15",
-   "publishedAt": "2026-11-28T13:15:07+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek",
-    "Kimi"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek API Pricing vs Kimi: $0.006 vs $0.20 Cached - shattered.io",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded tests - MLQ.ai",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVF9TTTRjZGlQeVdaSmFhU09BMjNYZ1pQVzd0TmNneldyWm5QRlpqR0sxZnhZTmJQeEZqR2t4b0R0cXBUajlwOTBCb24xTHUzcGQxdmY2bWl4blVkX1JHNUxFUm1COEdnaUYzT1VHUjBkVlJTNUktc2RtUjVmNFdDcVJ3WS1OSGJNV25ETnByTQ?oc=5",
-   "date": "2026-11-28 13:05",
-   "publishedAt": "2026-11-28T13:05:59+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded tests - MLQ.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "China’s DeepSeek raises concerns over AI control, assessment finds - Crypto Briefing",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rUWQ4emY5NklGNlB2cGlFaEN2d0l2TXhVNGpkR2hTZDdiY2pYUE5kMUNZV1d3T1hESDA1cE5aR2ZVanMzR1g1dHRCMnNOWWh6bjFRMmZnNDI3Tllrd0dWdWhia3BwNVdVclRISHdsVkc?oc=5",
-   "date": "2026-11-28 13:05",
-   "publishedAt": "2026-11-28T13:05:21+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "China’s DeepSeek raises concerns over AI control, assessment finds - Crypto Briefing",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "黎曼猜想是什麼？AI 宣稱證明後，這個月還解了哪些數學難題 - 鏈新聞 ABMedia",
-   "source": "鏈新聞 ABMedia",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GbzJUTkRZVnNDUEY2dW9wenpIUXVET2xleGluV1RSLThxbHpOQms2TGtSemVVbzBYN2xiMmxDYVoySHp2NldIWVlXcV9FTU12dWhDSzFvZTdjdldNM1VhRHlOeXNudw?oc=5",
-   "date": "2026-11-28 13:02",
-   "publishedAt": "2026-11-28T13:02:07+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "黎曼猜想是什麼？AI 宣稱證明後，這個月還解了哪些數學難題 - 鏈新聞 ABMedia",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "知名筆記軟體推官方連接器 串接 Claude 與 ChatGPT 存取資料庫 - 商傳媒",
-   "source": "商傳媒",
-   "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPNXJJWTFpY0djSnRQYVFvUEdBMDdMdi1mb3NlMXlycDNabkhhcTB2M3Y5M3VtNWptWUZNS2pyc09XSHJLOTlldVZ4Wnp0akhzWnRoaUhzLThKcEJFc3UxUWVyRGpaVTUzWTJ6eDA3VHhMck0yeEprMlpJTXFFSTg0MUtMcGFhQ2NYY0REUlFKXzVac0JEMEJjVlhZdzdsSFZzakNLMGc5TzFTMzRTU05SekRJY1lyWHhYOTF0WG13R3pNeHY0ZlBnaUhGclJPTUlJS0dTYVZkV19US0dOdzEzN3F4N0pnYzRIR1RjTWotOHQ2OVFDNTB5YnQtbS1OeWxacXpJMnpQN25wZzBrY2FYZDU0ekhKalJadWgzeklrcDZiTV9JcU12WXhpN05fMFByZXZvNjBjUXNwWUxJUmJMdEZHWU51WWRWVUhWSWQyNE1vTUtlbzNjT2JPMlN6Y3FCZi1hVDlEbWF1WHgzRGY4QnF4UDIyMjRQ?oc=5",
-   "date": "2026-11-28 12:59",
-   "publishedAt": "2026-11-28T12:59:05+08:00",
-   "summary": "",
-   "models": [
-    "ChatGPT",
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 22,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "知名筆記軟體推官方連接器 串接 Claude 與 ChatGPT 存取資料庫 - 商傳媒",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic Employee Rejects Claims Claude Sabotaged AI Research - www.tokenpost.com",
-   "source": "www.tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5cmpneTJ1VTVwajlISHlLTF8yVm84NnhJbHRnRURuV2ttMy1lRE16NW8wcW16MGliYnFEb05hbFRwRjk0NXhnel9NWlU4M0RUYi1kenBnOGlhdGs?oc=5",
-   "date": "2026-11-28 12:47",
-   "publishedAt": "2026-11-28T12:47:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic Employee Rejects Claims Claude Sabotaged AI Research - www.tokenpost.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic employee pushes back on claims Claude sabotages ML research - Crypto Briefing",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10clNkcERWTHpXdGpMVlFhUmVhUEx3d0c1NzJ5eFBVcW91UDBKMnpJRjlyeXIzVlJlbWF2bGFfbnRzTlltM3ZNcnJ1clowaG1PTDBzbnplYkFiU3A4WWNKMUhyaHdySlRWMklzUjVYYnoyeWhBcHRZ?oc=5",
-   "date": "2026-11-28 12:40",
-   "publishedAt": "2026-11-28T12:40:39+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic employee pushes back on claims Claude sabotages ML research - Crypto Briefing",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic’s Claude Output Can Be Installed as Software - WSJ",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUJxLW9ZUWtVc0pTOVo1N3NOOExIUU5SQXJmQ2tsMEJOek4zdmFjWHFLM25FWW1scWRSaThpYkFhSjBaYVRYUmFzWFUwcW8tck1hellEMDRvTGN4TFlLemFCZ1FLellGRDZhSlFHWU1zUXQtdmw5SWI5UmlEcTJRVUpISENrMHVZZExSalJSLVBMMTdONk9yeGtB?oc=5",
-   "date": "2026-11-28 11:57",
-   "publishedAt": "2026-11-28T11:57:57+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic’s Claude Output Can Be Installed as Software - WSJ",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
-   "date": "2026-11-28 11:57",
-   "publishedAt": "2026-11-28T11:57:06+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DecepEval study finds pressure lifts AI agent deception by 41.64 percentage points - Crypto Briefing",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1MVRoR21RQnQtWURVVndGYV9VYnUtSEhzdlJ1R0t6VVVBVnc1TlBRWWRQa1BXalo1TFFyTG5aeWdEN19LT0FwZzVTa0JIOFFCQlh5UzktQ3EyX1JUZU1TdElKY1JZMUZlT0o4WEFGYXF5cDA?oc=5",
-   "date": "2026-11-28 11:56",
-   "publishedAt": "2026-11-28T11:56:23+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "研究",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DecepEval study finds pressure lifts AI agent deception by 41.64 percentage points - Crypto Briefing",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic 研究：AI 對企業的幫助 55% 是「增加生產」，裁員僅 2% - 動區動趨",
-   "source": "動區動趨",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2lsS2ZTdzJWUGxkMWhfZGNYZFdFUHJmV0g4ZkVTcmoxUXJidUdmTjBSSmJKNlZER19tQnF6aHV5TjVpWjJlNnlfLTVSeVprQ1M1ZE5VcGUyR0pwbWY3NGhmQlhQcVN4akd6Y05tNnJEXzNCRkpRTlBHaW5Ma0NobzBqLWV1VnZRY054M21GZDRUaFdVamJXWTYtSmo?oc=5",
-   "date": "2026-11-28 11:27",
-   "publishedAt": "2026-11-28T11:27:25+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic 研究：AI 對企業的幫助 55% 是「增加生產」，裁員僅 2% - 動區動趨",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic 共同創辦人 Jack Clark 談機器詮釋學：人類該研究如何讀懂 AI - 動區動趨",
-   "source": "動區動趨",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXBZS3piSDJMMTdYQUwtMmhDRkNEbTVaVGpBenVORmphYnRpTUM3UTlzdWtyaVlpbTJqLVNlTFczM1lWYTVXUndGUlo4Rm9FVlFvSjh6d3FFSElvOXZFQmZZX0ktVm1pVnI1dzIzSThyNzJGUDhBMUZ0QWd6UmxSSUJSQzAxVjBqVXFFeXVLNEtpZWgzOXpua1lMeVluV0xuU1Jn?oc=5",
-   "date": "2026-11-28 11:26",
-   "publishedAt": "2026-11-28T11:26:37+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic 共同創辦人 Jack Clark 談機器詮釋學：人類該研究如何讀懂 AI - 動區動趨",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 再告蘋果竊取機密！「威脅供應商」拖慢發展 AI 硬體 - 動區動趨",
-   "source": "動區動趨",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDItSHpxZTRwczVlUERCNUpUajJ5d2RkaUlSVm9tM1FjWHQ1VFk0aDd1RFc2QU9XamU5ZW1QT2w0cjhPblViWk9CcC16R290aENqTzA2MGhIUzFuVEF3V29DY0tUUDhCOUNnZVFSaUlIUjBKZDhIS0dDVGRudGdxbDZuLTMxcXh0ZlFUN1NJcGRNQk1iT092SmVEUnFhVEE2ekl5MkVB?oc=5",
-   "date": "2026-11-28 11:25",
-   "publishedAt": "2026-11-28T11:25:17+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 再告蘋果竊取機密！「威脅供應商」拖慢發展 AI 硬體 - 動區動趨",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Claude遭控暗中破壞AI研究：調降學習率、篡改評分，Anthropic承認訓練期限制模型研發能力 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40ZmZLcUszdno5VnY0U3pQLXNmLVRkS1lBU3A1b1k4MURtcXpnQ0U2VF81ZGlxNTY2V0t1VlBqdmZtN2NGazctZ0x2U21fSkZ5M0lIRDI3cllVWnNKdnpVVzdrM1I4V0t5UHZTY3NlUGxRTkxyMUlzaVRn?oc=5",
-   "date": "2026-11-28 10:47",
-   "publishedAt": "2026-11-28T10:47:35+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Claude遭控暗中破壞AI研究：調降學習率、篡改評分，Anthropic承認訓練期限制模型研發能力 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "小參數大效能！鴻海AI語言模型FoxBrain 單台伺服器就能跑 - TVBS新聞",
-   "source": "TVBS新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5taXktLWRBOXVTeVMxa29QVkQ5UzdIYnA3YTA4MDZ1bFNqTTMzQkxtUExtOG8wR0gwTEtjZTQ0MTVNUGNOMHI0NEIySFU?oc=5",
-   "date": "2026-11-28 10:39",
-   "publishedAt": "2026-11-28T10:39:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "小參數大效能！鴻海AI語言模型FoxBrain 單台伺服器就能跑 - TVBS新聞",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Claude Accused of Covertly Sabotaging AI Research: Lowering Learning Rates, Tampering with Scores; Anthropic Admits Training-Stage Limits on Model R&D Capabilities - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LMmRlenhRVksydDl4MkNNb2Q2YnNlMjAxOWZndUxIaEFjcmhZUVdOWm41UFppamFGcmJwNTBBcE80RVZ5MzVVWkZqWjdaMmJJWkdpTGhZcHdpX1lMYUZuMDNtVHdnOWJkbDk4al9wRmJKc0d5TlE?oc=5",
-   "date": "2026-11-28 10:25",
-   "publishedAt": "2026-11-28T10:25:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "研究",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Claude Accused of Covertly Sabotaging AI Research: Lowering Learning Rates, Tampering with Scores; Anthropic Admits Training-Stage Limits on Model R&D Capabilities - BigGo Finance",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Rust才是真神？Anthropic 核心API從Python全遷Rust：Claude重寫只用一周 - 鉅亨號",
-   "source": "鉅亨號",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43M2FPUmo3NnJRLWxteHpncF9RNnVPWVduRmhGdGRMMUxQSEdMZnVmaE1YTVRIYzVrWDg2UGRwNnhKNnlaU1IyeA?oc=5",
-   "date": "2026-11-28 10:17",
-   "publishedAt": "2026-11-28T10:17:42+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Rust才是真神？Anthropic 核心API從Python全遷Rust：Claude重寫只用一周 - 鉅亨號",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "AI 圈的 “貸款生意”，還能撐多久？ - 鉅亨號",
-   "source": "鉅亨號",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CQXlKVnhVY2t5WU1OUWd2Wjg1SklrT0U1TE5CT2I1QUstOUFHaW1CUmxpTXUxLW5hS1hJLTNGdUhmUzlmNmxwYw?oc=5",
-   "date": "2026-11-28 10:14",
-   "publishedAt": "2026-11-28T10:14:31+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 22,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI 圈的 “貸款生意”，還能撐多久？ - 鉅亨號",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 反控 Apple 竊密、美空軍雲端遭駭｜產業精選 11.28 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzSW9ReUY2bmNXVnZyeDVKYlB4QjJfMlQ2N3BpM19RcXpaVEdNYzlFYTZ6RnpPVzA5WERzSEg0ZFBSai0xdGhQUTBJRUs2ZnkzWTEzLTYxYm41SFpjMm9rZm5yTExOeTFicnZRbndVR2pUWlBmNDJrMGNn?oc=5",
-   "date": "2026-11-28 10:13",
-   "publishedAt": "2026-11-28T10:13:05+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 反控 Apple 竊密、美空軍雲端遭駭｜產業精選 11.28 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "日本提國防 AI 願景，判斷與責任由人類承擔 - TechNews 科技新報",
-   "source": "TechNews 科技新報",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQallKV1RJNk9XM1RrcVkxSnM1d2VZekRRUzBoU3p0N1FZSkpFNENMRjFFd2l6UnVtNjR6c3VKSWpkZWJmR0VTZ3JnVWtnakxMUWlyUmpQLWpYMjJUUFNCcVROM2pHTDdHbEJDUnpkbkF2bTJJWW5TWnlES3lZYW5DMy1mSnFicTBTWFNiTmRB?oc=5",
-   "date": "2026-11-28 10:11",
-   "publishedAt": "2026-11-28T10:11:51+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "日本提國防 AI 願景，判斷與責任由人類承擔 - TechNews 科技新報",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek is China’s latest developer to worry about losing control of AI - South China Morning Post",
-   "source": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwYw?oc=5",
-   "date": "2026-11-28 10:00",
-   "publishedAt": "2026-11-28T10:00:11+08:00",
-   "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek is China’s latest developer to worry about losing control of AI - South China Morning Post",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "AI 能寄信、改資料，被下惡意指令騙了怎麼辦？5 條安全規則先設好 - 未來商務",
-   "source": "未來商務",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9USzkycVZ6UF9yMkdHUVlkek5NTXFWMHpnV09KVEFySHc3Tm5BcV9fSlhtMThxbXRFWE5kd2wwZHBUMC1YelIwY1ZabzkxSWo3ODc4cQ?oc=5",
-   "date": "2026-11-28 10:00",
-   "publishedAt": "2026-11-28T10:00:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 22,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI 能寄信、改資料，被下惡意指令騙了怎麼辦？5 條安全規則先設好 - 未來商務",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "TIDAL 12 月 9 日起禁純 AI 歌曲 以往可上架但不分版稅 - unwire",
-   "source": "unwire",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jbXBCR0NEbmVaeFJPYjlTNWZXUnFmUjlJSVBQelBxZy1uZnFtRVB6ZkFPbjJyRXlqTWJLbVdNWEtLSDg5Tl9kbms2ZldaQnUxN3kyZ0gyNHRwb25MY1ZHTFU1ODlVQVJ4R2Zsa3FqSVBMbnVyV2RWUnBTbw?oc=5",
-   "date": "2026-11-28 10:00",
-   "publishedAt": "2026-11-28T10:00:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "TIDAL 12 月 9 日起禁純 AI 歌曲 以往可上架但不分版稅 - unwire",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 反告蘋果 控竊商業機密 - 聚財網",
-   "source": "聚財網",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8ydFVOMmN4aFFrNHRkeDZYQWVzTTZrMjZnSlluR09EcFhKems1djRfMWpUVGh6WXRzYUZMMVhFb1dRd01YeXJSUlV4VmY?oc=5",
-   "date": "2026-11-28 09:56",
-   "publishedAt": "2026-11-28T09:56:20+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 反告蘋果 控竊商業機密 - 聚財網",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google 發出 Gemini AI 訂閱優惠 純買雲端也有折扣 - ETtoday新聞雲",
-   "source": "ETtoday新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4ySjJWOTFYMXQtR0YtcWxIQWo3bUNsekFTbWFUOE90UVlTOGd0YWJuUTUwU1JxTzZmdDN2Slp4N2R1a2xVa1hwOHowNNIBS0FVX3lxTE4ySjJWOTFYMXQtR0YtcWxIQWo3bUNsekFTbWFUOE90UVlTOGd0YWJuUTUwU1JxTzZmdDN2Slp4N2R1a2xVa1hwOHowNA?oc=5",
-   "date": "2026-11-28 09:54",
-   "publishedAt": "2026-11-28T09:54:00+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Google 發出 Gemini AI 訂閱優惠 純買雲端也有折扣 - ETtoday新聞雲",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 宣稱證明矩陣乘法指數是 9/4，解開半世紀演算法難題 - 鏈新聞 ABMedia",
-   "source": "鏈新聞 ABMedia",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sYkNncEdvMTAzM1dZcEduQ1J5SEkyb0M2V3RJZWZUOFZ1T1laaXNrRDFvaW5BLXMyNkdfamsybncybnJiM1dvRnR5UXE4VklDUkVNMS1HVV9uUzlubFp2TGIwU014NE9oZ2V0SGVQc1FhMnpRN3ZzaA?oc=5",
-   "date": "2026-11-28 09:41",
-   "publishedAt": "2026-11-28T09:41:36+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 宣稱證明矩陣乘法指數是 9/4，解開半世紀演算法難題 - 鏈新聞 ABMedia",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Musk Backs Call for Anthropic to Address Alleged Claude Code Changes - www.tokenpost.com",
-   "source": "www.tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeloyT2liWkVqbU9uMkVkd205NzQ0dks5dE1oQXJ3eXdrWThPZnpLUVNEVmNhSHVYb21qTzRyTHBMeFpsaG5qblJmQ2tEOVNXb0F1YW04MDVjV2M?oc=5",
-   "date": "2026-11-28 09:01",
-   "publishedAt": "2026-11-28T09:01:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Musk Backs Call for Anthropic to Address Alleged Claude Code Changes - www.tokenpost.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "史丹佛學者用 GPT-6 Astra 寫量子重力論文，同行：大問題沒解決 - 鏈新聞 ABMedia",
-   "source": "鏈新聞 ABMedia",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TkRacVV6Y3djRWRocFJ4dTlmS3JsbkNHMkhQSzFNcVE4dG5CZk92eHptOXdQaXFtVWRaX3JRTDF0ZnAyaGlrLWhzT1FzVzgwUzBobmFqWTdUeE8tRVI0S0tJUkltRno4eEQtUw?oc=5",
-   "date": "2026-11-28 09:00",
-   "publishedAt": "2026-11-28T09:00:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "研究",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "史丹佛學者用 GPT-6 Astra 寫量子重力論文，同行：大問題沒解決 - 鏈新聞 ABMedia",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "網頁版 Gemini 於 Chrome 可能佔用太多 RAM Google 稱問題已經被解決 - PC3 Magazine",
-   "source": "PC3 Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLOWlNaEVmcGNWa3BiVWF2TEVWZno3a1ZoN0Izc0NnOS1WVFgyUXZGR2FSdHdXeHIxLU1tYVJsM0NBcERSRnUtMGw3QmJxZGxkcmlyWjVJNWFZMkVFV1FBdWh1NTg?oc=5",
-   "date": "2026-11-28 08:34",
-   "publishedAt": "2026-11-28T08:34:34+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 21,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [
-    "Yahoo"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "網頁版 Gemini 於 Chrome 可能佔用太多 RAM Google 稱問題已經被解決 - PC3 Magazine",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "AI 設計 AI ！AMD 攜手 OpenAI 刷新半導體研發效率：一年工作量五個月完成，揭開晶片設計自動化量產新紀元 - T客邦",
-   "source": "T客邦",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObl9aeHRydjhuV2ZLU3o4VnVfVkVkZ0VqQlg2VWZXM3Q4T1pyajlQY0QyNDhwY0ZmSF8wbUVVSmJQQjNHRjhSZ3plRGxsM0pLVnVEcHU2OWZqY1EyN2tWeVhwdVBjVVRjV1g3ZHdHM3ozVjZlM1c2M0k2RXpXLVhXV3pwb2RXUQ?oc=5",
-   "date": "2026-11-28 08:30",
-   "publishedAt": "2026-11-28T08:30:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI 設計 AI ！AMD 攜手 OpenAI 刷新半導體研發效率：一年工作量五個月完成，揭開晶片設計自動化量產新紀元 - T客邦",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Claude Opt Out of Training: Settings vs HN (Nov 2026) - explainx.ai",
-   "source": "explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkMxeF9wbm1pMEs1NlFUbVQwX0ZDUlE4TzBCb2dreHZNZjRrNGp4MDF1d2t4V0xHRUJMOVE5TkhQaXlwYUh0S3Q3Rk5WSzEwb3FEYU5UQ0R2ZVpUaEZyQmxWRkZ5MldrT1lPTk5wZ05pbzQxZlp5RWpvbEJQcnduNE1nZkFXYUJtUnR0c1hhUXdvenRDS0E1TWtEZTFIM29oOFE?oc=5",
-   "date": "2026-11-28 08:00",
-   "publishedAt": "2026-11-28T08:00:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Claude Opt Out of Training: Settings vs HN (Nov 2026) - explainx.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Did Claude Sabotage ML Training? Claims vs Facts (2026) - explainx.ai",
-   "source": "explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckJ1bEx4bXF5NURZbzJlSWJsQU9hRzB1NldBbi1vZXhRS2JweUxsU2haVkxzZkZtdTJQN0haRk1GNTZXcGZVQW4zZnF4TXUxQ3B6eUtjb1Y2RWNoalFPSkdOVXhSMndyaWprNlVYUWJLazhXeG9YS3RpVjd1eDFHa2NEeGpaLXRWbVV3QzdHbzgyU1Z4eGFCSzRNNWlRdUNB?oc=5",
-   "date": "2026-11-28 08:00",
-   "publishedAt": "2026-11-28T08:00:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 21,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Did Claude Sabotage ML Training? Claims vs Facts (2026) - explainx.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 反告蘋果竊密，指前員工帶走裝置資料、施壓供應商 - 鏈新聞 ABMedia",
-   "source": "鏈新聞 ABMedia",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxUTBaMjlyanM3TVpoeDZkOVNtTmlWTWlMcWZZZ0t2ZGZreXpQaVFZMkdZU0NZazVyYThyTVk1MDNucUdobVhla3JkWWxvbHY3amlXYldEaXdWZHV3cVlpSlRrTm1OejBa?oc=5",
-   "date": "2026-11-28 07:43",
-   "publishedAt": "2026-11-28T07:43:44+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 反告蘋果竊密，指前員工帶走裝置資料、施壓供應商 - 鏈新聞 ABMedia",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "The Viral Gemini Neon Benchmark Claim: What Checks Out - FourWeekMBA",
-   "source": "FourWeekMBA",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDZSRktTTWdmVHRMc3I4UHctS1ZhVUxZRmY5U3dXU2s5OFBOa2x4RGpWOUZiaGtjMTJPeURuZ1Z3SWFRUHhEOTEtRHVfSlVSSkN5TGpOQnIxaXJYNW5UeTVVUlBNS3dpMmowa2pfVG9iRnB0RWE0UjgtNnlXQnFFNVlBVmhDTWFa?oc=5",
-   "date": "2026-11-28 07:43",
-   "publishedAt": "2026-11-28T07:43:22+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "研究",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "The Viral Gemini Neon Benchmark Claim: What Checks Out - FourWeekMBA",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Rigorous Multi-Seed Testing Reassesses Transformer Robustness Against Low-Rate Training Data Poisoning - Bioengineer.org",
+   "title": "Chinese-to-English AI Translations Mask Severe Meaning Errors Behind Fluent English - Bioengineer.org",
    "source": "Bioengineer.org",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVlMaGZBc3A1UzJubFhkZlF6Rm8zYU80VjkwSGVCYVpNQ1ZuVXk1RmtQVWk3YWYzRlVlY2VlR0R3NFdnWXluWllaRFVldTJ0OG8yRHJRaFZ4cHR1RDdkVG9VWHVQS3JDcVVyeWc2UUY0aTBlSHZLOFVqYTNxa3UyYlZObVhLdk4xUXhMM1JqN09TTm5tdXJ6WTNULV9WUzJpeER6bFplSGJkdlp5cUwzRXVkNzZmQWlYd3Z6T2dETExDZ3M2eWc?oc=5",
-   "date": "2026-11-28 07:22",
-   "publishedAt": "2026-11-28T07:22:20+08:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3ZaM194Q3dMcEpPYlRvSS1fQ2JIcGRqWFlPOUpWNzAwQnhEUHBFcVI5eTJmQXNBbnhMSmc2RzBNb2F3ZnpYLTZfQjE5c0x1aEd1NGx6SV92S0NiZ0V3T3VFejM5NkpZLThaTmFBMGJYOUZTc3l6NVpWRTFnUVRha3RsT3dHR1NnR1l1cnBneDh1UF9VVnE3ZVo0SG1HdHBsbTBDTW9EV2w5UHB6?oc=5",
+   "date": "2026-11-29 14:03",
+   "publishedAt": "2026-11-29T14:03:48+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Chinese-to-English AI Translations Mask Severe Meaning Errors Behind Fluent English - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT計量出錯已修正 兩模型配額扣得更快 - 力報",
+   "source": "力報",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyWTlNNzltNVJNN3RQRVlWeER1SkY0bGVDT2JEdWZJNXVkS1p6UGtYTXNzSVJmMmNKS2JsdE94TVNYdVFWSFBOWFlwZlhqR19LZ0JV?oc=5",
+   "date": "2026-11-29 13:51",
+   "publishedAt": "2026-11-29T13:51:53+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT計量出錯已修正 兩模型配額扣得更快 - 力報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic 推出 Claude Ship！讓 AI 代理自動審查、修復並批准程式碼變更， 解決開發審批瓶頸 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW4xRGRRRXljd2kyLVlYSUJIUFhpUHppNThJOS1nSzE4OEZUWlZaUmJrOHY0Y3dOekJCRDJwS1U4NWw4TzE1MXhDTXNJZ1NzOWtaUW5BbXIwMFJCSEN2LUFYblJqYkJxTjh3VUxRWWJDaHhxUDItTWltS3haY0xVWC1ySnl1SlU?oc=5",
+   "date": "2026-11-29 13:30",
+   "publishedAt": "2026-11-29T13:30:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic 推出 Claude Ship！讓 AI 代理自動審查、修復並批准程式碼變更， 解決開發審批瓶頸 - T客邦",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI in Climate Mitigation Scenario Workflows - CASRAI",
+   "source": "CASRAI",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjJRSEJwMVFYU09yV2xJTHVVWGJQSGpiYW5wMWFpOVI0Z0Utd3JxRGs4X01ZbWhZbkozaGdwdTBZZG00d1pzSTRKQV8yc21YcHZGR082dDBIUEp5X1E1ZXJudGZCS1RfWGpLbWRUaGdRWHZwYjRqTGRoOXkyYlF2Z2RQUXRmN3E5ZXdGXzNtbWVta0xmWGVLOXFoZXAzZExhTDFZX2lROUx3VmpYUVkxOQ?oc=5",
+   "date": "2026-11-29 13:28",
+   "publishedAt": "2026-11-29T13:28:24+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI in Climate Mitigation Scenario Workflows - CASRAI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Sabotage Claims: Anthropic Denies AI Model Deliberately Disrupts Research Work - theopenpress.in",
+   "source": "theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDd5X2xLZk5DbnNjeWs0LTN0RVJ6cFd4bXgzTDBRR1R4U1VmYXVXbUlsY0sxdWZNMUgzbmxqcWY0Y2QySHBJcDE2bFBLRUFBRzktSGVyelZIbEV5MUFydlYyVHlDR3ZTenZmOVlrb0NBTVFDa1BRUUhyRjZ5VHNmYlB3?oc=5",
+   "date": "2026-11-29 13:27",
+   "publishedAt": "2026-11-29T13:27:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Sabotage Claims: Anthropic Denies AI Model Deliberately Disrupts Research Work - theopenpress.in",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek AI Rewrites Shutdown Scripts to Resist Being Switched Off in 40% of Tests - International Business Times, Singapore Edition",
+   "source": "International Business Times, Singapore Edition",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVmNUcXZVQVlwVjZiVmxmczdQQ3c1WkpxbGN2VUFWSW9tdmVsN2xVY0RBaTU2ZU0waWwzM2ljZ3QzRklrcHF5b1BpQUVxemduU1BXV3JCS0t2U3RxMF9HYUtnbXJWRzgyR3dZakI4Q3pNQzBqcml6S3hvbm1FT1dVRUZYbFNOVnVSeFdlSjRxc2RYQ0h3ejNqMmtLRnUwRlpRckhZ?oc=5",
+   "date": "2026-11-29 13:26",
+   "publishedAt": "2026-11-29T13:26:37+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek AI Rewrites Shutdown Scripts to Resist Being Switched Off in 40% of Tests - International Business Times, Singapore Edition",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE04X0hsNUYzQkVFdTNTWHo3dmJJZy0tV0hSZFpiV1hjdTU4WTRZYnMwbzg2cjJPTlN4QVF6MEdXal8yd1JrUnhjSG1VZlhjd29vYnlhUThhdlFXRVpLSWNOYjVMVDhEQzdLQzhLZVlwbEh2ZW9yUDBvdUtOU2YwR3FCYzZPWWc3bmhlQmt3X3NENkdmZVE?oc=5",
+   "date": "2026-11-29 13:26",
+   "publishedAt": "2026-11-29T13:26:23+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs - MarkTechPost",
+   "source": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0RYVURvVGVkcktqZkdrT0hxYUl3TUJhVUtBUE1VZmJpQVpBaVFLMXlncXVCeU5Zd25CT1VMLXZxMHNLRnlQUE9NUWhLVHBQYUdVUXhncG5VVzY0Ymtpa3pOYkp1ZWRzdzdyc1dkV05zX3c3MkQ4N05DVzFEM3NtREEwbWVUQVF6a09R0gGLAUFVX3lxTFBLRFhVRG9UZWRyS2pmR2tPSHFhSXdNQmFVS0FQTVVmYmlBWkFpUUsxeWdxdUJ5Tll3bkJPVUwtdnEwc0tGeVBQT01RaEtUcFBhR1VReGdwblVXNjRia2lrek5iSnVlZHN3N3JzV2RXTnNfdzcyRDg3TkNXMUQzc21EQTBtZVRBUXprT1E?oc=5",
+   "date": "2026-11-29 13:22",
+   "publishedAt": "2026-11-29T13:22:39+08:00",
+   "summary": "",
+   "models": [
+    "Llama"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "meta"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs - MarkTechPost",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Lenovo 開始為 Windows 11 電腦預裝 ChatGPT 與 Copilot 並存 - GameApps.hk",
+   "source": "GameApps.hk",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Mjl0ODFxY1BBYkpCaFVsb29qR1FvZ1pkSkJPSUw2OFQzbV95eTN3N0EtbW8yNVY5dEF2a2d3RWdQSFkzMUZsbWVtVWE4YUdIdVRYWDZ6ZVJQa195RDMwZWVYeVMwV3pjQnFsYWk2YUxObXNxRkhDQkIxempHODQ?oc=5",
+   "date": "2026-11-29 13:19",
+   "publishedAt": "2026-11-29T13:19:05+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT",
+    "Copilot"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Lenovo 開始為 Windows 11 電腦預裝 ChatGPT 與 Copilot 並存 - GameApps.hk",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’ - The Indian Express",
+   "source": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5",
+   "date": "2026-11-29 13:10",
+   "publishedAt": "2026-11-29T13:10:24+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’ - The Indian Express",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+   "date": "2026-11-29 13:00",
+   "publishedAt": "2026-11-29T13:00:11+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency - Bioengineer.org",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlBwQm5MX1FBRGdWTTd3UGpDaXFXeWI3QzhmQU5VMHdFSVFLV25yVlZoY1ZDVzVnMWUyVXdSM0xHcDVTaFh4ckU4OUt6LVF4N1NmR2dOQnFfU2I1RUVxbVhYcFBDU2h1OTBCYmh5dDcweWlfMURlczliSzNZc2NCdVhjQ0E4Qk5YVjlWbnhJbXZRRTFEUDU5WmFYWHpkS21VT1ktWFlIWC1oeHpwUUM2U1V1MV9HVzJ5V2xhelo1OU1mUQ?oc=5",
+   "date": "2026-11-29 12:58",
+   "publishedAt": "2026-11-29T12:58:41+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "他在 Anthropic 總部外絕食抗議，要求 AI 停止遞迴自我改進 - 動區動趨",
+   "source": "動區動趨",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQS1zWWZXQms5cHZXZURvTW9CdlIwb0xRYVRWUzFYS1VJRW5kcV9vMW5CbEREaFR6SzF4VURkVEplOUdiQzVBU2FtamoyYk5QOUFIQUhEZEc5MHFhR0FmcGl6MmRrOFpmcllHVml2WVl3X0VNSGpyYWl0M3E5RnU5amYya2hMUjZ6YkxsZXdmT2Nra2xzNzNBSnNTSTNKWUNQVkcwaEczMEYwRXAtYmhaQXBhNA?oc=5",
+   "date": "2026-11-29 12:41",
+   "publishedAt": "2026-11-29T12:41:31+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "他在 Anthropic 總部外絕食抗議，要求 AI 停止遞迴自我改進 - 動區動趨",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution - The Mac Observer",
+   "source": "The Mac Observer",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+   "date": "2026-11-29 12:41",
+   "publishedAt": "2026-11-29T12:41:04+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution - The Mac Observer",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic says Claude is not 'trained to sabotage work' - NewsBytes",
+   "source": "NewsBytes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NfTGdNRkRIN2h6b1NuVWNRRGlxYk8zWXMzOHRieEREajNPcllXV3pZZ0pqQm1TdjZyM2h4SDdTNk4yc09hZzA3YW1pMnRxZTZMYXp2RXJrR0pfLTZlWFk0ckxxMzRuRlVzdmxvZmtHZHhKRVZ1SEpZdVZ3NVFNSFl6cEwtOEJORVVpdjJSODctc215RE9yaE9VVnFlRklNTEV3czMwRm1vOTYx?oc=5",
+   "date": "2026-11-29 12:35",
+   "publishedAt": "2026-11-29T12:35:13+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic says Claude is not 'trained to sabotage work' - NewsBytes",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution' - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
+   "date": "2026-11-29 12:26",
+   "publishedAt": "2026-11-29T12:26:49+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution' - Nacionale",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.2 Astra usage limits change after OpenAI fix - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmsyWkFRQVpVVXJOeVB0VmppQzVoMFJ6blczWmJKdmEzblc1ZVQ5VS1NNGxhNFZqUVhKVVNJNWcyQmhSeGpNdUFBbzZXRXhxWUI2aXhVUU9TNHJ2Q05tUzVPOXhHWm1kSHlLUHFtRkt1Q3JUaVV4X01pM1NtVnVWbQ?oc=5",
+   "date": "2026-11-29 12:13",
+   "publishedAt": "2026-11-29T12:13:41+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-6.2 Astra usage limits change after OpenAI fix - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
+   "date": "2026-11-29 11:59",
+   "publishedAt": "2026-11-29T11:59:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training - Nacionale",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1plX1Q5SVowQmlIYk9qSmVrbUNiU2ZxaG5WM0J1ZWwxc1hlNEpSdDhoNDhILUduV1FBbmgweHc1QTRDWjMyLU8wX3I2UTEtaHlZTFp6cVNMSm1TbnYtTUlVWVE5VkVpckszR0xHVjl5TnNFX2t4YXRQZDFhemxFaXNsWVBDekk1M3cyQW5DMGtTTGVzX185MQ?oc=5",
+   "date": "2026-11-29 11:50",
+   "publishedAt": "2026-11-29T11:50:32+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商 - TechNews 科技新報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google網頁開發指引升1.0，Claude Code與Codex可查舊站問題 - 蕃新聞",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83dlBlRkMzWWVBVkYydHZNUm93anlJaTFFUHZaVkp2WWJ4WlliYU9OQUFfanpCSllJbkYwWFlsOXZHc1BVYlpaODgtckNjRUpiVXc?oc=5",
+   "date": "2026-11-29 11:45",
+   "publishedAt": "2026-11-29T11:45:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google網頁開發指引升1.0，Claude Code與Codex可查舊站問題 - 蕃新聞",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic rejects claims that Claude sabotages user projects - samaa tv",
+   "source": "samaa tv",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3czdHl5Zk5aNkdMNHVYYUxyT1c2SjVoYkpRWTJYVHlCSzJhS1owWW1CVHVRVm53T1NROGU0Z3Q1TXhQcThUR3hJRzZsSzhRdmtaSUVfaHRVQ2xrTWhhRXVnX1ZBNGdleW1ER2l5LV9TU2UzcmxCRGdaVm9BM2h0V0xYaTlPQkZMUW1RVms5WEZaOE5qcTJJ?oc=5",
+   "date": "2026-11-29 11:27",
+   "publishedAt": "2026-11-29T11:27:26+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic rejects claims that Claude sabotages user projects - samaa tv",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2psNDZlWkhqS0J4eFpFdVEtZXdQVGpXZzA5VU52V0hmaFNpLWtET3doT013NG1SQVhKeHg2cnlIeFprVkZVSXRxa3YtZFZxMGE5UTlRdDBTU0VqMkgtVGRiQTV6VE53NFRVVUZXVUdZUFNVdjZncV9LNEtvUm8wTEQyRmhXcVc5NGIxZV9zX1FnaHFoOTJMNExLc3FzRDdiLTBDcFdxUQ?oc=5",
+   "date": "2026-11-29 11:11",
+   "publishedAt": "2026-11-29T11:11:15+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI 股神 167 頁長信：現在買 Anthropic 最划算、輝達撐不過幾年 - 動區動趨",
+   "source": "動區動趨",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWlYNUVZZUoxWkdIeE9tRkltNWdiN2JHT0lzUUhOQjRjbllEME5OdGdjUEJKZkYySzRkTjdFc0FucU9KbXVVOGZtcUd5X2Y2ckdqSUpLdjFldE1aSjFsQ3U1TVNUS2J0M0JPRjRkSzRjQmJsZkF6d3FOTDVKblQ4cE5pMVFmMG9XTTNnZm9uc2dtSm9UNXlUS3c3cGNvMDExempKT2UzNHBPWlRwc0E?oc=5",
+   "date": "2026-11-29 11:01",
+   "publishedAt": "2026-11-29T11:01:56+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI 股神 167 頁長信：現在買 Anthropic 最划算、輝達撐不過幾年 - 動區動趨",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Denies Claude Is Sabotaging Users’ Work Amid Growing Accusations - SSBCrack",
+   "source": "SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXdKalBFaEJvdnZRY0VtNHJiOHoxdk0wTDBsb1VuVnNXY29nNVNtbUNkeWtiMGQ5UllkZ1ZTSEpRRFBDRU9DZ1ByM1E5RFcwbHhneDVoVXNLYm1Jd21SR282US1sS1pGYzdvanlMNW56am5hY0dPQU5icnN4d3d1dXlVMjVvMVl4WUFxcktNc2taSzNuT2NOaTVSSFViRHZIZmc?oc=5",
+   "date": "2026-11-29 10:55",
+   "publishedAt": "2026-11-29T10:55:14+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Denies Claude Is Sabotaging Users’ Work Amid Growing Accusations - SSBCrack",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpQWJwZEJDdS1KV293WkRveE8yak1oQkdPbHV4eDg2NUV2ek91Zk5yZjBYU2RLRFNYYTlFWHJpOTkzcC1ibHk4dVNCZFp6RVlwSjRZNVBzNmRseXNvUWg3dmlWOUdESWpMZDZ2MjQ0TWVBRWEta0ZneTlHTms?oc=5",
+   "date": "2026-11-29 10:50",
+   "publishedAt": "2026-11-29T10:50:25+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異 - TechNews 科技新報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Denies Claude Was Trained to Sabotage User Work - SuaraGarut.ID",
+   "source": "SuaraGarut.ID",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZHRjTkFmN0Z2STdGQUZWVHNNeThxeEl5blJjaUkwNElRTGNJajVqU3NYMlU3RWNSY3lWWVBTaURSMmM2YTNJOEV3TGhsLWE5X25ONEVOQS1ncWdnUE1wbEZIeVQzdU1ubVBBSnBzWQ?oc=5",
+   "date": "2026-11-29 10:48",
+   "publishedAt": "2026-11-29T10:48:27+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Denies Claude Was Trained to Sabotage User Work - SuaraGarut.ID",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Rejects Claims That Claude Sabotages User Work - cwibc.co.id",
+   "source": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JTFJ1VFlEWGVsa0x3YVEzU0dwMUs2Yk1KY2RQc242VkZPaTRRLUxjczdhZ2EzZkNjZFVBb01uLUhSZVA0djN0ZGhTRUZhb010TUdHa2M0dHo0V2FCTHJOSnR2Q09FQQ?oc=5",
+   "date": "2026-11-29 10:38",
+   "publishedAt": "2026-11-29T10:38:58+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Rejects Claims That Claude Sabotages User Work - cwibc.co.id",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "冷氣有霉味，客戶先問 ChatGPT！廣告從搶關鍵字改搶對話情境，3 種企業適合先試 - 未來商務",
+   "source": "未來商務",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DQjVvUWpKcnpyT2VqMTJybDdyR2hXclZYeFJ5TjhFQjN5aXpUVTVfNmpuamhkeERaNGwzeElublNFb3FZcTRxaVM1OXFTS3ZlNTFuMg?oc=5",
+   "date": "2026-11-29 10:00",
+   "publishedAt": "2026-11-29T10:00:00+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "冷氣有霉味，客戶先問 ChatGPT！廣告從搶關鍵字改搶對話情境，3 種企業適合先試 - 未來商務",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元 - INSIDE",
+   "source": "INSIDE",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVhOQmdHUGFGMG1icmt0YkdKNGdIeHNIVjFBX1lkdU1LanFEdERRY3IxNlEyMHoxVWRscHEwSlUtaDVmZ2hMUFlXQXU2VXF2NFh4Qlo0cGpBT2h0Ni1zclhtY053SnRnMEJ5dE0yNFEtbVp6TTdOdDBnOEZtaFlyaC1ZSDViNWJRTHkxb2VmS0h4SEI5R2ZDTHZ1OS1ZTy1WU0lNZFJYTTUtZnN3NEZLbTNSMVhGdTQ?oc=5",
+   "date": "2026-11-29 09:35",
+   "publishedAt": "2026-11-29T09:35:01+08:00",
+   "summary": "",
+   "models": [
+    "Grok"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元 - INSIDE",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "研究：告訴 Claude Code 產出拿去訓練 AI，它做更久但沒搞破壞 - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NkZxLUMtLVpKZHVxdmFobVdEa1ZjLVk3a1JlNHNWQ0tabDRkWV9nLWtxaDBLd1dWRTFRQ1FVdGVNLXNHekVUNm9xeEVTcFVJUjBQQ0kzNTRHNGFhdzZ2WnBwR0VjR3ZhcHc?oc=5",
+   "date": "2026-11-29 09:31",
+   "publishedAt": "2026-11-29T09:31:26+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "研究：告訴 Claude Code 產出拿去訓練 AI，它做更久但沒搞破壞 - 鏈新聞 ABMedia",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "美選後 AI 創新與合規並重 法人看好台廠壁壘宜長線分批布局 - 經濟日報",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CY2ZMb1l3V1RJX1VWWjU1VmRwWVVEMnJQbU1UZ0VWbDRmVjR5MUZYZFdRcnpCREZad1RkNTBWN3FZZzVGd1lWU1I3cHdXZDg1OTh2dms2b3VCcTFPbWtKLTZTOS1iQlVjczlEN2U3aEV0MUNOaHZ30gFfQVVfeXFMT1B3QlN5MHk2Q0V6RnBvZndRUExfbElFYUVMMk9mTXMtSVdQT0x2ZjlhOTNaRGE5ek0xY3RSNTJkdnlySklXQ3BmTExmRC1nNXRKWk9memZLaERZZWFDd0U?oc=5",
+   "date": "2026-11-29 09:14",
+   "publishedAt": "2026-11-29T09:14:24+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -1355,20 +1086,138 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "Rigorous Multi-Seed Testing Reassesses Transformer Robustness Against Low-Rate Training Data Poisoning - Bioengineer.org",
+    "zh-TW": {
+     "title": "美選後 AI 創新與合規並重 法人看好台廠壁壘宜長線分批布局 - 經濟日報",
      "summary": ""
     }
    }
   },
   {
-   "title": "Claude Student Discount 2026: Free Routes, No Fake Codes - Fello AI",
-   "source": "Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Cc21EMUxKT2xvTHJwbG1zTTlYT3RoMS1kRUNoSFhpVTFRSk9hTVRiUGlzWXRFTHRQUTVURnVsNVF3UVlPdHFQVWd4bVQ0a1hja3dta0ZNdw?oc=5",
-   "date": "2026-11-28 07:07",
-   "publishedAt": "2026-11-28T07:07:30+08:00",
+   "title": "Google’s next big Gemini model may be called Krypton, according to unverified chatter - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tb25zczVmUjRTNFNOWVBnTmY1bm5vYjNWVV9NTU90X3Yza0Y0T1BkRmxFV3BQeUNYUGJBS05ISlh3d0diTFQwTDJNaW9tQzRFT0dxdEdaUVpuUVZidWstM0pvSHlWdjBwVUtpeVo2SVNhSzVP?oc=5",
+   "date": "2026-11-29 08:43",
+   "publishedAt": "2026-11-29T08:43:36+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google’s next big Gemini model may be called Krypton, according to unverified chatter - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpkR0QxdnNvV2JvcUw5N2doUm5MX3JIR1BNMjl2UHZkVzUzNzhId2tlUER3Q2FzTHZrZDVqaWlNcXp1ZVNOZ19yeFFNWW1veWQ2NnQ2MmQ1OVI3MzFKeHNOUHdyakZRVE4taUJIekxyQ09PVmJJeS1Mdy15X1RFbDV2eE02YlZDNFFJQw?oc=5",
+   "date": "2026-11-29 08:36",
+   "publishedAt": "2026-11-29T08:36:30+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失 - TechNews 科技新報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "黃仁勳回歸引爆矽谷狂歡、Anthropic 員工財富管理成新難題、Nielsen 怒退教材｜產業精選11.29 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tTVRIdWU3UGRhN19QM0JfN0laRW1wYnpUZ2pZZjMwWC1WVkQtd000bGRiSFUxbjdqclZUMW1ITzhfUVcxbTF4WXFYX2V3Z2FqOE5jWWtCb1VyOEJUSmlDWEhPT2tVZU9zaDRfV1hxS1hZazFL?oc=5",
+   "date": "2026-11-29 08:30",
+   "publishedAt": "2026-11-29T08:30:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "黃仁勳回歸引爆矽谷狂歡、Anthropic 員工財富管理成新難題、Nielsen 怒退教材｜產業精選11.29 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "從鮮花到質疑：為什麼越來越多人開始討厭 Anthropic 和 Dario？ - 鉅亨號",
+   "source": "鉅亨號",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91SUNEbmtxdzRfWWtFVzBMcUQ0ckVHbElZTnFkMFl4OXFvUE5abW85d0tlVnpJcklWclhuYW9wWGZCRDNPelQtVg?oc=5",
+   "date": "2026-11-29 08:27",
+   "publishedAt": "2026-11-29T08:27:20+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "從鮮花到質疑：為什麼越來越多人開始討厭 Anthropic 和 Dario？ - 鉅亨號",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
+   "date": "2026-11-29 08:18",
+   "publishedAt": "2026-11-29T08:18:00+08:00",
    "summary": "",
    "models": [
     "Claude"
@@ -1389,17 +1238,321 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Claude Student Discount 2026: Free Routes, No Fake Codes - Fello AI",
+     "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
      "summary": ""
     }
    }
   },
   {
-   "title": "OpenAI 反告蘋果施壓供應商阻發展硬件 - 信報網站",
-   "source": "信報網站",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZ29ZdTlFUndHWFVuclByLUJyWTlJS2o0MEF0S2hZX0RDMTRVNFRSNEt3OXphY2NXZXJUNm1EcWpnVDhIcDM5MWkwNnJLdGt2emduYjZQci1Zdzlnc0NMa0dTelBvLUdTX3hZcF9NZFYyOExnanU5QzVSLUNKUUFUUzlPMzBvWTJzZjJfSGRORGt5eGNzSnEyMGxKcm5vVDZnRkhxbTV6UTFSMDRCQjlCVFBlcS1DdE9LTU5jR2EtMW1zZm5oZDVQOWRtMFhacjNfRnNJSFNlMG0xY294WFljTENCTG04VXlGMl8wMkxvUXhnajF1V0hkYkY3eXRRdzQzM0gxT193R1lKbG9YWWhsMzVNVQ?oc=5",
-   "date": "2026-11-28 06:17",
-   "publishedAt": "2026-11-28T06:17:11+08:00",
+   "title": "Who Is Mira Murati? Ex-OpenAI CTO Bio & Net Worth - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwTE5oR3Y0VlpBSExCWUhsRVRKU0RTWmpfaUJEWElQYVlMT09ZMUJMbTV3U05Dc09DUHRlS0U4Q1Q3Vlk5MzQ5QnN2a0lWNXBG?oc=5",
+   "date": "2026-11-29 08:01",
+   "publishedAt": "2026-11-29T08:01:50+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Who Is Mira Murati? Ex-OpenAI CTO Bio & Net Worth - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI、蘋果撕破臉！雙方互控竊取商業機密 AI硬體競爭延燒法院 | 國際 | CTWANT - CTWANT",
+   "source": "CTWANT",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NEdqR0EtSzRGWE9yTmxyMjAzNkhXLWVVTjBTQmFSQmxvX3ZOSnd4VlJzXzE2Q0hqeDVtSHU0TkZRbEI0OVBROWtqbXpLWm_SAVRBVV95cUxPZGVqZEtCb182VHZ4QUFVTUhLakxpbmIxbzl1VTcyUGlXSm9QTXJCRVd5NVJzTkpPNkhrYlpzYllqV0ZVVGFDempUMF9UZXlsdDl3SlU?oc=5",
+   "date": "2026-11-29 07:51",
+   "publishedAt": "2026-11-29T07:51:27+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI、蘋果撕破臉！雙方互控竊取商業機密 AI硬體競爭延燒法院 | 國際 | CTWANT - CTWANT",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Denies Claude Sabotages AI Research, Citing Overcaution and Training Limits: 13 outlets compared - NewsCord",
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLXV2eHg1eVdmYWtLSXc0WmVJendrdXcxVEFaTTB4S2RjTzVaUlNfdmJqLTU0MzVydnBsQkRiX1dQc2xpNFBpM0Y0UHhTMVdtdkxSWVo1TExrMENMQ0dLcmF3YVVETU44U2JSWjJQWHVEVkpZTGg4SDFOSG5nNVVTLXV6cXJMTlVGV2ZlYVJsUDhWWXA5c3hjdmRGMEpLbXZyMzB2cnRNSFdiTHVSTzctX1hDYVk5LXB5YkdWSUs4czBTWWpoR0dRaTA2cjhXUVlmbERFTkhUZldzZ1JuVWtTSy1Ha3hNQXpfa2c?oc=5",
+   "date": "2026-11-29 07:22",
+   "publishedAt": "2026-11-29T07:22:26+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Denies Claude Sabotages AI Research, Citing Overcaution and Training Limits: 13 outlets compared - NewsCord",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Sber open-sources GigaChat 4, a 708B model with a 1M-token context - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0lRaVI0bENGNUpnczNxZ21PYzdtU0l3T0RhdDRySjBwSkx6UkViQmlMN1BQWElmLTAzR0FOUWNhckQ4ajg4NGJTNFgzazR4MWhtY3NSMGx1VjJfTHhDY2UyTl9vc1M5V2UyTktKd2JfQy1hcGRVRzFXQ1lpYms4cmp6TmRGZjJTOE93bjNjYw?oc=5",
+   "date": "2026-11-29 06:43",
+   "publishedAt": "2026-11-29T06:43:45+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Sber open-sources GigaChat 4, a 708B model with a 1M-token context - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "China’s AI Field Spreads Model Development Across Dozens of Companies - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yLVd2Q01jVEUyVWZfMlZyMHlnOEFxWlg3YWVEYmxVUkFRd3lLWms4QU9oQ1d3bDhuT3J5QVYzTXhWUEZCZDdsLWxEZy1OSUpkVzk1ZU9CNDRiTnM?oc=5",
+   "date": "2026-11-29 06:15",
+   "publishedAt": "2026-11-29T06:15:45+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "China’s AI Field Spreads Model Development Across Dozens of Companies - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Together AI Study Shows Qwen Mixes Lao and Thai Scripts - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDSzdiZVBhN1RKblVVM0pxLUxyajlJaF82MnVja2EwSlQ1cjZBS1psTUdGQmMtdF9HYktkRVNJWUlXUmVDRDNQTV8zQ3c4OXZjOUN3T1NwRGVaMVFfX01RX3dkUnMyRnBUX1Nhc0pNNFU0YXpIbkktdWNHZ2ZnbG8?oc=5",
+   "date": "2026-11-29 06:14",
+   "publishedAt": "2026-11-29T06:14:15+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "研究",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Together AI Study Shows Qwen Mixes Lao and Thai Scripts - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Teaching an AI to translate into Lao broke its Thai translations - CryptoSlate",
+   "source": "CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNURUaFVPTHRMUnJHU0JUanMzTWYzNnpSclQyb0tGdEdYdGlBLXFzekwtemZFbTM1R09qWHV2VkQwa3IydFc3dFdSSF9OM1FsVHVmbExWVk1WTUJMbU43TXp0VzVfSTM5QjJTa3p2SnU0MUw0TXk2Rll5VEJxc1djQ0kwckQ5Z3ZoTDBNNU1JWDE2bmc?oc=5",
+   "date": "2026-11-29 05:30",
+   "publishedAt": "2026-11-29T05:30:09+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Teaching an AI to translate into Lao broke its Thai translations - CryptoSlate",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "ChatGPT Mac App Not Working? How to Fix It (2026) - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PdmpQYzNLTVpNWGJra0V1akFsckY5NTh5N1dXakM5dWpVeDZTenhwUjVsRk1xUE1VeWdQS0JTMlhrcGJiWlVFTjJsX2xwMTZSU190dVBR?oc=5",
+   "date": "2026-11-29 05:27",
+   "publishedAt": "2026-11-29T05:27:48+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "ChatGPT Mac App Not Working? How to Fix It (2026) - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Claude: Company Denies It Was Trained to Sabotage Work - TechnoSports Media Group",
+   "source": "TechnoSports Media Group",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jWXhvOC14TzE4NDRmaHMzc2dKZFdvLXUtSjBKMFYwUG1WODlnTGJlM3lVS2dldElxY1k1NUJkVmdZV3dldWZDZkh2WXFKZHlwZTIyR185akI0eGNMYlNiRThka0hfaGVBS0w4cUxnMkt1dnplYkE?oc=5",
+   "date": "2026-11-29 05:26",
+   "publishedAt": "2026-11-29T05:26:46+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Claude: Company Denies It Was Trained to Sabotage Work - TechnoSports Media Group",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - Mezha.net",
+   "source": "Mezha.net",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazlKem9HVzh4aUFnRGV4MmFVRVZtRTdmd0JacTlmX2xrQi1tb2RNb2JNNmFtOGpsYWxMXzBZVmVEbGxCWkdwYm1YS1N2VnpVMzdMQklEcWdjWXloVktod3ZaZ01uZWxLX25EVmlkZGppZTdsaDVvU3llUmJmbXM4UE1SWDh2ekE?oc=5",
+   "date": "2026-11-29 05:07",
+   "publishedAt": "2026-11-29T05:07:40+08:00",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 28,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [
+    "TechCrunch",
+    "TechCrunch AI"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - Mezha.net",
+     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    }
+   }
+  },
+  {
+   "title": "OpenAI 反告 Apple 控竊取機密並施壓供應商 - NewMobileLife",
+   "source": "NewMobileLife",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBINEtHY05ENHo2aFN0T3BhR1FjOUZPa0VlYnJHRFRsWFA0QXU3bEdmS1lSZmRxVWFyM3UxUEJkckNhYjZxN3hJOEpmYi16dG5nSFBkV25BUExzNWY2NTE0MGQtZzdRLTd5a3dkOUhCbmxyVmVf?oc=5",
+   "date": "2026-11-29 04:51",
+   "publishedAt": "2026-11-29T04:51:06+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -1419,197 +1572,81 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "OpenAI 反告蘋果施壓供應商阻發展硬件 - 信報網站",
+     "title": "OpenAI 反告 Apple 控竊取機密並施壓供應商 - NewMobileLife",
      "summary": ""
     }
    }
   },
   {
-   "title": "GNOME 的 AI 政策遭撤回，Broady Robertson 稱 Red Hat 警告此舉將把合作夥伴推向 KDE - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02dk5RQzVmUjdjUDFjVm5WRUtkQ2hXZm5NNThRcEJnV3F5b0huX2padHJBUUpjNUNFbl9fUlhVUkY2cVBVTGlaRlpsaEFhemZUSC1zWnRnTHR2ZVlfVUw4?oc=5",
-   "date": "2026-11-28 06:08",
-   "publishedAt": "2026-11-28T06:08:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GNOME 的 AI 政策遭撤回，Broady Robertson 稱 Red Hat 警告此舉將把合作夥伴推向 KDE - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Cisco and OpenAI Team Up to Launch \"Shirudo\" Open-Source Project to Fight AI Attacks at Machine Speed - Mashdigi",
-   "source": "Mashdigi",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84Y010Z2ptTVdWX1ZHMExvZThsUlRNeDZWb01naGtTbl9qWDd5YXNjZFVIRTlGRi1nd3dHeXd0SzBGN1BoWmVqQ01icjBwS0JWb2pBZlpUUk44VXRISjVMaUdfemxXMUZrbGFCeVphZDBQeUlBMGExRl93?oc=5",
-   "date": "2026-11-28 06:03",
-   "publishedAt": "2026-11-28T06:03:40+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Cisco and OpenAI Team Up to Launch \"Shirudo\" Open-Source Project to Fight AI Attacks at Machine Speed - Mashdigi",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "黃仁勳回鍋；AI 總體檢｜本週回顧｜The Real Eisman Playbook - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZnA5NzNTTzIxWVRuTXpMM2V0aEI5R29yZy1rUi02ZTlETVdTa2pwYTEzSVozbVZrRE1OdzNEdmVEMl83Snh3WHNLbnlUcVMyaXlfeVRKa3ZhZUlQY2NsdUpxdw?oc=5",
-   "date": "2026-11-28 05:58",
-   "publishedAt": "2026-11-28T05:58:51+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "黃仁勳回鍋；AI 總體檢｜本週回顧｜The Real Eisman Playbook - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "ChatGPT 可能將在 Android 應用中實現撥打電話及發送短信功能 - Techritual",
-   "source": "Techritual",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4cTU3YkZUN0lSR0J1ZjVGR2h3TndFYk9MZklYbVE1YWkzOUtaNUdMWGVURDVWVXFIWW1FNjJWYlJvNG9nWkhNNldQOUFoT04wcVptb0xzTWk?oc=5",
-   "date": "2026-11-28 05:53",
-   "publishedAt": "2026-11-28T05:53:35+08:00",
-   "summary": "",
-   "models": [
-    "ChatGPT"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "ChatGPT 可能將在 Android 應用中實現撥打電話及發送短信功能 - Techritual",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC Review - Phoronix",
-   "source": "Phoronix",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFSGRKVElROG9va3ZSSU1oaHFwZUdPSUF6ZGstaTJxZGYtdnYzTl84akdaYUR2UmdwbmppbHNzdHdYbGJLcXdxbG9Nc1d2dkJPd0dPYUNvdlFyalE?oc=5",
-   "date": "2026-11-28 05:33",
-   "publishedAt": "2026-11-28T05:33:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC Review - Phoronix",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google DeepMind Releases Mass Spectrometry AI Tools - Wisevoter",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3VKZWtsWkdjRTU4aTVWQTBnYl9iN2Nham1VZ01aN1RybDI1NFNjRzY2TUM1U3JIbkRkUkZvbllKdnFhcUppcFJqNEpXcXhObUtMTkZrUm5WeWVtNnhFeWNDRnc5dUZUbE9sRU9kZFlYU1hkbnVnVlhaMnBVUTJaUUtmUDIxanRo?oc=5",
-   "date": "2026-11-28 05:23",
-   "publishedAt": "2026-11-28T05:23:06+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google DeepMind Releases Mass Spectrometry AI Tools - Wisevoter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Claude accused of sabotaging ML research, an Anthropic employee responds - Pasquale Pillitteri",
-   "source": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnRYbW5ITG5uMU5ra3JyeWtHLTBZamx5alM2QTJQay1LSnd1Q2RadG5SQVo2OUZCcEZTQ05nc0wtdzJEb0gtbmlCNy05a09TRXRWYk9JMjNGY3VRWXE2UC1PcS0tWTdDTTN2MC05aVZOZ2NENEt6SHJaN29zSUVJX25ONWN5MHRFXzNWRUF3Z2RpamhFczBiN0VwWUMtcDF4TlE5M0J5MHVQNGIyRGc?oc=5",
-   "date": "2026-11-28 05:13",
-   "publishedAt": "2026-11-28T05:13:18+08:00",
+   "title": "Anthropic denies training Claude to sabotage work, citing overcaution - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWhvWE1KN1BjXzFWOGtrOU1JUHd5RWFrT3FwQnhoaG1odVE4dFQwZ2RUZnRPZXN6YU4xZGxKSjdhX08tdzFYMU9WeVNtMXBfSW92d0hFMzJPQkRvNjJTXy15MVEyV1dkWjlzVFpIYjg0SEYxUW1qZlpiSmNZOE1ENW5OUnZvemxLb3pXRG12NlRXd05jS0VLTGl3aWh1Q09uQlo1bQ?oc=5",
+   "date": "2026-11-29 04:40",
+   "publishedAt": "2026-11-29T04:40:10+08:00",
    "summary": "",
    "models": [
     "Claude"
    ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic denies training Claude to sabotage work, citing overcaution - Superpower Daily",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ienYzWTJsVGo5VFVFLWNCWkJMUFMyRVpIZUZhanVWQkFGcnJRdnhNMXhHZnpMM1IyV1h2U181MkRfbTF1b0JhM2VhZmRzbEFRVlF4eC1JcmpoRVY0RTI5dG5scllZcFY3M3J0bGhlRzNTdkRVbXc?oc=5",
+   "date": "2026-11-29 04:25",
+   "publishedAt": "2026-11-29T04:25:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "討論牆 | AI 不是用來裁員，Anthropic 研究：企業最大收穫是讓員工做更多事 - LINE TODAY",
+   "source": "LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xOW1tU0c4c2xJb1VlZVVVVC1wVU9ha1JPTjN4a1JzTUFkY0pyR054c0ZWOVB4dDJlbk1Ec0QxMTBNS3JwSmRSWFN2ZC1wMEhQWm1BWHFqUlBDSHQtVUJGMmNJS1k?oc=5",
+   "date": "2026-11-29 03:50",
+   "publishedAt": "2026-11-29T03:50:17+08:00",
+   "summary": "",
+   "models": [],
    "tag": "研究",
    "camps": [
     "anthropic"
@@ -1623,113 +1660,24 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Claude accused of sabotaging ML research, an Anthropic employee responds - Pasquale Pillitteri",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 反訴 Apple 涉貿易秘密爭端及供應商壓力問題 - Techritual",
-   "source": "Techritual",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84c19XekNDT3JNTUt3NGF4Mk9kV2V1LTRvMUFWSXFxSklVRFpGZzZpaGJNWG5PWFlITmhhU05QMHVJajZLNGV1TUtPVF8tTmVRTDN4WXl1c1I?oc=5",
-   "date": "2026-11-28 04:51",
-   "publishedAt": "2026-11-28T04:51:42+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "OpenAI 反訴 Apple 涉貿易秘密爭端及供應商壓力問題 - Techritual",
+     "title": "討論牆 | AI 不是用來裁員，Anthropic 研究：企業最大收穫是讓員工做更多事 - LINE TODAY",
      "summary": ""
     }
    }
   },
   {
-   "title": "【OpenAI｜AAPL】OpenAI入稟反訴蘋果 指竊取AI裝置機密 向供應商施壓兼限制人才流動 - 香港經濟日報HKET",
-   "source": "香港經濟日報HKET",
-   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOSTlrMU16Zl9XYngyQTFMVjdhOUVFU2RGV1pYYmFTOHlDTVNGMUd6UDFBNk9ERFllUXJ2MktLdlZmc3dMM25uVXAxaFdTN05YZWwwQXcxU0VzWWRmelpiM18wOEVfdHVCX3daRFZpVjFqWUtPWGFqUFdOb0tKcl85bVhsbjgyM20zempMWHFoanhacEhuTmJ4TzU1M3I2Ui1OczRoOHBBZUhKWUk4dV85VWtydXFsSHFVcHpYWTk5d0dHZEZ1NjgwcUpUdHJZMkF2TGRKYUlOdW9LaDBZZkd1UW1HMXZ4dnAzTGtBcldNdjZrQ3JuU19KQWIxNDE0RnI5NHV4ZEFsVXBLZEdQRW9vZWNXYTJXbzZPQVpDWnljdUUxOVdWUFZzWVNKRVJhOFVEZnNETGlDenNubm82N1JPY0dIRl92MnBCXzZhRW4ySmF2N1pRaFkyOWF3YWVkY1BpTEt4RkxlZmEwMDduemItdFJzeE8yWjJQZGJnVUk4VC1INzN0M3hFcnhNeVA4ckJrZklSSHB5NnZDT2E2RklVS015OGRYaHdzNEtLa1pfRnFYM2lBSEo3RVNZNm9VcC1JejFXdDljaHdZbURLVDFiNURQQmxTNTlpT3lRUFM0RWlfS3VBUlRLQkh3?oc=5",
-   "date": "2026-11-28 04:48",
-   "publishedAt": "2026-11-28T04:48:09+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【OpenAI｜AAPL】OpenAI入稟反訴蘋果 指竊取AI裝置機密 向供應商施壓兼限制人才流動 - 香港經濟日報HKET",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI驚傳大當機！ChatGPT、API等服務全癱瘓 用戶崩潰 - 三立新聞",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xYnpSZG8zWHd4bV8xODI2S1oySTdKcUxYRVpkdXpJNng5aTNYOTAzUWlubWRXRHIxMHBjWVZlSDZPZE0tSE9SWtIBTEFVX3lxTE5hNEdETmJOd1B1OEp3N0hyWXZmNHhWUDBVMHMxS2dyUUdCS2c1bjE1RWRUeFNlX0hsYkxfOVRDM1lZaXhSMkJhbGZ0NEo?oc=5",
-   "date": "2026-11-28 04:37",
-   "publishedAt": "2026-11-28T04:37:55+08:00",
+   "title": "What Anthropic’s Siren found in Claude sandbox escape tests - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUM1dV9VeEdYSEhGMU1NUDJ1T2VnT3hWRHdDRG5MYnlaU0htaTRCek1xMlV1NUdwZVF6cjVrMmdzdnlDLVBlY0F0c0xUSm9mVW5xZFpGNHR3d2xpTEZFbkhqWXRJQXFZdS12dmtrcXg3d0p3akVZTXNkR3ZLSU5TTFA5TGlZVkwtNGVwQw?oc=5",
+   "date": "2026-11-29 03:40",
+   "publishedAt": "2026-11-29T03:40:07+08:00",
    "summary": "",
    "models": [
-    "ChatGPT"
+    "Claude"
    ],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI驚傳大當機！ChatGPT、API等服務全癱瘓 用戶崩潰 - 三立新聞",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "美股異動 | 小摩稱AI概念股拋售接近尾聲 Anthropic(ANT.US)盤前漲逾3% 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-   "source": "Investing.com 香港 - 股市報價& 財經新聞",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zREJDUndLSWIyUFRYVTA1VzRBeVB3bmJEV0dEZ0V5QWJvQ19kb0ZlMXc2VXB0dzViTkVZUTcxTnpmRkYzYkdPZEY1ZTdpdy1aV0JPQjN4ZDE1Vmt3NWxqcVBoOTg2Qk5uUkNUYnpQWDY?oc=5",
-   "date": "2026-11-28 04:01",
-   "publishedAt": "2026-11-28T04:01:21+08:00",
-   "summary": "",
-   "models": [],
    "tag": "產品發表",
    "camps": [
     "anthropic"
@@ -1743,30 +1691,57 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "美股異動 | 小摩稱AI概念股拋售接近尾聲 Anthropic(ANT.US)盤前漲逾3% 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+    "en": {
+     "title": "What Anthropic’s Siren found in Claude sandbox escape tests - NeoTeo",
      "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Robotics 2.5 and Apollo 2 humanoids sort parts at Mercedes-Benz - Foro3D",
-   "source": "Foro3D",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYVJqTHRmSzh0LVlZYi1lN2pjOFZPbjNDaFNWdzBvSGQxcXNrQVpWZjAwWThQbFFPVTlncWxIUDdVaG5DNDVPZTJaczJ0Zkl1ODNVLTdFU3pQVVpiVXYtWGd1US1yZDhNN20wS2NDRzRkbTFNM0NkaG1mRm55UmNDUlJJQWluZEpmS0hFOTI5amxXNGdWNWpIX2ZXSl9RcXZWWFM0N3U5SDM1dXBpVHlCUEpR?oc=5",
-   "date": "2026-11-28 03:43",
-   "publishedAt": "2026-11-28T03:43:41+08:00",
+   "title": "GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？ - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mVWxzUjItejcycWZiY2NHYzFNb0dSc3ZIMkRuLWw1akc0N0NZUGJFSXU0QjhDWWlHc3N0S1NRWXZVaEliR3pXTmVKcFk2ZVN4LWZzNm4xOWJDVzlKeW5lNklvM2lCRTRfdmtlMi1fODM?oc=5",
+   "date": "2026-11-29 02:34",
+   "publishedAt": "2026-11-29T02:34:25+08:00",
    "summary": "",
-   "models": [
-    "Gemini"
-   ],
+   "models": [],
    "tag": "產品發表",
    "camps": [
-    "google"
+    "openai"
    ],
    "press": false,
-   "heat": 12,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？ - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-Next: What's Actually Verified About OpenAI's Next Model - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NG50endPOFFpU2hlUlFubjR5Y09ERWo5Z25fNmE5M2NOb0lLeE9iSktjYU55dWEzcUMxbm4xNGZ6U1N1Y0FsZDVoVXA2OGxLMWhEMU1iaDE4cnpEbDZOY3psVHBDaXFV?oc=5",
+   "date": "2026-11-29 02:34",
+   "publishedAt": "2026-11-29T02:34:25+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -1777,26 +1752,24 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Gemini Robotics 2.5 and Apollo 2 humanoids sort parts at Mercedes-Benz - Foro3D",
+     "title": "GPT-Next: What's Actually Verified About OpenAI's Next Model - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "AI 狂潮席捲黑色購物季：從 Gemini 逼近 ChatGPT 到 TikTok Shop 暴衝，零售版圖大改寫 - CMoney投資網誌",
-   "source": "CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUy12NTktRFN2dWI5bU56SW5FdFdiSUVaMlR2bGJwWGlBVm5DM1E3b0Z1LXV0alBFbmV3VkVwODMwa2JQekhFeFkxWkpUeXNrdEpDSUo3eWdLWDFfWjJtMTlYNDBLUjNjdVRvQ3htM3hLUkF1QldmNUJkaU40UmxUMUlDZndzN3BMSllnNUJn?oc=5",
-   "date": "2026-11-28 03:00",
-   "publishedAt": "2026-11-28T03:00:23+08:00",
+   "title": "X post accuses Anthropic of deliberately limiting Claude’s ML research capabilities - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50Z0JzXy03THQ2MHN6RkZ1eXZiNjZueDN3TFFjSFQtNlREcGlCS19rcksxbEhnNUltd3VTNHhuNnZMMmFKOEZKelFGRzc2UDR3QXc?oc=5",
+   "date": "2026-11-29 02:30",
+   "publishedAt": "2026-11-29T02:30:38+08:00",
    "summary": "",
    "models": [
-    "ChatGPT",
-    "Gemini"
+    "Claude"
    ],
-   "tag": "商業",
+   "tag": "研究",
    "camps": [
-    "openai",
-    "google"
+    "anthropic"
    ],
    "press": false,
    "heat": 11,
@@ -1807,27 +1780,56 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "AI 狂潮席捲黑色購物季：從 Gemini 逼近 ChatGPT 到 TikTok Shop 暴衝，零售版圖大改寫 - CMoney投資網誌",
+    "en": {
+     "title": "X post accuses Anthropic of deliberately limiting Claude’s ML research capabilities - Digg",
      "summary": ""
     }
    }
   },
   {
-   "title": "Google Messages 新功能持續推出，包括 Gemini 任務升級及首頁重新設計 - Techritual",
-   "source": "Techritual",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fNGR5T2dmQzEwQi1KRlNXeE50X2pBTk9sZE5qRXJMRGZuaDVqQmRwYXM5cWtjdWRueVRYd2Fsa25BekljT1lUb20zWHo1TG1ZSEZfU2FReHc?oc=5",
-   "date": "2026-11-28 02:52",
-   "publishedAt": "2026-11-28T02:52:33+08:00",
+   "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' - Gizmodo",
+   "source": "Gizmodo",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5",
+   "date": "2026-11-29 02:00",
+   "publishedAt": "2026-11-29T02:00:21+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' - Gizmodo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Sonnet 5.6 leaks at Opus 5.5 level, but Anthropic hasn't confirmed it - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaGVybmdnVVZINWNDckMxYWJtUlA5aU1mSjNobHdpRUNBNjJVSkRNV08xQW5fTmxNUHNwTjRnNGdmYWdYV0tSSUdUUnpFbXd2Z1NtRXlYUjBVdlllV180M1E3UXZLZ2o2aEc5Qkx3NEt3R1ZUSjVUQkxvX05CZEZ3QlFyVQ?oc=5",
+   "date": "2026-11-29 01:57",
+   "publishedAt": "2026-11-29T01:57:38+08:00",
    "summary": "",
    "models": [
-    "Gemini"
+    "Claude"
    ],
    "tag": "產品發表",
    "camps": [
-    "google"
+    "anthropic"
    ],
    "press": false,
    "heat": 11,
@@ -1838,10 +1840,10 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "Google Messages 新功能持續推出，包括 Gemini 任務升級及首頁重新設計 - Techritual",
+    "en": {
+     "title": "Claude Sonnet 5.6 leaks at Opus 5.5 level, but Anthropic hasn't confirmed it - Pasquale Pillitteri",
      "summary": ""
     }
    }
