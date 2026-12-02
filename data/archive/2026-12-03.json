@@ -1,0 +1,1856 @@
+{
+ "channel": "models",
+ "version": "v26",
+ "fetchedAt": "2026-12-03T01:12:48.467257+08:00",
+ "edition": "2026-12-03",
+ "count": 60,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "openai": 15,
+  "anthropic": 20,
+  "google": 6,
+  "meta": 1,
+  "cn": 5,
+  "other": 19
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Barclays scales Claude to upgrade operations and improve client experience",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/barclays-scales-claude",
+   "date": "2026-12-03 01:12",
+   "publishedAt": "2026-12-03T01:12:48.786336+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 39,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Barclays scales Claude to upgrade operations and improve client experience",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "date": "2026-12-03 01:12",
+   "publishedAt": "2026-12-03T01:12:48.786336+08:00",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "openai"
+   ],
+   "press": true,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "OpenAI Blog"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+     "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    }
+   }
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "date": "2026-12-03 01:12",
+   "publishedAt": "2026-12-03T01:12:48.786336+08:00",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "openai"
+   ],
+   "press": true,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "OpenAI Blog"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    }
+   }
+  },
+  {
+   "title": "UK Tests Find Newer AI Models Are Harder to Monitor - The Defiant",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbWJjdElTZjM5ZnZYc0hXcU1OWUlfN1dpeHNtVXROaU0yWWtrNHRFSnVxdFBaWC1uS1lfNDhoOFRSMzByMWhZcmNZOU1sY2x6YWJQb1J6OHM4dS01ZmF6Yy14NF9KbGZiTE1PRWg5OVNSdzFNeWFMcjNTVHhZQXZ1UnVVelJOTjY0d2x3Z3VB?oc=5",
+   "date": "2026-12-03 01:02",
+   "publishedAt": "2026-12-03T01:02:43+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "UK Tests Find Newer AI Models Are Harder to Monitor - The Defiant",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Shard: pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC - Adafruit",
+   "source": "Adafruit",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQalRMWW54dUoxNlM3X2cxMTU2bVBneFp4SkpZQ3A4WjJMVlMxTG1xTDZSN3B4NDdOUDR3ZkFPTjduOERiQUVYUTVvdnlUN3I5UXNIV2hlSXM1dndXZk9LeUM2Z1BTOS02UHo3VlpRN1hpak5mdXpQaEI5YVdteUNmUThqc3VCNm9zcDFCY2xnZlltZ2JvTkZDU0JCSTlFZllySjBCUWVjOGMwNmtBTTMtYUxWNEI1RWwxQmZXaUpIeVdNWFZLZkNkMXUtM0NPNmNjak1GZm1WaFUtUFU1dERxRjNubC1Cbjh4VXRUcnV1Y05NRmJK?oc=5",
+   "date": "2026-12-03 01:00",
+   "publishedAt": "2026-12-03T01:00:57+08:00",
+   "summary": "",
+   "models": [
+    "Llama"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "meta"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Shard: pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cpp RPC - Adafruit",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "من تتوقع يفوز بينهم؟ #اكسبلور#متيم #shein #chatgpt",
+   "source": "YouTube · Sh5baar",
+   "url": "https://www.youtube.com/watch?v=ofCY3yjFBI8",
+   "date": "2026-12-03 01:00",
+   "publishedAt": "2026-12-03T01:00:38+08:00",
+   "summary": "🚀 شخبار ستور | Sh5baar Store 🔗 https://sh5baar.com ━━━━━━━━━━━━━━━━━━ 📱 حساباتي | Social Media 👻 سناب شات | Snapchat 🔗 https://www.snapchat.com/add/mt-s 📸 إنستقرام | Instagram 🔗 https://instagram.com/",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "影片",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/ofCY3yjFBI8/mqdefault.jpg",
+   "views": 1473641,
+   "comments": 14,
+   "dupes": 82,
+   "also": [
+    "YouTube · Bare Metal Tech",
+    "YouTube · The Context Brief Team",
+    "YouTube · Erdinç Bulat",
+    "YouTube · 30 Second Tech",
+    "YouTube · Anas | Build Online",
+    "YouTube · Best AI News Today"
+   ],
+   "lines": [],
+   "score": 22491,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "من تتوقع يفوز بينهم؟ #اكسبلور#متيم #shein #chatgpt",
+     "summary": "🚀 شخبار ستور | Sh5baar Store 🔗 https://sh5baar.com ━━━━━━━━━━━━━━━━━━ 📱 حساباتي | Social Media 👻 سناب شات | Snapchat 🔗 https://www.snapchat.com/add/mt-s 📸 إنستقرام | Instagram 🔗 https://instagram.com/"
+    }
+   }
+  },
+  {
+   "title": "Amazon Ergo: Inside the 1.1-Trillion-Parameter Open Model and Amazon's Foundation Model Bet - HackerNoon",
+   "source": "HackerNoon",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZWIyRVVCUHNRZjhnOUZPYjF3LU5JMjNURWFpbWNSYV9ZNHBPZGtvS3Y2T3dmd0dqMWwyVzNhTU1BTEJBenJmQ1hLTHJXTDEtWDAxMHJaZXoxR2locU1mRnhOTXhDSXc1VlVLYzllYzBKak9jdHgtR3lpMEJ5VzlmXzlTM0UwTERrTG5YUUdWZDJjR1NsZ3oxbDFvSm5kR0swMUJuX1BGQk9RTFYzNzZHeQ?oc=5",
+   "date": "2026-12-03 00:50",
+   "publishedAt": "2026-12-03T00:50:44+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon Ergo: Inside the 1.1-Trillion-Parameter Open Model and Amazon's Foundation Model Bet - HackerNoon",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS will run Anthropic’s Claude on-premises in customers’ data centres - The Next Web",
+   "source": "The Next Web",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1ZDBfWnlYM28wYkxrcTNYb2hORzhvdTNuRXJfaHBSVDlCYlM3VDRMV2VmUXRla3o5dml4cDBqTjRKMXFoQXdLZUtSLUc3ekVRanIxeFYtclk5RHpCNTl0TnB2LVVfVUtDbC02MVpUZ04?oc=5",
+   "date": "2026-12-03 00:42",
+   "publishedAt": "2026-12-03T00:42:57+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS will run Anthropic’s Claude on-premises in customers’ data centres - The Next Web",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral watermarks AI output and opens a public detection tool - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcXl2ZlQwMlZoV0hpUC1MZFZQTjhOUWRDRlBWN0NJMjM3WnNhVVp6QWFLdzBBVXRFYTdsZUNVLWludm9uemxzQ1dTYXdqYjJsOS1Mb0VIZmlkM3ZBQXNjZVY5dERrRkN3aW9FMHVickQ1dkVNVWtMZUI3LUpsTl9SdU96by12NHhWQlA0?oc=5",
+   "date": "2026-12-03 00:37",
+   "publishedAt": "2026-12-03T00:37:46+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral watermarks AI output and opens a public detection tool - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale - The Tennessean",
+   "source": "The Tennessean",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRkdwQ0cxM1c2VEl4ckdVNFdFVlpMUl9FNGVLM2l0dk5iMWRBRFdYTVVSbmlPUlR3MVpyd0NTaGhPSHI1QTVJVE9ncnhvSzN3Uk5OanluNWZzaWM5cERrVVBab1JmcExIS3VsbVdOMXQ1NWM3Uk1tMkhJQnBrRzdpNjhKMmZXSnpjLWlHSmlldkpUMVBBMzU3andaTVNKME5UZHZhYjdOUURPem9XZUhfV1RPR2FBVHhVeVltejVNRTFMM3JZZnA0V0dsY0p5dmk4dlhOUHBoRk55ZFp6WktoQ0xrYmRpaUd0bW14VjJLNEcweVpza3dnTWZ3V0hqLVc1cTFtYWc4WEpic2ZFNWwxZUZ6aktLY3dHQzFJb3VYQm5UTzVBWUJUcmtRM21YTWZkVFg1SGh0X1EyVTNOZ3QxLUg3UWtfVklRTk1kdA?oc=5",
+   "date": "2026-12-03 00:37",
+   "publishedAt": "2026-12-03T00:37:17+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale - The Tennessean",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "CERN FLARE physics AI model: plan and data scale - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SWw4UzN5aERVdEY2TjBLaWh1ZEl5V2tDS09HV2N0UjhqZ1l4RWVlWFJvdUR3LVBOY041OXRUVXdKRjhOaXN2VE1iWWhkRGxMU0FXcWE2dnZPR0d1aGFNZjAxUjlmd2pGU1RUa1ppeVljdG5KRWNYN2lB?oc=5",
+   "date": "2026-12-03 00:33",
+   "publishedAt": "2026-12-03T00:33:12+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "CERN FLARE physics AI model: plan and data scale - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI 進入殘酷淘汰賽！富達 2027 投資點名德基建、日金融、印度內需 | 科技新報 - LINE TODAY",
+   "source": "LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NTXUwZ0lpcGJkZDRKZkVlUkwzeGd1MkFKZlFuS2ctRFZEMFdzc25rcmhoTVpXRlo0Z1FnNkdpdS1Bb3lSbWx4WDRvcmh6bnFEV2ozTWFR?oc=5",
+   "date": "2026-12-03 00:30",
+   "publishedAt": "2026-12-03T00:30:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI 進入殘酷淘汰賽！富達 2027 投資點名德基建、日金融、印度內需 | 科技新報 - LINE TODAY",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS Is Making Anthropic’s Claude Available On-Premises for the First Time - OODA Loop",
+   "source": "OODA Loop",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGxzazVSRkpWc04zNFQ3ajJUYy1WQlhfRWdlYUtFVXNsWkxyYXc4eG9mNmt2bmNXbVZGWEttbkRJZ3V4VW1YU2tuYzNIY0FSN3Vhb2pyNzBwZV9MdVgtN3FIM01FcklhZjlHV29Zd00td3BVZmdEVkdCNmRKSFlRQ1RrR2J3ZDhEQVVrMVhUeVFKRHhieHVhZFNKUVM1UjJ2Zlo4OE9zN05HN0NVYVFSTW5B?oc=5",
+   "date": "2026-12-03 00:20",
+   "publishedAt": "2026-12-03T00:20:43+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS Is Making Anthropic’s Claude Available On-Premises for the First Time - OODA Loop",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Subquadratic launches Savant AI model for ultra-long-context reasoning - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9veThnczZJc29jeE10bXo5NDZTX0NCbXM1TXhWTzA3QzA4cm92NkdwaW04dDNmNmk1eWNvSU4xM21NSUN1ejRKWWpWRzRLRk13dWdQTnBzYllRaEFjaTJzWnhyNzUwWjVKdFhQT1llNmttUDRac0VPMEtfeWY?oc=5",
+   "date": "2026-12-03 00:10",
+   "publishedAt": "2026-12-03T00:10:02+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Subquadratic launches Savant AI model for ultra-long-context reasoning - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Justin Sun談AI模型競爭：看好Claude的「品味」，Agent終局在於判斷力 - 鉅亨網",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMnl0QndJSUhGX2NYa0ZZY1FFYWFDZ2txZ2xnWk9EOURTZUhOSXEweWlxMzdQSDJ4TGdKSVUwa2l3Mm1DMGpaSzk5Vldsa3M?oc=5",
+   "date": "2026-12-03 00:07",
+   "publishedAt": "2026-12-03T00:07:39+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Justin Sun談AI模型競爭：看好Claude的「品味」，Agent終局在於判斷力 - 鉅亨網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI：常駐智能體Dot正面向部分ChatGPT Plus用戶逐步開放 - 鉅亨網",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13N2padmMtaUlFcWg2dXBONnM0cV9uMVE2T2ZHZ1VBYm4wazU2b0s0ZjMtam5hMm9rS0gwTjQzdk5kRFFjc3c1Y0NSaFJJUVk?oc=5",
+   "date": "2026-12-03 00:07",
+   "publishedAt": "2026-12-03T00:07:31+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI：常駐智能體Dot正面向部分ChatGPT Plus用戶逐步開放 - 鉅亨網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5",
+   "date": "2026-12-03 00:04",
+   "publishedAt": "2026-12-03T00:04:46+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains - Digg",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "常駐代理 dots 開放 ChatGPT Plus，台灣月費 690 元 - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnUm9weHZ5Wl9rbUxLeXVyajk3WEJRVWJJNWc0LXRaN1BCTFJTVFI2ZkxIckRmYnM1bVFvWU5UOTBKY2NKS2Nwdl8ydzVOS0Y3Mk5pRFZHZw?oc=5",
+   "date": "2026-12-03 00:01",
+   "publishedAt": "2026-12-03T00:01:08+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "常駐代理 dots 開放 ChatGPT Plus，台灣月費 690 元 - 鏈新聞 ABMedia",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 擴展 dots 服務 全球 ChatGPT Plus 用戶可用 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VTWdKNGtzY2ZILUtBdVVyY2QzMXQ4R3pQeFBKcURYTFYtV1NJLWJ0YUlmZjFKQ2RYM0dTQ3cxeUVCOXpncVBIcHlTWlEtdklrN2dZMjBKZV80Q05VMm0zNEZrYlJYUHE2UDdfN05fYTF5NEs4dzVOejBuYw?oc=5",
+   "date": "2026-12-03 00:00",
+   "publishedAt": "2026-12-03T00:00:51+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 擴展 dots 服務 全球 ChatGPT Plus 用戶可用 - 流動日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "date": "2026-12-03 00:00",
+   "publishedAt": "2026-12-03T00:00:00+08:00",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    }
+   }
+  },
+  {
+   "title": "Claude comes to customers' own data centers through AWS AI Factories - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEhXQ2Z6a2IwSS1iR0ttR0xMYTZ3cmFhZGFEM3ZNZ1hkQ1ZQd1dYb2x2cnA1QmcwSmozN0tVRGRhTnZzNzVnaXVCMHQ3NlhSS0puRFNsWGpQbloxalJ1YzR6TzgzdElvVVFzQVhSWmtpMFZOTVlaMmJSYTN5WVNkSFRUdTVudnVxUzhwbFVDYlhqUQ?oc=5",
+   "date": "2026-12-02 23:56",
+   "publishedAt": "2026-12-02T23:56:15+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude comes to customers' own data centers through AWS AI Factories - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS brings Anthropic's Claude into customers' own data centres for first time - ET Now",
+   "source": "ET Now",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXN0QnNLUGFGSW9MWnJYdTRBRTNyaF9pRWlpNnpBNXR5a20zWHJ3ejNGSTN5cUhGZHRsdzdqY1dnMzg3UDlZaFZtOF9YWnNFWmdSeHlJTmJLWTlwakFTQmFyLXF1V2RhZkdGMDlIZ1FpUkZ3bHZwV3djWGhZYk41d2ZGajYzMnZabEkwOTd3S3NkOHNaSHNZR1piZzNjQ3FYbktLQzYtZTlSenV2NnlTbzB6cURfUVhfVHdvc0ZSNDVDT1ptREVoT0xB0gHPAUFVX3lxTE81WjBoTl95b2lIaGxVU2pXMUdoaFl2ejc3cm01WEd2Rng5b0Fad2hCR1ZrcHdlVThxZVVKczZiRTlYak5DUjNhVDk2OHRaQkhYZnMyUTI0RThJSjFKSmtxYVR3d2hkWk9tWkxaRWNRbG51VHNvSGVsdVhRR2dvcUo2M2lJeUQ1RFBMdGRySXFSOG9oMDJOR01XaTJDUUNQSjMwb1U1TmN5TWV2bHpUSkhQamxONzFfeVN2TU9PbGNuYU1jdEtJUE9uYUszeWZlWQ?oc=5",
+   "date": "2026-12-02 23:54",
+   "publishedAt": "2026-12-02T23:54:18+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS brings Anthropic's Claude into customers' own data centres for first time - ET Now",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
+   "date": "2026-12-02 23:52",
+   "publishedAt": "2026-12-02T23:52:19+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Runs On Premises With AWS AI Factories and Managed Agents - App Developer Magazine",
+   "source": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1V3NmVFcHdmRnhYeUx4b0hENEM1RjZlQ3ZKNTV6RGhDT3RkMlpwdFV4blRpLXd0aUttdV9CN1p4dkk2OXJIZjJkNEstdGlHblFDLUVCbmRJeUpMMUFjdnJvbHljeDFBRU1ISTN5OGZtbjQwbVg3ekM3X29ZZUljNkhhclUzeHVXLTI2MFhkeWJxQzVYUHV3MUtUSloybzg?oc=5",
+   "date": "2026-12-02 23:45",
+   "publishedAt": "2026-12-02T23:45:56+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Runs On Premises With AWS AI Factories and Managed Agents - App Developer Magazine",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind benchmarks Antigravity science tools on 1,036 papers - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEc1SEdNSXBzY1h2X2tILU5BM3Q1STZfcFlfc0t3ME5IUEVKTjl0YjZmbkFtSnBBV3VjMzEzWEVMUUlTZlJhSzJhUDdwOVRLNGNKbGE0enhXMDJZdmlmaXRRVWc4dmUzQkpZVld2eFBYT2V1WjhDMDRfeTJHOUFiQ19qT3I5MGVxS1FVcDFBWFlOdw?oc=5",
+   "date": "2026-12-02 23:45",
+   "publishedAt": "2026-12-02T23:45:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google DeepMind benchmarks Antigravity science tools on 1,036 papers - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude comes to customers' own data centres via AWS - tbreak.com",
+   "source": "tbreak.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUkVJaG5sOXk3QThIY1RkRFFzVFgtWHo5Yjh4dGhGN0pBemR6LXRtTG9fTHg3WlFncFhlU1Vmc1RNU1VDc2hKTHczQTV5ZHRoajg4Mmg5NXJ3ZklrV3ZjM0pzRXA0WU0zWUZsWm5mMU1pUkU?oc=5",
+   "date": "2026-12-02 23:18",
+   "publishedAt": "2026-12-02T23:18:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude comes to customers' own data centres via AWS - tbreak.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 擴大 Dots 助手推廣至全球用戶 降低使用門檻至每月 US$20 (約 HK$156／約新台幣$624) - Techritual",
+   "source": "Techritual",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1ZXM5QWhYUjk0ekFMV2NVbm9NazRSbnpXRkJmODZTSWIteUVUWVpmMEx2N1lYVnhZRDF2aG0tazBNbUlSUFUwQmhkWXBnZ3UxWkJrb0ZLWW8?oc=5",
+   "date": "2026-12-02 23:09",
+   "publishedAt": "2026-12-02T23:09:21+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 擴大 Dots 助手推廣至全球用戶 降低使用門檻至每月 US$20 (約 HK$156／約新台幣$624) - Techritual",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
+   "source": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDV3TE83c1JVSFJIT2kwUW9iYTNIU2hPZl8tRlU3cU9TV2RrdHBmcEZhMzhBVFpQU05kbDVYMWo0MXdyeTMtQkppNFRfSTYwcTFid0RYYThHNDhXdDhLZnFOeEFBUkQ4UWVuOW1sZmFkRE1vZTRTTGtFMnpaSV9seUZYOTN6VkttQWlrREpjMzRlRjRhdU9GZmd2T1dBVGpqTlMwbg?oc=5",
+   "date": "2026-12-02 23:08",
+   "publishedAt": "2026-12-02T23:08:25+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ) - Seeking Alpha",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 向全球 ChatGPT Plus 訂閱戶開放主動式 Dots 代理，日本也在列 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kVVNqd1EtRXVHVl90cGZ1NDRncGhlZ05FMEtYRW5lbzlDV0toSlRPSUZTRmlkUnBwX29vYjdYUFZDaVVvR2M4NExKQzlnWHJFNTlNdVE0eGVyaGZDRzJ6di1aeXB0MG1HOFpyWnh3Q0lSWjFyZ0I2TEFR?oc=5",
+   "date": "2026-12-02 22:55",
+   "publishedAt": "2026-12-02T22:55:00+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 向全球 ChatGPT Plus 訂閱戶開放主動式 Dots 代理，日本也在列 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Domestic computing shares rise as DeepSeek open-sources inference code for Huawei's Ascend chips - Global Times",
+   "source": "Global Times",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2ZTF2aWpWUTdOeEEtS25DZGxtZ0Uxc0VBRkpFSUkxWU83UVZTVmw5QXVCWVdLU1pjeVQta2NaY1doYkZfYjFaS1JPNkc0cHF0ejdvRUJ4ajUtY2RZWVZXOWhB?oc=5",
+   "date": "2026-12-02 22:54",
+   "publishedAt": "2026-12-02T22:54:00+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Domestic computing shares rise as DeepSeek open-sources inference code for Huawei's Ascend chips - Global Times",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic 執行長籲設立 AI 速限 提議新模型暫緩 90 天再升級 - 商傳媒",
+   "source": "商傳媒",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOX3BUa203bmJhd05zLXRuLXU3aWpBUHBKS1cwTEx4aF9KTjJPbmc5dnkxUkVicXVtWWMweWc0eXEzMGFMelcwZmRzdEVFU1RrYW5qY3ZqOVd6eWNSMHNpb1lEVTdydnh5YVlmcWJ2UE85d2xmUHVLY3FMUHVncEluUTlTV0dDZ1IxMkZfa3JKeWc5UjJKNnVJa2hrcEJUU2FwV2owVVgtWS1VRHFUNFNRbmFiNW8yZkt3TXBwZ2s3SFhKc09Nc1E5YVdQa29FZk8tN20tV3pXeFI0RmE4dnJpa04wZmFZYlM1MzVTTlZSN2FDY1dLX0FuTUc2SDRCOWlkOU9aTlJOc0N5VjczdDRYMllPZkpNblRQLWwzUEJsS05OWmctMkJyY0hkT3pLd3RHZXBwNGVfaS04emp6WFBLOXA2WTFjUkVSZWRDdnJnNTFwLXNkMjRCaHdOQWhJMjYxdGZrTTAwQmNEenUxRVp0LQ?oc=5",
+   "date": "2026-12-02 22:41",
+   "publishedAt": "2026-12-02T22:41:28+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic 執行長籲設立 AI 速限 提議新模型暫緩 90 天再升級 - 商傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Cisco Launches Sec-ACE Benchmark for AI Cyber Agents - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWRoVTZwUEJzRTI0ODJCNmVScC1SS3l4X2tPOUxHZWotQlFhd2d6YVM0dHRXYUxtLTctYTNZeHR0U29MR0txbmpvbU80TU5RdEpNaUZrYW5oS1FVQVh2TmhhbDlPYlBOX2w5ZXpCYjJxY2xSbmgtcGFWTTRlZmxJRDBYMmtOcFplWHFseHloSQ?oc=5",
+   "date": "2026-12-02 22:35",
+   "publishedAt": "2026-12-02T22:35:20+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Cisco Launches Sec-ACE Benchmark for AI Cyber Agents - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "date": "2026-12-02 22:35",
+   "publishedAt": "2026-12-02T22:35:00+08:00",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+    }
+   }
+  },
+  {
+   "title": "AWS Brings Claude On-Premises in Anthropic Deal Expansion - The Tech Buzz",
+   "source": "The Tech Buzz",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmlIWEpyUkRRN2ZacEswYlkzOUlIbzVmb202eFNhX2J2dW9TeTNPMFJBTnk2aEp2c1o1UHNxU0pTQzcwMEtJTTZ6NGxCcS1hYXpkaDE0UXAxa2JPMmlMRTRqTHpXQnh6T1d1eGpTTTZpdk5TcUJxd2l6T2xkQjgwZ2RmZ3lQa0NONnh4LWdOYmY1eklP?oc=5",
+   "date": "2026-12-02 22:34",
+   "publishedAt": "2026-12-02T22:34:56+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS Brings Claude On-Premises in Anthropic Deal Expansion - The Tech Buzz",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI just dropped the cost of Dots by $80 a month",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "date": "2026-12-02 22:30",
+   "publishedAt": "2026-12-02T22:30:00+08:00",
+   "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, whi",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, whi"
+    }
+   }
+  },
+  {
+   "title": "Mistral releases AI output marking, with developer use left optional - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM20yb1FIZ2xiUlhFaTdDeUY4WFdIRi04TTJHVkNaSnZNOWlwNzNzRzlzd2UtdHZlLXEwZDBrNDIyYUgyMUFfLWhlaFk4WnJjWjVPaEdzNmpuaXRUdGxvTjZxN0pJMmswOFFKWVdsOFlnVGlaYUJObmZKSjJURFR0dTBveEhPZHRLUEFNalppQVNqOWt5TUxJN1FsY19yRnpTLVlN?oc=5",
+   "date": "2026-12-02 22:27",
+   "publishedAt": "2026-12-02T22:27:25+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral releases AI output marking, with developer use left optional - Superpower Daily",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek’s DeepInfer code targets Huawei Ascend 950 - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVV8wbF9aYVZoaWZXaGpRbU5RQjRJMUpKTWVUSll0bnR5TlNpZHhnZk04WEZHVDM1UnlZdlFNRlNaNGxGNWltRmhnSEZxSy1Vem5FdTNOTUNmZ0lISzZud1pEMktsbENvM0taTk5sUGJTN3pMOGtrQTMxOW1WRmFFYzlR?oc=5",
+   "date": "2026-12-02 22:26",
+   "publishedAt": "2026-12-02T22:26:40+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek’s DeepInfer code targets Huawei Ascend 950 - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "家長提告科技巨頭校園產品 要求全面撤除生成式 AI 工具 - Yahoo股市",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNMEVyZnlka08zWXdEclFDNTU4QWpIZnBKallVQy1KYkxuWlo1ZFdQYzR5dmtNS0FrZ09ic3pqbGlscEZsR0tqd0RJbDNGeEVYX0J0LWhOT3VxZEVIOXRrSzJudDhDczFwSTJELVpxZmRENVdMY0QwRnM2TFhTREUxSlk3OUFJTEVVMGJyLVlGSXM3eGNGMnJnMnVNSTgyb05LblhOelJObEVBZDkwQ09QdTBYZXdCQVFaWl9jQmZBZzBRMFNJbnlJMUtrbmZjZ2VpOXRjQzhwX3cwSjRhSHdseEloc01pbGtzZjdYWDJMWk9UN0o2MWgtd1Z2UWlOWkZ6VmRmNXRQNC1XX293bUZmM3p5LXZxTnB4cVIxNjhjcHYwcWZtV1QwbW5sZFRPbnF4N3ZkdEcwaHZTUFJYdDh4b3lsOHFEOVo5ZWE5VUdmd3BmTDVjWktBZ3ItbVp4ekRrRWNCU0VTN2d1bVAxdjZxMldUMkRZdw?oc=5",
+   "date": "2026-12-02 22:26",
+   "publishedAt": "2026-12-02T22:26:31+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "家長提告科技巨頭校園產品 要求全面撤除生成式 AI 工具 - Yahoo股市",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepMind chief credits Gemini gains to self-improvement, pledges human oversight - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YOHNPUmtVaTBqT1ktMS01QTBBYThLNnMzTU5ub0RxX2dPcmNWbDFPMm1XaGo0R1RUWElzakRyTTFhNVpq?oc=5",
+   "date": "2026-12-02 22:25",
+   "publishedAt": "2026-12-02T22:25:47+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepMind chief credits Gemini gains to self-improvement, pledges human oversight - Digg",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "I am testing Qwen 3.5 on the Acer Swift Go 14 AI – What can this 89-TOPS laptop really do? - Notebookcheck",
+   "source": "Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcnZNR0tNSFV3MHNXMGU5cWR5ZzBWSWwwWFhETzAtT1dfRTVWdzFCbGFRNk93LWh0Y05rdEFUZGdidXJvdHBhd3NBS19OOGZjai12ZmtVbGVfQkVESGhVemdzVk1VU3ZIT0c4T3JnZy02NUhnaVNFY0JSVlhWQURWY2UwTXh4V2w5TjBmdWZaUXp0dWUtM0J6cWpxelVUTnVRWjl0c19nUjdWRDd0RU5YME8yMDBrcXQzVnlBQUNLQk50RnBrQkNSUkh0SVA?oc=5",
+   "date": "2026-12-02 22:24",
+   "publishedAt": "2026-12-02T22:24:00+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "I am testing Qwen 3.5 on the Acer Swift Go 14 AI – What can this 89-TOPS laptop really do? - Notebookcheck",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS and Anthropic Enable On-Premises Claude AI via AI Factories - Blockchain News",
+   "source": "Blockchain News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tajJvNW5xNlBzcnctTXBuTFVGNkw5Rkp1V1E1UkpQR2VKRm0tUGRnbkZhSnk4V2N6VHVuX3RIdm9uNl9HZVJzT3hKUERTTkwyTTVaM0syTDlkTHNjckxYbW9yMFA2Q05NaDREZzRMaHRlVHY0ZFJBcUFxV3NUdGs?oc=5",
+   "date": "2026-12-02 22:16",
+   "publishedAt": "2026-12-02T22:16:52+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS and Anthropic Enable On-Premises Claude AI via AI Factories - Blockchain News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS and Anthropic Expand Claude AI with Managed Agents and On-Premises Options - Blockchain News",
+   "source": "Blockchain News",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1c2YmpiNG12Q2FfNi1oazgzdjB1RTBFVW9IVEUyMmdocWh0VVVzOGdrLWlEb3VVNEpGNXdhelZpcFdIRzhsc0Z0RDhycjByMExNbW5JSWlIdFJUaVJBSXRZamNSVlFPV1NFQnhKaW8zVVRtM09IcHJqRmpwVVpibHpXaw?oc=5",
+   "date": "2026-12-02 22:16",
+   "publishedAt": "2026-12-02T22:16:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS and Anthropic Expand Claude AI with Managed Agents and On-Premises Options - Blockchain News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英「最難」資安測試花5個月打造 OpenAI模型6小時內破解 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NZDNDZlNLemdaUjJGYW9rc1FMZGxRdGtWejltOUdmOXdVUXB6MF9lSEdTakI5OVZfdHRfLWxaVkRSUnlsSlFoTm9tZno?oc=5",
+   "date": "2026-12-02 22:15",
+   "publishedAt": "2026-12-02T22:15:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英「最難」資安測試花5個月打造 OpenAI模型6小時內破解 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "台股震盪不間斷！專家解密2027年 AI 轉向尋求獲利注入股價成長動能 - 報新聞 Mega News",
+   "source": "報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQN0xsSlIzSUtETjB2QkdjRFB3OHhGMENLS2VrQV9xT1VtQjVDYkcwcmtWZnVkVElfTktFbUwxeDRGcFMxZ21GTWp4V2VLOEhiQTNpZi1FZ2dDMllEWUFWYnYyU1RfQ0tHNllNc1poNVE0QVdaaFZkU281SWsxSHFxQkpjWlJpNlM4M0k5OGdMV29waEUtZGdPSXNtTWNqQkdkYnctU3hQM2FMLXdyVmkzaHhqWVJ1UDUxYlRQZVAxTktWZkg0dUtIRFR2QmFvT3lVeV9LcEJEckFwRzNkemV3dU4xTWFxU2hpM3EtNGtLMmloS09qSWxScnFkbG1SWEd5OVNWcXkxTkxodFplVTBVVThKTzFrMjZFa19EREROdWdQNFF3b3czVjNnQ1pFR3JqNWZuaHRTT0dsRHM5cVNZeGxKVkxGMVFwZmtISkt4MjVQU2JGdWxSTmt1ZDU4M09wYU81akN3?oc=5",
+   "date": "2026-12-02 22:15",
+   "publishedAt": "2026-12-02T22:15:08+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "台股震盪不間斷！專家解密2027年 AI 轉向尋求獲利注入股價成長動能 - 報新聞 Mega News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Amazon and Anthropic extend partnership with $5 billion more and on-premises Claude - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEMFdrbG1ad2hwdlVIc250Y0hlVXo2YmtKZlVxOFY3Z3BxY1NCMEgyUHBJV1liWFIxY2RhU3RuREIyb091dC12WTllTWQtLUNyaDczQi1NREdOcnBwYmt0UVJUZTBFYkJDRFVhOHBwR2ZBVFQ5?oc=5",
+   "date": "2026-12-02 22:09",
+   "publishedAt": "2026-12-02T22:09:26+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon and Anthropic extend partnership with $5 billion more and on-premises Claude - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+   "source": "About Amazon",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+   "date": "2026-12-02 22:00",
+   "publishedAt": "2026-12-02T22:00:05+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work - SiliconANGLE",
+   "source": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSEwtRkluRUpKa1RNbEhlajlhT29tUVB4ZURPTUtkZ3BlRDlmeHRiNER4bUxkVFlfMkZhNGdrZ3Y3a3ZhZHl5WXByQ2wzZW1VTTc3WWxWdVp3VFRqaXdIdFdqQW93TGhDVmpCT294UGwxYlo1a2hKQXI1SkxBLTZ4ZDBUZjlONTN5UVVJX0xtYnl1dFRvOEpPYmVJNXQzOVg4Ml9LNHc4MW1JVUtETHFLSkY5YV9YbDZSb3Y0d3Fn?oc=5",
+   "date": "2026-12-02 22:00",
+   "publishedAt": "2026-12-02T22:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work - SiliconANGLE",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "date": "2026-12-02 22:00",
+   "publishedAt": "2026-12-02T22:00:00+08:00",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "TechCrunch"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    }
+   }
+  },
+  {
+   "title": "AWS re:Invent 2026 Sam Altman 現身 AWS 與 OpenAI 擴大 AI 合作 - unwire",
+   "source": "unwire",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkFKNEZPcGVoUmVuYWtYQWlUdTRfNVk5SWVETWFpWktpOGs4T3E1THU3SnRkNW8yVjk4SHQ2QXdlNU9CbExGNVlKdHFzTUZ3WE8ybE1keGdPWk15QzRlUUp0VjI0TFlBNFJjOUtsMl8xdzRGUjBQeXl6Uk8zRTJXdV9vZ3V5cUgwR1RMb1JKVEhMaVhtaTRtTA?oc=5",
+   "date": "2026-12-02 21:52",
+   "publishedAt": "2026-12-02T21:52:58+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS re:Invent 2026 Sam Altman 現身 AWS 與 OpenAI 擴大 AI 合作 - unwire",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock in public preview - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rcndNUktGc2E4U2FxWDBCbGQzNmRlcGx0cVVFbTEySktsLVY2VUJaSFA0aEdQUkhEUG5aclBDNkFxa3g3NjRIcktfTTM0ZWpBd3lSZGtpSDdLTlB1VWtEa2V4dV8ybmwwMnQ1dHNHajQtZw?oc=5",
+   "date": "2026-12-02 21:52",
+   "publishedAt": "2026-12-02T21:52:20+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic brings Claude Managed Agents to Amazon Bedrock in public preview - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work - MarkTechPost",
+   "source": "MarkTechPost",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+   "date": "2026-12-02 21:42",
+   "publishedAt": "2026-12-02T21:42:13+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work - MarkTechPost",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Veracode Joins NVIDIA Nemotron Push for Safer AI Code - App Developer Magazine",
+   "source": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYlZJajE4SjJiZ1ROWHFzM1laS1NyR3Y4bml5TVM1Z1pqcG95R2l3NDltMlRnczE2Vk1kSDlYR3N5c2FQZjAzWUw1M3pkZkxZVFpYUjB0U3dvVG1WVU9tTUFnTnRFZUJlVVo4R1h2RExENGJHRWJkYzFib1VRdmo0QmFyOVl0MV9Yc18tOEpQak0?oc=5",
+   "date": "2026-12-02 21:41",
+   "publishedAt": "2026-12-02T21:41:29+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Veracode Joins NVIDIA Nemotron Push for Safer AI Code - App Developer Magazine",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英「最難」資安測試花5個月打造OpenAI模型6小時內破解| 全球財經| 全球 - udn",
+   "source": "udn",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QXzk1TzFlc3FETTZ3NjRFT2JlQkJOaTlKQkYzT1pTdVY1RzNWUVpQUGtVWlZ2YWItUFMwbG93cjMxN19adWVsNUdDYzMtQUdw?oc=5",
+   "date": "2026-12-02 21:37",
+   "publishedAt": "2026-12-02T21:37:09+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英「最難」資安測試花5個月打造OpenAI模型6小時內破解| 全球財經| 全球 - udn",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind Adds Literature Search Tools To Antigravity - Dataconomy",
+   "source": "Dataconomy",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX29Yd2NkMnBGWFhTY01YNDhTT2V3ZUFNVjF0TVdoRjRsUGRYejhXZG1GdVpyaERkS0FmZFJXZlU2RTVEaFVjTUF0NEtndHpXaTB6anpZeEJ3bFNIeElUMVRfV3NXaXZSa0ZDRWxCNGZobHlOS2tkYjJKNnFTc29VeVlLXzVmalYwdFZocXhhSlYxQjF5VGxlM0dR?oc=5",
+   "date": "2026-12-02 21:32",
+   "publishedAt": "2026-12-02T21:32:46+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google DeepMind Adds Literature Search Tools To Antigravity - Dataconomy",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Launches Claude on Apple Watch, Giving AI Chatbot Access to Your Calendar and Location - www.techtimes.co.uk",
+   "source": "www.techtimes.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hHaVU1Q2J5eUlpdC1qT1FoZkd4RXo2dUhENmVjLTMtM1B3aEFLanAteGZ5dTRSSzYxcmtXa01DUGVBVTFRUEk5b0YyUnhfRlpzS2xFU1FSaXAtMG5uOFlISWZmaWVVQXFlRDJPTGpRelVMS2xyUFJZdGpaMlpjYjJLNVNhQm9Gd3Fnaw?oc=5",
+   "date": "2026-12-02 21:17",
+   "publishedAt": "2026-12-02T21:17:43+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Launches Claude on Apple Watch, Giving AI Chatbot Access to Your Calendar and Location - www.techtimes.co.uk",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic’s AI Has Found a Potential Weakness in Encryption Built for the Quantum Era - www.techtimes.co.uk",
+   "source": "www.techtimes.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEJqM1V2aV9abFoyb0o4eHlpbVlzVTZLSG9haUE3cFNOZktNcmI3ajItUFpLOGpIOW1CeHBON0VmZUpDZVFteVFiWGc1eHdzTmd3MGFOd0lPMTd6MWd3TXk5MmdzNDZYV0RZSXJlT3pFZ2d2OFlNZEdIMnZCWHFfR3hFUGQtUDViS3V4SFJPZzJrcFhKX2kwdXZR?oc=5",
+   "date": "2026-12-02 21:13",
+   "publishedAt": "2026-12-02T21:13:16+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic’s AI Has Found a Potential Weakness in Encryption Built for the Quantum Era - www.techtimes.co.uk",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "date": "2026-12-02 21:01",
+   "publishedAt": "2026-12-02T21:01:50+08:00",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+     "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    }
+   }
+  },
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "date": "2026-12-02 21:00",
+   "publishedAt": "2026-12-02T21:00:00+08:00",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai",
+    "anthropic",
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+    }
+   }
+  },
+  {
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "date": "2026-12-02 20:27",
+   "publishedAt": "2026-12-02T20:27:57+08:00",
+   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, whi",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+     "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, whi"
+    }
+   }
+  },
+  {
+   "title": "OpenAI's latest models crack UK's toughest cyber challenge in hours - Computing UK",
+   "source": "Computing UK",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2s3ZUNIYWlMLTQtSHg2a0NvRl9jbkUwTldOYVN2T2JpdEFKWmFULWVOejN2bUhKSUhtcThsanBfbi03RzBjWUdwQmV6Y0Nod2pwcnNlbjdpRGs5WFk0NXFwcEt5WFJuWGJaZ2tuVTNHZEJSa1RIcUpvVjhyOE0xSkpCYnhZZDMzMmxYT25XSE9rTGJoRjd4OGF4WkpLZnFubFZFa25QQlJpb0lSYW0tRWRaWjA?oc=5",
+   "date": "2026-12-02 20:24",
+   "publishedAt": "2026-12-02T20:24:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI's latest models crack UK's toughest cyber challenge in hours - Computing UK",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
