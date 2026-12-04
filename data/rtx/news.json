@@ -1,9 +1,9 @@
 {
  "channel": "rtx",
  "version": "v26",
- "fetchedAt": "2026-12-04T05:20:08.348516+08:00",
- "edition": "2026-12-04",
- "count": 28,
+ "fetchedAt": "2026-12-05T05:24:25.200739+08:00",
+ "edition": "2026-12-05",
+ "count": 18,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,58 +16,244 @@
   "it"
  ],
  "byGroup": {
-  "asus": 2,
+  "asus": 5,
   "acer": 0,
-  "hp": 0,
-  "msi": 2,
+  "hp": 1,
+  "msi": 3,
   "dell": 1,
-  "lenovo": 1,
+  "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 1,
-  "nvidia": 18
+  "nvidia": 6
  },
  "byLine": {},
  "items": [
   {
-   "title": "Intel vs AMD vs Nvidia vs Snapdragon vs Apple: Best Laptop CPU 2026",
-   "source": "YouTube · Gik World TV",
-   "url": "https://www.youtube.com/watch?v=R7aAM28LIyE",
-   "date": "2026-12-04 03:00",
-   "publishedAt": "2026-12-04T03:00:34+08:00",
-   "summary": "Intel vs AMD vs Nvidia vs Snapdragon vs Apple: which is the best laptop processor in 2026? Intel Panther Lake, AMD Strix Halo, Nvidia RTX Spark, Qualcomm Snapdragon X2 Elite and Apple M5 fight in 7 ro",
+   "title": "Don't Buy 128GB for Local AI (You don't need it)",
+   "source": "YouTube · Measured Locally",
+   "url": "https://www.youtube.com/watch?v=01vhav4Y_fg",
+   "date": "2026-12-05 04:55",
+   "publishedAt": "2026-12-05T04:55:48+08:00",
+   "summary": "Hi tech friends. Do you really need 128GB of memory to run competent local AI models? In my view, with the current crop of small to medium sized models, you don't need a 128 GB RTX Spark laptop, or a ",
    "models": [
     "RTX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "nvidia"
+    "other"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/R7aAM28LIyE/mqdefault.jpg",
-   "views": 116240,
-   "comments": 181,
-   "dupes": 62,
+   "image": "https://i.ytimg.com/vi/01vhav4Y_fg/mqdefault.jpg",
+   "views": 40920,
+   "comments": 113,
+   "dupes": 59,
    "also": [
-    "YouTube · Prompt Ensina | Tecnologia",
-    "YouTube · SORTIFY",
-    "YouTube · Richard Brown",
-    "YouTube · TuttoTech",
-    "YouTube · TJ Gaming",
-    "YouTube · codeMago-dot-com"
+    "YouTube · Pixels e Pistões",
+    "YouTube · Scan Computers",
+    "YouTube · TechGAIn",
+    "YouTube · ASUS Brasil",
+    "YouTube · Descubre Tu Mundo",
+    "YouTube · pilz park"
    ],
    "lines": [],
-   "score": 1364,
+   "score": 1395,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Intel vs AMD vs Nvidia vs Snapdragon vs Apple: Best Laptop CPU 2026",
-     "summary": "Intel vs AMD vs Nvidia vs Snapdragon vs Apple: which is the best laptop processor in 2026? Intel Panther Lake, AMD Strix Halo, Nvidia RTX Spark, Qualcomm Snapdragon X2 Elite and Apple M5 fight in 7 ro"
+     "title": "Don't Buy 128GB for Local AI (You don't need it)",
+     "summary": "Hi tech friends. Do you really need 128GB of memory to run competent local AI models? In my view, with the current crop of small to medium sized models, you don't need a 128 GB RTX Spark laptop, or a "
     }
    }
   },
   {
-   "title": "RTX Spark NPU: Nvidia’s Hidden Chip Has a Narrow Job - JournalArta",
+   "title": "NVIDIA announces Linux support on RTX Spark at GTC D.C. - Yahoo Tech",
+   "source": "Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTNlQlB3MjhoVkRIbV93MVY3b2U5cE1nZlQ0V003bGdldFJVWFR5N19IdENCRXF5eGkzeTc1UVpySk1YRTRwNmxUMmtRTzNuWHRDSEZVQnhRLWpQQjN5UnJsMjdjRjVxSHM3SVJXZU5HdHVEcUVIYTR0V3htNUc0aTdCLXZuNVFTNUktbHJJSXQwd3ZTLWc?oc=5",
+   "date": "2026-12-04 22:46",
+   "publishedAt": "2026-12-04T22:46:10+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA announces Linux support on RTX Spark at GTC D.C. - Yahoo Tech",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Asus ProArt GR1X miniPC with 40 Cores of Nvidia RTX Spark - KitGuru",
+   "source": "KitGuru",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUFUdUVJNkxyaWV3bHhXT0dDZnZJaHFyUjlrWTFSS3dlMVNlVG5sZzI2Z2VybXJDN3RHUUVEOTBHOXZpYkUwc1Jab3JpSktwYXpSVUN4T1JHeWtrdWM2b2F0ZnZJOUp3dXpsVEpwNHlPX183MGdveGZoRDJES1JfQndpOHZaeGNKeDlFc1hlOGxkcE9CX29maXk5V1k2b243emwzN21iUDU?oc=5",
+   "date": "2026-12-04 18:50",
+   "publishedAt": "2026-12-04T18:50:48+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Asus ProArt GR1X miniPC with 40 Cores of Nvidia RTX Spark - KitGuru",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "ASUS ProArt GR1X Review – RTX Spark Mini PC With Strong Cooling and All-Rounder Performance - Wccftech",
+   "source": "Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HYWdtVUVLSi1pX2JBNHNiQ09fcURkV1l0QndhQWpqcWhsMFF2Q1dEeGtZQTZPR0tfYUVycVY4Tng3dmVTQ3dsTXNPakxsSTE5aGtmRFBWWnduQTJlMzlNbmJsQ0dDcWRzdWlDTTQ2OWFCbDk2ZHFTNi1ic3hWbWPSAX9BVV95cUxOR2FnbVVFS0otaV9iQTRzYkNPX3FEZFdZdEJ3YUFqanFobDBRdkNXRHhrWUE2T0dLX2FFcnFWOE54N3ZlU0N3bE1zT2pMbEkxOWhrZkRQVlp3bkEyZTM5TW5ibENHQ3Fkc3VpQ000NjlhQmw5NmRxUzYtYnN4Vm1j?oc=5",
+   "date": "2026-12-04 18:20",
+   "publishedAt": "2026-12-04T18:20:08+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "ASUS ProArt GR1X Review – RTX Spark Mini PC With Strong Cooling and All-Rounder Performance - Wccftech",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Loads of titles old and new joins NVIDIA GeForce NOW streaming service as well as optimized for RTX Spark - Tech Critter",
+   "source": "Tech Critter",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DYUxmN1d1S0tiZlBXeXNNYWhGRGRZNjZTSnZ0M1RhcVVGOFVPZzBNeDZjN05MUm5TaEFHMW1WQXJTa0xrZW82bXZjZmxaWHltWm02N25LeHUyMzlBVkxVdWRSR3BNRlZDcHRISVlMSnZaSGc?oc=5",
+   "date": "2026-12-04 13:31",
+   "publishedAt": "2026-12-04T13:31:08+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Loads of titles old and new joins NVIDIA GeForce NOW streaming service as well as optimized for RTX Spark - Tech Critter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Equipped with NVIDIA RTX Spark! MSI Announces 128GB and 64GB Models of the \"EdgeMesa N AI+\" Compact AI PC - ASCII.jp",
+   "source": "ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZVNzekJicXBVMG1acXVyOFJtdVpIcEh0eHNlbkMxTE0za2JBRzdXLUczekxNMXI0ODF3dTJPek9zSXh0TW5XZ1NXY2FfTjBRd1V5d0hXUmI?oc=5",
+   "date": "2026-12-04 11:00",
+   "publishedAt": "2026-12-04T11:00:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Equipped with NVIDIA RTX Spark! MSI Announces 128GB and 64GB Models of the \"EdgeMesa N AI+\" Compact AI PC - ASCII.jp",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Asus's Nvidia RTX Spark mini PC impressed me with its local AI performance - TechRadar",
+   "source": "TechRadar",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2xBNHpQUlVoTUlOWF92eG51REpnUkZVSzM3bGdTZ3c4aTZMVHFrRFVBYjl0VWIyR2RfVmlBYlI5RkNvVkplakp5MUtfTW9VVVJTZW9sOFJfSHR5bnhXRDlvSVFUblM1WmI1YWpPLXJrU3VIZFdjQVF1S19tWjF5ZGk3RWk?oc=5",
+   "date": "2026-12-04 09:26",
+   "publishedAt": "2026-12-04T09:26:40+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Asus's Nvidia RTX Spark mini PC impressed me with its local AI performance - TechRadar",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Nvidia’s RTX Spark Has a Hidden NPU — and a Narrow Job - JournalArta",
    "source": "JournalArta",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVh4YU4zeUt3Wl9uaWFLNVNtRnF3RGxtSTNGQ1pOakYwOGNFaGZVNTFBc3FlOGUyVGE3eGRUTks4bExoMXl6WTZwT3AyMFVGZjd4US1ZUDBneGZtdFdWaWFZX3ktdnBib09BZUllUlJqSmExeWkwWnQ4c3o5NVh5eWR2R043bTZSY2x4RG51RWhINGhoaG45aFlGWkFUVDA?oc=5",
    "date": "2026-12-04 02:55",
@@ -81,7 +267,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 23,
+   "heat": 19,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -92,7 +278,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "RTX Spark NPU: Nvidia’s Hidden Chip Has a Narrow Job - JournalArta",
+     "title": "Nvidia’s RTX Spark Has a Hidden NPU — and a Narrow Job - JournalArta",
      "summary": ""
     }
    }
@@ -114,7 +300,7 @@
     "dell"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -145,7 +331,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -176,7 +362,7 @@
     "other"
    ],
    "press": false,
-   "heat": 22,
+   "heat": 18,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -207,7 +393,7 @@
     "other"
    ],
    "press": false,
-   "heat": 22,
+   "heat": 18,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -219,6 +405,68 @@
    "i18n": {
     "en": {
      "title": "Ubuntu is Coming to RTX Spark Laptops With a Dedicated, Optimized Image - It's FOSS",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "I Tried Replacing ChatGPT With Local AI on NVIDIA RTX Spark: Here’s What I Learned - Xpertpick",
+   "source": "Xpertpick",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1N4NTUtWW9lSVlQUzZpLTZfOTR6WlhZYTViVmpyMG55aFVaTWd3OEJ4V01qbVRPSW9vMEI3TW1zX3ZvM2tmOHVjcURXbTkyenZZVTBfT04zMjFjaHdfUkNjUkhwcTQ1dkhpeDN3aGlqS0pCa1B2LUJnS2xRY1paN0trRE4yNU5FUkZ4bkdacmVIdS1rYmp6ZjlLVlFqUFJJdWItN2ozYVpPZlQ4UTFQN1E0SWE5T3pBVGhLNzdVUm1Sd9IBxwFBVV95cUxNWEdxZlhpYWFaTk8xdGpJT2g3Qk95a0F2YUdHZ2Y3TnY2cVJQenhLYUZnajVLN0tJS0plR3MzSW1TUmpHcWxuU1dsWWowZFU4bHp2cGZpc2t0QzBCOUU4QmpNOGx6LVlTOWotd0gtbXVveTRfRGtOUGVIanZTa2ozQjczTHhSeDB5VkdSWGhMeG1UTnFQNm1PNUdTSEVvTThYc0FYbnN3SVE5TDIzM3hiTEJ5eXRKMzcxRHNyc3YxUldIZjBRXzFn?oc=5",
+   "date": "2026-12-03 18:21",
+   "publishedAt": "2026-12-03T18:21:23+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 18,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "I Tried Replacing ChatGPT With Local AI on NVIDIA RTX Spark: Here’s What I Learned - Xpertpick",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Spotlight: ASUS ProArt P14 with NVIDIA RTX Spark - GadgetMatch",
+   "source": "GadgetMatch",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0eEtwRU94eFEyQnNPVEtFS3p2WlJOQnVfOW5LLTI3ZWJ0SVFtZ0xDeF9oTU0wdlBVYzVmTzFoNHlSWmJ3NmxxM1JnLTd1djV1S1NlT3pkb0h4bGN3TDVscVQ3bTVaYy10NVlFZnYzazlLSG5LOG9zd1ctQQ?oc=5",
+   "date": "2026-12-03 16:00",
+   "publishedAt": "2026-12-03T16:00:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 17,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Spotlight: ASUS ProArt P14 with NVIDIA RTX Spark - GadgetMatch",
      "summary": ""
     }
    }
@@ -238,7 +486,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 28,
+   "heat": 24,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -250,6 +498,37 @@
    "i18n": {
     "en": {
      "title": "MSI's Tiny RTX Spark Desktop Packs 128GB of Memory and Costs Up to $7,499 - ThePCEnthusiast",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Supercharge the AI developer in you with the HP OmniBook Ultra 16, powered by NVIDIA RTX Spark™ - TechRadar",
+   "source": "TechRadar",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnl6aFAySTlzOFg5Qy1nb3B3RkhiQVpzMVc2WHdsTlBSRWRCcUR4REhnOUFfM2NkLUVqbldGenZ5Z0lyZ3VHY1RCRExfcGJOd3lDYUliWWhZQ21CNFRrcDdfVlJSSXRVdWNWQ1BIOW82ZmRwa3R3TmE2SEd5WUN1MEFUajljTWx6ck1jUlJBRUZGc05mVHlqUw?oc=5",
+   "date": "2026-12-03 10:01",
+   "publishedAt": "2026-12-03T10:01:38+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "hp"
+   ],
+   "press": false,
+   "heat": 8,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Supercharge the AI developer in you with the HP OmniBook Ultra 16, powered by NVIDIA RTX Spark™ - TechRadar",
      "summary": ""
     }
    }
@@ -269,7 +548,7 @@
     "microsoft"
    ],
    "press": false,
-   "heat": 28,
+   "heat": 24,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -281,596 +560,6 @@
    "i18n": {
     "en": {
      "title": "A Whole AI Workbench on One Desk: Surface RTX Spark Dev Box - The Gadgeteer",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "RTX Spark Demo Tour Impressions – One small chip carrying a big ambition - Newswav",
-   "source": "Newswav",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN25nektoU1dvbXJrR2VvMnlleTh2QW5RRUVRQ1ZHNFVLNjBpQ2t5NGxScE5RZTRPN0dDbHk2anBPTDJBTEZXSHRta2VWZmJrWjQ0dTZPRWV3VVFqbzFQUDVidUl2ZFlJeGhCRWVTcFF5bjNkeFB6dFY0UTNKcXRLR19SWVQxaGZsOHdOMkxYV0tWQ2hhanhGa2pvcWFTd1h6OEZ4UERrN0UtSzlVUUNzMQ?oc=5",
-   "date": "2026-12-03 01:33",
-   "publishedAt": "2026-12-03T01:33:25+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 11,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "RTX Spark Demo Tour Impressions – One small chip carrying a big ambition - Newswav",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA Brings Linux Support to RTX Spark Laptops Starting with Ubuntu and Omarchy - Technetbook",
-   "source": "Technetbook",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTc5NUZBQXRiUzZkVWdNQ2lUYzg5bkY2ek13bGYzcENvcDZYUFROWDR5VzV0c3d3dlg3aXpEZC1qbjJQdGU3Rllfa2xNSEU2dU5iZnF4YnN0LXRldTloYWN2SFIzclF1UmgxRWJBTllNMzR2ZUlza0pVOEIwckV0UlVn?oc=5",
-   "date": "2026-12-03 01:11",
-   "publishedAt": "2026-12-03T01:11:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 19,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA Brings Linux Support to RTX Spark Laptops Starting with Ubuntu and Omarchy - Technetbook",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark Gets Linux Support and OpenShell Upgrades - https://jamonline.ph/",
-   "source": "https://jamonline.ph/",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0xLN0FhYXVjcjZidVlHSkRMWmVPdHZITmROV1c3VVQ5anJSRjA2MzIzd3c4Rk1xOVJ4bzU2ZHlSbTJKckgzT19GdmNqSnM4RXBXWVQzeFNaaEpQUmJ0TWI4TjB5cXZvb2pRbGE5MFVwOGJuV2VUYkxzVnJ4VkFGelcwSkc3d2RK?oc=5",
-   "date": "2026-12-02 23:04",
-   "publishedAt": "2026-12-02T23:04:40+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA RTX Spark Gets Linux Support and OpenShell Upgrades - https://jamonline.ph/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA Showcases RTX Spark Local AI in Bangkok - Wisevoter",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUTU4LVpYVzdzSGxydXhJVFNpU1FYdTJkTC0yM0dwUm80LXItYmVLYnl6dnkzTnB5RmJkdzJpZ1ZiZGFSSk5EVFV1bEFSUFdPVE5RdU1aejV2WjBQaVRVcjhibloxbFkza0lsWkFqYUVfcE1jb0V3SkVHZUJ4aUlXb0dYalNLQQ?oc=5",
-   "date": "2026-12-02 22:00",
-   "publishedAt": "2026-12-02T22:00:11+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA Showcases RTX Spark Local AI in Bangkok - Wisevoter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Lenovo Yoga 9N 2-in-1 16 Review: RTX Spark Laptop Provides Premium Build for a Premium Price - CNET",
-   "source": "CNET",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVJteHFETVhVNzVRQU0yejlCZ3Z1VkVmOGhjenJBNk5lUU1SUDlrVHFpeTRfNEN3V25XbGk4b1UxSzFSVnRYQm4wR3Zfckl5Ujk3Tlc5U1Q4VGdiTGdaODJabHZSU3NnZmNlZlhsQ2thb1hfc0dGSVQwVzZpRjhWY3ZOZjI1NVk4enRaMXln?oc=5",
-   "date": "2026-12-02 21:51",
-   "publishedAt": "2026-12-02T21:51:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark",
-    "Yoga 9n"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "lenovo"
-   ],
-   "press": false,
-   "heat": 34,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 3,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Lenovo Yoga 9N 2-in-1 16 Review: RTX Spark Laptop Provides Premium Build for a Premium Price - CNET",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA brings Linux support to RTX Spark systems at GTC D.C. - Tech Edition",
-   "source": "Tech Edition",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlVFMmJENzdNWE9fVG04YUVqeXhGUk1KT0VPVms1NkFWSENoaEE3cUU2eEJiNzhZd0pmWFVwLTlKYkZBY0g1RzZsbzlXUEJRQ3plUU5pMmpQOFFOaEoxbk5FbjlEd01uRngxZFBRaEt4NUkxVTVjbTcxTnlGV2Y5cEZDb0xhNl91eFJr?oc=5",
-   "date": "2026-12-02 20:54",
-   "publishedAt": "2026-12-02T20:54:46+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA brings Linux support to RTX Spark systems at GTC D.C. - Tech Edition",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Not Just Another Gaming Laptop: Here’s What RTX Spark Laptops Can Really Do - Tech Critter",
-   "source": "Tech Critter",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JRzVLR2tpSVFuTWJrbWZEeDdPMFhBZUxWd0t5TWhwcGZWU2VXNm05TVptdU5ZaVN6cVpuN1JlYmhzWTF2V3k0ZThMMXRHQmNuSjI4UlRPUGw0aE1Vak56NlRNVnlORjI5eUl2ajZkOTg1OW5Lb2Z4NHRB?oc=5",
-   "date": "2026-12-02 19:49",
-   "publishedAt": "2026-12-02T19:49:17+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Not Just Another Gaming Laptop: Here’s What RTX Spark Laptops Can Really Do - Tech Critter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA doubles down on mainstreaming personal AI through Windows at RTX Spark APAC Editors Day - Nasi Lemak Tech",
-   "source": "Nasi Lemak Tech",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlMtaEZJQTFLN1RYMklVOVJYaURBcWxaUVZHdGZWSEliZEpFYW05aTYydFJuaENYVDY5Q3E0YmZfWkNkTDd1ZXVGZGFURU54RVRscmc1WjRXSVNmbEgtRlR3OTFMdktTNlg1dWtEVWQ5VV9kOUNwelJvN2hWU1pON1dPZVZINGtsYjZ0Vw?oc=5",
-   "date": "2026-12-02 19:12",
-   "publishedAt": "2026-12-02T19:12:57+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA doubles down on mainstreaming personal AI through Windows at RTX Spark APAC Editors Day - Nasi Lemak Tech",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark裝置支援Linux實驗性版本，包含Ubuntu與Omarchy AI代理系統#模型微調(254522) - Cool3c",
-   "source": "Cool3c",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tQlMtcEU5UHhUbzFqLWFlYmV0OEkydDdXNFFRNG92TGc5T1FLem5vTXp1TTRna2dPUDM0X2lSTksxdlRoYzZfVFl1dnVUQQ?oc=5",
-   "date": "2026-12-02 16:41",
-   "publishedAt": "2026-12-02T16:41:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "應用案例",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "NVIDIA RTX Spark裝置支援Linux實驗性版本，包含Ubuntu與Omarchy AI代理系統#模型微調(254522) - Cool3c",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Ubuntu on NVIDIA RTX Spark, Canonical releases a concept image for laptops and mini PCs - Meteora Web",
-   "source": "Meteora Web",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUTBGd1JzODJ3a3VqSGNlUTRUUHpsRzhpSmQtaXhKQV9YWl9ObFdYb1EtRVhPZVNPYkdPZktTcWtvUGctZGcwT1dJejhzRmljXzNSdV9oQ25nWTFRcW1zaTljN1ZTNzhER2xGcC1ER1lmLUJVZmQ2aW5GdlNwVDVkb3FaeXVZRk1h?oc=5",
-   "date": "2026-12-02 15:45",
-   "publishedAt": "2026-12-02T15:45:52+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Ubuntu on NVIDIA RTX Spark, Canonical releases a concept image for laptops and mini PCs - Meteora Web",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark: Canonical Releases Experimental Ubuntu 26.04 LTS for ARM Notebooks with Blackwell GPU - igor´sLAB",
-   "source": "igor´sLAB",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5",
-   "date": "2026-12-02 13:00",
-   "publishedAt": "2026-12-02T13:00:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 25,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA RTX Spark: Canonical Releases Experimental Ubuntu 26.04 LTS for ARM Notebooks with Blackwell GPU - igor´sLAB",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX 平台技術與華碩ProArt 搭載 RTX Spark 規格｜喚月部落格 - moonvoke.com",
-   "source": "moonvoke.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCbWw3UjB2cDlXWk5abGpsNDZYd0d5WkVheDcxZ09HVU1wUnVUaHQzSEZYTW1jSVBWNUZwQ3lULUxURmIyWlhQdGxvSW9TQnUzcmZLSnlR?oc=5",
-   "date": "2026-12-02 12:32",
-   "publishedAt": "2026-12-02T12:32:52+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "規格效能",
-   "camps": [
-    "asus"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "NVIDIA RTX 平台技術與華碩ProArt 搭載 RTX Spark 規格｜喚月部落格 - moonvoke.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "RTX Spark Linux Support: Ubuntu Models and Setup - NeoTeo",
-   "source": "NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LMzgtT2dtRXRlNDkteXl0azF4Ym9RMGFUTV9LWVFwbURjVkViLWszSHRjQm1IWk10SDJFQ2g2ZTZ4VFJURERkZVZHMzFiRm1sTi1hbld0eXBfMkxOMTAxMkctZTdhQjNmRjJDZjFOcDRVbWdYaW5MTkRxeHpvQQ?oc=5",
-   "date": "2026-12-02 09:38",
-   "publishedAt": "2026-12-02T09:38:44+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "RTX Spark Linux Support: Ubuntu Models and Setup - NeoTeo",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Linux Users Can Now Get More Out of NVIDIA's AI-Powered RTX Spark Machines - Analytics Insight",
-   "source": "Analytics Insight",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkk0ZEp4aHZfRGxvaGxmN3dPT0x6RWg2cXY1U1Fvdkd5ck9JeXlEY2EtVEZxSGZxd1JjRW5NMHNYZDFuTjlHQUlDZVhxTVpJSmNrR2Y5TUlTa0pGR1l1YjVIaW5DNGN3N3dsLV9SVVl4c0N1ZER0M0pvelFPYlJfS25nV1VmYkR1cF85WkQ2UHpvdHlIX1piaEE4LXdfeHkyeXJ1MkpLVy0xSFVMTjJ4QtIBvgFBVV95cUxNcUVQbzJZNmlTcEhEaWpzTUJNVXZKZTkza09KcldWY0pZMHc4R0pMbUlISFg3ekpsRE1TRXRjWTRyUW9yTTVSaVNfeThpVnBUblRLQXJNODFjX0JXNmhETExzUmtNRjE0SXlmRmx5ZExWVGt4SV96Z0x6UVI2V21yeFRZUi1SdndOaGd1cW9Sb2huZjc5SG5KaXZ1dDlpdzA0RzNKOGNQRUVOV083c3V4Vkp5ZVdXSHEwSzVvc29n?oc=5",
-   "date": "2026-12-02 09:30",
-   "publishedAt": "2026-12-02T09:30:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Linux Users Can Now Get More Out of NVIDIA's AI-Powered RTX Spark Machines - Analytics Insight",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "更多 AIC 合作夥伴加入，Colorful、Palit 與 PC Partner 將推出 NVIDIA RTX Spark 迷你電腦 - BenchLife.info",
-   "source": "BenchLife.info",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG00NXhLQjkyajFrdXhEU2pERVVDaFpzSDJWYzFXai1DUlJxdFBFdllMbDdpa0VLRV9ieEdWVlR4Y0dGTzJYSzdndzlTUWRGMUJWc3JjZUpLNmUtOXBFeXhIekQ0Uy1mMTEySkoyWkxjUTh5LUJGUmQ2Nzl3RDhKZTVXb2syMlFmQ1hPRnUwTWFZYS1tVEE?oc=5",
-   "date": "2026-12-02 09:17",
-   "publishedAt": "2026-12-02T09:17:53+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "更多 AIC 合作夥伴加入，Colorful、Palit 與 PC Partner 將推出 NVIDIA RTX Spark 迷你電腦 - BenchLife.info",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark Gets Experimental Linux Support - TechBarrista",
-   "source": "TechBarrista",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VWTAwc3FEZEU4RmZaVkxBNVRUUnhoT1FmbzhGSHJ6bDFNeFg4eGpSblVpMEhOWWtyeUlBZjJYblBRbWRSWmlNSE5IZThpVkJ4NnhUbWVPV0Yyc01BekhYb2F3?oc=5",
-   "date": "2026-12-02 09:00",
-   "publishedAt": "2026-12-02T09:00:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA RTX Spark Gets Experimental Linux Support - TechBarrista",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger - TechPowerUp",
-   "source": "TechPowerUp",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSmtMRkJ0dU5PWDdqR1dpb1Q2R0lybXVOVUg0eUxnU0VmQlZOYkhvVHBiRlNjVjl3bW8xbzFuOXc5LW5QRkhtZ1VUSTBHd0U0eF9BVXlheDU3ZWowT0JaX2ZOM2J3VUh2NkRQRXhNWklCMllnT1ZrcWI1MlA0VGhrRHNOSEVZelhTX0ZfSU5iT2x6ai1OVVpGSnVNbk42d2tSRUHSAacBQVVfeXFMTzZJc0RmMzRKdUphQ2M5a2hnVmFHVkUzZVU0YTBWNm1KaEFocXRrTFRzbTVSRjZCTTJoemtEZzRvS21IYkVYYXFwZkRsbkZWNVQtNjFmWFdaTE96LUJXVG1kTUhMVk5HeHJUclh1M3JaV2UtVlVFSVFzT3JWRnRzSTJCVm16X2ZLckRzcEJ3R051ZzJ2N2k3NkN5ZUQwWGZ4OXFwZ3FJbHM?oc=5",
-   "date": "2026-12-02 07:57",
-   "publishedAt": "2026-12-02T07:57:14+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 8,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger - TechPowerUp",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Nvidia adds Linux support to RTX Spark devices - TechTimes Vietnam",
-   "source": "TechTimes Vietnam",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWNRNnlyX2U4WUJJWkdmMXRhM2FSTEhJZGVsYXBqX3VRbXVac2s4Vmg4cGlBWHBRaldZNC1wV3F1bjc2c3lqTHBHRWQxa3A3LVVRQWk5b19WWktfU3BZeWpIcWNycUR1Mld0dDQxSHZrMk5RMHlocFFwOU1lSm1jQ0pXRGNtMDVEbmxiVi1NMEpzSTdtNWRB?oc=5",
-   "date": "2026-12-02 06:03",
-   "publishedAt": "2026-12-02T06:03:59+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Nvidia adds Linux support to RTX Spark devices - TechTimes Vietnam",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally) - OMG! Ubuntu",
-   "source": "OMG! Ubuntu",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5",
-   "date": "2026-12-02 05:25",
-   "publishedAt": "2026-12-02T05:25:54+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally) - OMG! Ubuntu",
      "summary": ""
     }
    }
@@ -890,7 +579,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 6,
+   "heat": 3,
    "image": "https://cdn.mos.cms.futurecdn.net/WcAksBeSesxH7L5a8HqGLL-1920-80.jpg",
    "views": 0,
    "comments": 0,

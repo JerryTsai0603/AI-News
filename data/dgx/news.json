@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-04T05:21:29.285453+08:00",
- "edition": "2026-12-04",
- "count": 2,
+ "fetchedAt": "2026-12-05T05:25:42.836156+08:00",
+ "edition": "2026-12-05",
+ "count": 3,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -22,21 +22,23 @@
   "msi": 0,
   "dell": 0,
   "lenovo": 0,
-  "gigabyte": 1,
+  "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 1
+  "nvidia": 3
  },
  "byLine": {},
  "items": [
   {
-   "title": "NVIDIA DGX Spark: What 128GB Actually Tells You",
-   "source": "YouTube · Tested Tools Lab",
-   "url": "https://www.youtube.com/watch?v=w8IgtAlLZyM",
-   "date": "2026-12-04 04:45",
-   "publishedAt": "2026-12-04T04:45:11+08:00",
-   "summary": "NVIDIA DGX Spark has 128GB of unified memory. Here is what that capacity tells you—and the performance questions it leaves open. Original human narration and engineering commentary by @TestedToolsLab.",
+   "title": "NVIDIA DGX Spark vs Mac Studio ($5K–$7K): Which One Wins for Coding & AI?",
+   "source": "YouTube · frugle 1.7M",
+   "url": "https://www.youtube.com/watch?v=ldIX8mgU9XA",
+   "date": "2026-12-05 04:25",
+   "publishedAt": "2026-12-05T04:25:14+08:00",
+   "summary": "Spending $5,000 to $7,000 on a local AI and coding workstation in 2026? We compare the NVIDIA DGX Spark (128 GB / 4 TB GB10 Grace Blackwell) head-to-head against the comparable Apple Mac Studio (M5 Ma",
    "models": [
-    "DGX Spark"
+    "DGX Spark",
+    "GB10",
+    "Grace Blackwell"
    ],
    "tag": "影片",
    "camps": [
@@ -44,44 +46,75 @@
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/w8IgtAlLZyM/mqdefault.jpg",
-   "views": 216573,
-   "comments": 180,
-   "dupes": 41,
+   "image": "https://i.ytimg.com/vi/ldIX8mgU9XA/mqdefault.jpg",
+   "views": 301115,
+   "comments": 191,
+   "dupes": 37,
    "also": [
-    "YouTube · AI Without the Bill",
-    "YouTube · byroot",
-    "YouTube · Tensor Kiln",
-    "YouTube · Loss Function",
-    "YouTube · n0tb0t",
-    "YouTube · 陳盟升 Darks | AI Agent"
+    "YouTube · jawbreaker",
+    "YouTube · CodeWithAnjum",
+    "YouTube · Tech Noveil",
+    "YouTube · ÓrbitaTech",
+    "YouTube · RunPod Compute Hub",
+    "YouTube · Vib Tech Shorts"
    ],
    "lines": [],
-   "score": 7829,
+   "score": 8520,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "NVIDIA DGX Spark: What 128GB Actually Tells You",
-     "summary": "NVIDIA DGX Spark has 128GB of unified memory. Here is what that capacity tells you—and the performance questions it leaves open. Original human narration and engineering commentary by @TestedToolsLab."
+     "title": "NVIDIA DGX Spark vs Mac Studio ($5K–$7K): Which One Wins for Coding & AI?",
+     "summary": "Spending $5,000 to $7,000 on a local AI and coding workstation in 2026? We compare the NVIDIA DGX Spark (128 GB / 4 TB GB10 Grace Blackwell) head-to-head against the comparable Apple Mac Studio (M5 Ma"
     }
    }
   },
   {
-   "title": "GIGABYTE AI TOP ATOM brings desktop AI to GITEX - Tbreak UAE",
-   "source": "Tbreak UAE",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFZDFiRTVVSWFjU09ES3E0a2t0RWlWVXE3Y3doUUd5bFJFRldOMVdzZ1BfbVU2LWxDaWVWTlRTdldRRUpjNXJwM1M3T0hiUWI1dTZRZmExR0dfSHJFOUxKbw?oc=5",
-   "date": "2026-12-02 11:56",
-   "publishedAt": "2026-12-02T11:56:00+08:00",
+   "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+   "source": "ServeTheHome",
+   "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+   "date": "2026-12-05 03:00",
+   "publishedAt": "2026-12-05T03:00:12+08:00",
    "summary": "",
    "models": [
-    "AI TOP ATOM"
+    "GB10"
    ],
-   "tag": "產品發表",
+   "tag": "應用案例",
    "camps": [
-    "gigabyte"
+    "nvidia"
    ],
    "press": false,
-   "heat": 17,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DGX Spark 實測四款新模型：GLM-5.3-Flash、ERNIE-5.5-Flash、Ling-3.2-air、Nemotron 3.5，能取代DeepSeek V4.1 嗎 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Qa2tqTjBBTENyZEwxOERab3ZTX29aRmFYZnNFMGZjeDEwT2lxbGdnRlE3SG55ZHFmN0RqcXZtRHZBU0FKNEtTd2FqV3NyRDRlUHI5dTdpemJZQXVwdG52LS1EdTcwUy13MFpDNk5SU204X3F4ZUZsbw?oc=5",
+   "date": "2026-12-04 12:06",
+   "publishedAt": "2026-12-04T12:06:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 20,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -92,7 +125,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "GIGABYTE AI TOP ATOM brings desktop AI to GITEX - Tbreak UAE",
+     "title": "DGX Spark 實測四款新模型：GLM-5.3-Flash、ERNIE-5.5-Flash、Ling-3.2-air、Nemotron 3.5，能取代DeepSeek V4.1 嗎 - https://cyberq.tw/",
      "summary": ""
     }
    }
