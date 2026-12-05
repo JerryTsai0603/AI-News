@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-05T05:25:42.836156+08:00",
- "edition": "2026-12-05",
- "count": 3,
+ "fetchedAt": "2026-12-06T05:30:00.635512+08:00",
+ "edition": "2026-12-06",
+ "count": 5,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -24,21 +24,19 @@
   "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 3
+  "nvidia": 5
  },
  "byLine": {},
  "items": [
   {
-   "title": "NVIDIA DGX Spark vs Mac Studio ($5K–$7K): Which One Wins for Coding & AI?",
-   "source": "YouTube · frugle 1.7M",
-   "url": "https://www.youtube.com/watch?v=ldIX8mgU9XA",
-   "date": "2026-12-05 04:25",
-   "publishedAt": "2026-12-05T04:25:14+08:00",
-   "summary": "Spending $5,000 to $7,000 on a local AI and coding workstation in 2026? We compare the NVIDIA DGX Spark (128 GB / 4 TB GB10 Grace Blackwell) head-to-head against the comparable Apple Mac Studio (M5 Ma",
+   "title": "NVIDIA DGX Spark: 5 Months Later — Was It Worth $8,000?",
+   "source": "YouTube · AI Made Simple",
+   "url": "https://www.youtube.com/watch?v=GrtJ3xq67N4",
+   "date": "2026-12-06 04:06",
+   "publishedAt": "2026-12-06T04:06:43+08:00",
+   "summary": "I was spending about CA$200 a month on AI subscriptions for my coding work. Five months ago, I bought an NVIDIA DGX Spark for about CA$8,000 (including tax) to run AI models locally instead. Here's my",
    "models": [
-    "DGX Spark",
-    "GB10",
-    "Grace Blackwell"
+    "DGX Spark"
    ],
    "tag": "影片",
    "camps": [
@@ -46,25 +44,87 @@
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/ldIX8mgU9XA/mqdefault.jpg",
-   "views": 301115,
-   "comments": 191,
+   "image": "https://i.ytimg.com/vi/GrtJ3xq67N4/mqdefault.jpg",
+   "views": 340829,
+   "comments": 192,
    "dupes": 37,
    "also": [
-    "YouTube · jawbreaker",
-    "YouTube · CodeWithAnjum",
-    "YouTube · Tech Noveil",
-    "YouTube · ÓrbitaTech",
-    "YouTube · RunPod Compute Hub",
-    "YouTube · Vib Tech Shorts"
+    "YouTube · The New Empire",
+    "YouTube · Thriving in AI",
+    "YouTube · AI Without the Bill",
+    "YouTube · Aether Vale",
+    "YouTube · Antonio Esposito",
+    "YouTube · BuddhaBoi"
    ],
    "lines": [],
-   "score": 8520,
+   "score": 2972,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "NVIDIA DGX Spark vs Mac Studio ($5K–$7K): Which One Wins for Coding & AI?",
-     "summary": "Spending $5,000 to $7,000 on a local AI and coding workstation in 2026? We compare the NVIDIA DGX Spark (128 GB / 4 TB GB10 Grace Blackwell) head-to-head against the comparable Apple Mac Studio (M5 Ma"
+     "title": "NVIDIA DGX Spark: 5 Months Later — Was It Worth $8,000?",
+     "summary": "I was spending about CA$200 a month on AI subscriptions for my coding work. Five months ago, I bought an NVIDIA DGX Spark for about CA$8,000 (including tax) to run AI models locally instead. Here's my"
+    }
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S2tDdHJ5TnNfMS0wdGo1VlV4TDRTYTZENHhjVlI0aFg4cjZmN0Z6VldTUzRkbVNfODFhSW9lOUFSbFV6WHpDSEx3MWxDNlExSXZJT1BLUUZJTXFIUjUyaWc5elpEcEU1TFlIbUZ2aGJhZw?oc=5",
+   "date": "2026-12-05 15:34",
+   "publishedAt": "2026-12-05T15:34:36+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQW1TVVhGb09LNnFLeGFOcHNRSUlSOFkxYWF5Z2tXb0dyNG5NQU9aMU9HRnNrOHByOGpCN3NfdnJUekpjaFBidVZZdzNQZ1prRHp1Mmt6SVFVcjRDNndtUElVYy1Vd2w3dHc?oc=5",
+   "date": "2026-12-05 15:34",
+   "publishedAt": "2026-12-05T15:34:36+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
+     "summary": ""
     }
    }
   },
@@ -83,7 +143,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 15,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -114,7 +174,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 17,
    "image": "",
    "views": 0,
    "comments": 0,
