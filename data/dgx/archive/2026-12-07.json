@@ -1,0 +1,163 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-07T05:34:29.409178+08:00",
+ "edition": "2026-12-07",
+ "count": 4,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 4
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
+   "source": "YouTube · Raymundo Ojeda",
+   "url": "https://www.youtube.com/watch?v=6S_RJRZyE98",
+   "date": "2026-12-07 04:03",
+   "publishedAt": "2026-12-07T04:03:55+08:00",
+   "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it ",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/6S_RJRZyE98/mqdefault.jpg",
+   "views": 27526,
+   "comments": 29,
+   "dupes": 32,
+   "also": [
+    "YouTube · jawbreaker",
+    "YouTube · AI Made Simple",
+    "YouTube · RHT",
+    "YouTube · がじぇおたTube",
+    "YouTube · TheAywengo",
+    "YouTube · 興澤發人工智慧"
+   ],
+   "lines": [],
+   "score": 198,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
+     "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it "
+    }
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S2tDdHJ5TnNfMS0wdGo1VlV4TDRTYTZENHhjVlI0aFg4cjZmN0Z6VldTUzRkbVNfODFhSW9lOUFSbFV6WHpDSEx3MWxDNlExSXZJT1BLUUZJTXFIUjUyaWc5elpEcEU1TFlIbUZ2aGJhZw?oc=5",
+   "date": "2026-12-05 15:34",
+   "publishedAt": "2026-12-05T15:34:36+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 17,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQW1TVVhGb09LNnFLeGFOcHNRSUlSOFkxYWF5Z2tXb0dyNG5NQU9aMU9HRnNrOHByOGpCN3NfdnJUekpjaFBidVZZdzNQZ1prRHp1Mmt6SVFVcjRDNndtUElVYy1Vd2w3dHc?oc=5",
+   "date": "2026-12-05 15:34",
+   "publishedAt": "2026-12-05T15:34:36+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 9,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+   "source": "ServeTheHome",
+   "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+   "date": "2026-12-05 03:00",
+   "publishedAt": "2026-12-05T03:00:12+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 7,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-06T05:30:00.635512+08:00",
- "edition": "2026-12-06",
- "count": 5,
+ "fetchedAt": "2026-12-07T05:34:29.409178+08:00",
+ "edition": "2026-12-07",
+ "count": 4,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -24,17 +24,17 @@
   "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 5
+  "nvidia": 4
  },
  "byLine": {},
  "items": [
   {
-   "title": "NVIDIA DGX Spark: 5 Months Later — Was It Worth $8,000?",
-   "source": "YouTube · AI Made Simple",
-   "url": "https://www.youtube.com/watch?v=GrtJ3xq67N4",
-   "date": "2026-12-06 04:06",
-   "publishedAt": "2026-12-06T04:06:43+08:00",
-   "summary": "I was spending about CA$200 a month on AI subscriptions for my coding work. Five months ago, I bought an NVIDIA DGX Spark for about CA$8,000 (including tax) to run AI models locally instead. Here's my",
+   "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
+   "source": "YouTube · Raymundo Ojeda",
+   "url": "https://www.youtube.com/watch?v=6S_RJRZyE98",
+   "date": "2026-12-07 04:03",
+   "publishedAt": "2026-12-07T04:03:55+08:00",
+   "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it ",
    "models": [
     "DGX Spark"
    ],
@@ -44,25 +44,25 @@
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/GrtJ3xq67N4/mqdefault.jpg",
-   "views": 340829,
-   "comments": 192,
-   "dupes": 37,
+   "image": "https://i.ytimg.com/vi/6S_RJRZyE98/mqdefault.jpg",
+   "views": 27526,
+   "comments": 29,
+   "dupes": 32,
    "also": [
-    "YouTube · The New Empire",
-    "YouTube · Thriving in AI",
-    "YouTube · AI Without the Bill",
-    "YouTube · Aether Vale",
-    "YouTube · Antonio Esposito",
-    "YouTube · BuddhaBoi"
+    "YouTube · jawbreaker",
+    "YouTube · AI Made Simple",
+    "YouTube · RHT",
+    "YouTube · がじぇおたTube",
+    "YouTube · TheAywengo",
+    "YouTube · 興澤發人工智慧"
    ],
    "lines": [],
-   "score": 2972,
+   "score": 198,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "NVIDIA DGX Spark: 5 Months Later — Was It Worth $8,000?",
-     "summary": "I was spending about CA$200 a month on AI subscriptions for my coding work. Five months ago, I bought an NVIDIA DGX Spark for about CA$8,000 (including tax) to run AI models locally instead. Here's my"
+     "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
+     "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it "
     }
    }
   },
@@ -81,7 +81,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 21,
+   "heat": 17,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -112,7 +112,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 13,
+   "heat": 9,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -143,7 +143,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 11,
+   "heat": 7,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -155,37 +155,6 @@
    "i18n": {
     "en": {
      "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DGX Spark 實測四款新模型：GLM-5.3-Flash、ERNIE-5.5-Flash、Ling-3.2-air、Nemotron 3.5，能取代DeepSeek V4.1 嗎 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Qa2tqTjBBTENyZEwxOERab3ZTX29aRmFYZnNFMGZjeDEwT2lxbGdnRlE3SG55ZHFmN0RqcXZtRHZBU0FKNEtTd2FqV3NyRDRlUHI5dTdpemJZQXVwdG52LS1EdTcwUy13MFpDNk5SU204X3F4ZUZsbw?oc=5",
-   "date": "2026-12-04 12:06",
-   "publishedAt": "2026-12-04T12:06:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DGX Spark 實測四款新模型：GLM-5.3-Flash、ERNIE-5.5-Flash、Ling-3.2-air、Nemotron 3.5，能取代DeepSeek V4.1 嗎 - https://cyberq.tw/",
      "summary": ""
     }
    }
