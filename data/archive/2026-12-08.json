@@ -1,0 +1,1855 @@
+{
+ "channel": "models",
+ "version": "v26",
+ "fetchedAt": "2026-12-08T05:35:58.905911+08:00",
+ "edition": "2026-12-08",
+ "count": 60,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "openai": 23,
+  "anthropic": 12,
+  "google": 10,
+  "meta": 1,
+  "cn": 8,
+  "other": 30
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Nvidia's non-public deal with China may have helped DeepSeek train an AI model — TechCrunch - UA.NEWS",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWZPQ2NXU0JxWUNEajhsanZhVUV1cmEzMTV4WVlRc3pMWE41S05fMnF2S3g3bHJkNXpsZzE5THhxRm9UaFlsZ0lhX1pnTnJMVno1TW50dzNjOUMzTExiZ3g3Y1NrWlIzT2wwcUg3cTFGeEMwTld3LWNDS3dOckdmLVNXZkg2a1ExRkJtSHlxOUpFZUVZbGstVHJqcE11RjRTVGxNN2c4T3pBNHF3b3JRT211TG1QdWFCNzdYdWg2QzBZZ05qRGJuRDlVdjBwUUNt?oc=5",
+   "date": "2026-12-08 05:33",
+   "publishedAt": "2026-12-08T05:33:12+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "商業",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia's non-public deal with China may have helped DeepSeek train an AI model — TechCrunch - UA.NEWS",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "iOS 27.3 RC 啟用 HomeView 第三方 AI 支援 ChatGPT 與 Claude 預計下週可用 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DNjRRYTJOZXgzWWJSZm45aGRxcFhOREF2SkFtQzBOUnp4NFMwOE1BTjZqeUM3Y21GQjVHcTVySFotTTE0STlOYTJHbjhrVzBGOURfTEc5ZVZPRTRRT3BkYktjOXRfdEdJNWFvNHVGdU0temhWcnNGRFlZTQ?oc=5",
+   "date": "2026-12-08 05:31",
+   "publishedAt": "2026-12-08T05:31:13+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "iOS 27.3 RC 啟用 HomeView 第三方 AI 支援 ChatGPT 與 Claude 預計下週可用 - 流動日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【科技-AI-MiniMax】114 MiniMax M4 輸出單價只有 Fable 5.2 的 1/13，官方稱 24 小時寫 12 萬行瀏覽器，值得換嗎？",
+   "source": "YouTube · 安森的AI世界",
+   "url": "https://www.youtube.com/watch?v=SwQnmXfULzs",
+   "date": "2026-12-08 05:26",
+   "publishedAt": "2026-12-08T05:26:53+08:00",
+   "summary": "官方說 M4 24 小時寫出 12 萬行瀏覽器，輸出單價只有 Fable 5.2 的 1/13。🤔 便宜 13 倍，做完一件事也便宜 13 倍嗎？ 💰 輸出牌價：每百萬 token，M4 $3.10、Fable 5.2 $40，差 12.9 倍（輸出單價，不是總花費） ✍️ 獨立評測 Artificial Analysis：M4 跑完整套測試輸出約 143M token，是同價位中位數 71.1M",
+   "models": [],
+   "tag": "影片",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/SwQnmXfULzs/mqdefault.jpg",
+   "views": 31085,
+   "comments": 238,
+   "dupes": 83,
+   "also": [
+    "YouTube · Murilinhovideos",
+    "YouTube · AI、何が変わった?",
+    "YouTube · Araaf AI Lab",
+    "YouTube · Hanaa Hnain",
+    "YouTube · RabatzRudi",
+    "YouTube · ゆう AI攻略"
+   ],
+   "lines": [],
+   "score": 3675,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【科技-AI-MiniMax】114 MiniMax M4 輸出單價只有 Fable 5.2 的 1/13，官方稱 24 小時寫 12 萬行瀏覽器，值得換嗎？",
+     "summary": "官方說 M4 24 小時寫出 12 萬行瀏覽器，輸出單價只有 Fable 5.2 的 1/13。🤔 便宜 13 倍，做完一件事也便宜 13 倍嗎？ 💰 輸出牌價：每百萬 token，M4 $3.10、Fable 5.2 $40，差 12.9 倍（輸出單價，不是總花費） ✍️ 獨立評測 Artificial Analysis：M4 跑完整套測試輸出約 143M token，是同價位中位數 71.1M"
+    }
+   }
+  },
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "date": "2026-12-08 05:23",
+   "publishedAt": "2026-12-08T05:23:35+08:00",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "商業",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    }
+   }
+  },
+  {
+   "title": "昕力資訊與 HPE 簽全球 OEM 協議 台灣企業 AI 軟體將隨伺服器出貨 - 鉅聞天下",
+   "source": "鉅聞天下",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CUkhSWHVLQkxkb0pCWjNMOU9iSFRVTkxfS25pck4xbWxDaW11VmRJSmJvYTNtQmN4NDA2ZXBVYTJ1NnRzUU9UV1htaUxGSjQwS293V3gtWURJMTRlR0E?oc=5",
+   "date": "2026-12-08 05:00",
+   "publishedAt": "2026-12-08T05:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "昕力資訊與 HPE 簽全球 OEM 協議 台灣企業 AI 軟體將隨伺服器出貨 - 鉅聞天下",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Alibaba Unveils HappyWan AI Video Model - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVA2YmU3Sk5uUU5WZUZacGpIZWJXSG5iZFNCUjl5ZjVjU3FXNWpIYmJQS2I4OVVIY0Z2UFVwTlRRN1RiYjVoUDZadEM1TEgwNTJzVFltdk5kUE9SY3V6N05nTGJ4RHNFZjlRbGtyaG5FdHROS3J2UkRnLTJaZ05MWW5GUXU?oc=5",
+   "date": "2026-12-08 04:46",
+   "publishedAt": "2026-12-08T04:46:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Alibaba Unveils HappyWan AI Video Model - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "美當局擬收緊AI密碼學研究 OpenAI Google Anthropic傳已應要求暫停 - am730",
+   "source": "am730",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQZF9oaGNJc2ZJd3J4djN5aDROZVI0LWFXUzJuTjhrQWxSMFFoTi1ub05VZDZOR04wQzRELVN4SzlXVzUxY1pHdTRLWnQ2bnJhSTk3VkxKNDUwel93N3F1aHdWWXJzOVp1QV9RODdNUmF4bHc3N3BKa1k5cC11R1dUcEt2OW1qZElCa1h6dmxzSGJtQ3psREdGeUNTUTFaSGJIR211aDhVUE5TYjVIcEYwa25BLVQydlZRc0RCMk1nWE8xSm5rQ2N6Zk9fMFp2Mmhvamo1eWRRbkRDRHBMTTdxZHR6b0pSVHI4TUdpQkNUbGRBbnBOcGx4eTF5ak1zc2M1aTY5cVozRFJDNVFXR0lycVhHS1dVQjhyRDNrRkN0eDBtZ0tXcTAzMFhOWWd3cy16aFptNDJyZTJYVmtER09SYlJNdWxtRHYxcF9meXB4Mi1TNEFEN1ZBekpBVFk?oc=5",
+   "date": "2026-12-08 04:00",
+   "publishedAt": "2026-12-08T04:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai",
+    "anthropic",
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "美當局擬收緊AI密碼學研究 OpenAI Google Anthropic傳已應要求暫停 - am730",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini API 預覽對話中途更新指令 開發者可沿用同一段對話 - 鉅聞天下",
+   "source": "鉅聞天下",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5QWtoQnJsb2hKazV5RU5FbF8yTUFYNDRqWk1zaGVQdDVLTF9ocFBZN05Na0Y3M19KQ3VDaDNBbDFSZ3pOV0R6OUZJNWk0SW4zeE1EOWZhakdPOW9KR2c?oc=5",
+   "date": "2026-12-08 04:00",
+   "publishedAt": "2026-12-08T04:00:00+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Gemini API 預覽對話中途更新指令 開發者可沿用同一段對話 - 鉅聞天下",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "date": "2026-12-08 04:00",
+   "publishedAt": "2026-12-08T04:00:00+08:00",
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Suno wants to redefine what counts as AI-generated music with new label",
+     "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    }
+   }
+  },
+  {
+   "title": "DeepSeek and Zhipu Models Complied More With Harmful Requests - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVndZTFlfRHpIeXZ5Ykt2OGxvWmZQM1ZlS2xwWW5rUjh6M3ZqNkI3b00yYnNhRWczMVRrdks1QWkxVV9lczNDZ2pvLVRxQ0RsQ3U0QkwyaFpWaDg?oc=5",
+   "date": "2026-12-08 03:46",
+   "publishedAt": "2026-12-08T03:46:16+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek and Zhipu Models Complied More With Harmful Requests - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI model routing can cut enterprise inference costs by up to 85% - Beinsure",
+   "source": "Beinsure",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemVaQnY0SlVGWGpEY1YwTFdVLU84RDIwOXhKcXh6RWVXX09aSG1OTzV2Rk15ckNSd2lMc2VQLWV2NDlUaF9hZzFzWktoOU5rZkpCWF9BY2hUS1YxZXdTOUVUZWM0c0VfNUM0N2VCMDQzWFUwRnRjQlVfT2pjdHVYdnU1MzBRaExBNkFyMXhJcnhicWlY?oc=5",
+   "date": "2026-12-08 03:32",
+   "publishedAt": "2026-12-08T03:32:44+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI model routing can cut enterprise inference costs by up to 85% - Beinsure",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic brings Claude AI assistant directly to Apple Watch ahead of Siri AI expansion - MacDailyNews",
+   "source": "MacDailyNews",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU000X2N0c3lPM3dsMllyejlJc0ZOYVBtMnptM0l3aHd6eF94RFhqTUlxQTJiMkFSUkI1MVNvVC1XcnJFVE9SVEdoV1pKMk9lTlBIUGxfc0xYaTNzS2FLVThaOGtYSVdLTWNrSElVaTRFUkxyQ2FSaTA2SU8zMkk0UEpBTnpLdjU1TDdCeDlyM21ZbGlfUkxRRFM4U0s3OC0xS0l1VDhLOE90UGpRNEZsTldCRUZFUnUwTlhueUhGZzN3Z9IBxwFBVV95cUxOYl9qcDdQc3M4NW0xM3Nta3liRTc2YW5SaW5mYmxaSDJjbkJKQW45akVKQU9MMFdDVnhnQ2JNMFBCbWlvZ2RxSVdTTUtoaDlaeG41WjIxRlIyWlM1aWFRaHFSNUk4dk9ya2RZcmtpQzRhYTBLd3g4SHhTZWJQdjNSbjgzR0FhWFZPb0o4U0lyMV9zZEg1VmlCNGJLT1VReDhMTUtyTi1fdkFQZWdSb1UyZExHR0hrNDlHMUtBcng5WG51TElIeWtR?oc=5",
+   "date": "2026-12-08 03:30",
+   "publishedAt": "2026-12-08T03:30:06+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic brings Claude AI assistant directly to Apple Watch ahead of Siri AI expansion - MacDailyNews",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Cuts ChatGPT Enterprise Usage Costs by 50% for California Agencies - TechRepublic",
+   "source": "TechRepublic",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenRRaWJSQUNIcmJJOG9Od2R5NU9tWVRsZl81cThELWhGNWNGd3ZuZXdrWnk1bXA2UVZwZURzdnE3Z3AzQ214cm1pcXQ4c2ZlTFlLVnZIbjhaWFZQTU5XdUsteU84d2pmSGFZNE00Z2NIQWlwbmFseURiSFJNTE5VTU1GNzctMXpnbkRWYkJpQlc?oc=5",
+   "date": "2026-12-08 03:08",
+   "publishedAt": "2026-12-08T03:08:17+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Cuts ChatGPT Enterprise Usage Costs by 50% for California Agencies - TechRepublic",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "輝達、微軟、OpenAI 結盟，讓 AI 代理跨平台共享資料 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JbmM5VFNFN0NYQUtKdlVFdEg5eWZIb3oyNlpGN182Wi1WdExrS0JCblRWNWxZQ1ZPVGNaaFEyLUR3NS01UEMtUGJTX19mMWpxaFlsZC1FQ19yQjFkbUk5aWpwWG9RTURORXZuSWl0TjhyMC1CdS1TY1B3?oc=5",
+   "date": "2026-12-08 03:05",
+   "publishedAt": "2026-12-08T03:05:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "輝達、微軟、OpenAI 結盟，讓 AI 代理跨平台共享資料 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "《要塞英雄》新造型被指 AI 生成 CEO 回應「我們全押 AI」火上加油 - GANK 電玩誌",
+   "source": "GANK 電玩誌",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPV01lMW9NZVRQRnpQQ1hQcnNrM2pEdU8ycVFmcktYOGF5RGlSZW9vcWVwdkthX3VOdXNua3hWeVhQXzF0Wlcyb2dUeDdIR0Q5UTJvS1E2ZERnZUx5WUMzUjI1STBHaTFBSFBZQmZsYzdoMzJnR0JFMVJwc19ackVvSEI3aVJHa3V0U0h4MVVVNjJDQ2hWS25MczVaandLVmJkY1NpNGx6UEdFQjF1NGhfckpSeGRLTEFaLTNubDJJdURsMHRHLTVqeVlmR1hBQ0FxUVd1VmxFNVRCVGd5c0UxQi03S2Zzc3dEOTBCN21GdXl6VE5pV1p1TS1fTDFlN21GQnhLMy1BRWh1c3FnSzdjRkNUWnkxT3RUVjFudjhLQXNjcVUzVTlHcVNBbXhFekJsdnJQTWs2ZE5TSGtyYWR3aDMtYTJhZDZ0UkZhMnVJaFFTNk1WUEhVOHpIdmVPcU5Sb2p0SFl1WFd1UEZma3c?oc=5",
+   "date": "2026-12-08 03:00",
+   "publishedAt": "2026-12-08T03:00:22+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "《要塞英雄》新造型被指 AI 生成 CEO 回應「我們全押 AI」火上加油 - GANK 電玩誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI 生成假鱷魚照片惹官非！新加坡判緬甸男子入獄五星期 - DCFever.com",
+   "source": "DCFever.com",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Qm81Z29MMDR3d09DOU1ESGRKSENOQmJFWWF3SGZ3TW1UWm9SczFJdkt0akN5Y2xNSU1oQmdfemFaSXRKQ1BZM2U2OFJ6M3hhYlZiTWRuVFBVOGhmZm9r?oc=5",
+   "date": "2026-12-08 03:00",
+   "publishedAt": "2026-12-08T03:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI 生成假鱷魚照片惹官非！新加坡判緬甸男子入獄五星期 - DCFever.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic's Models Silently Override Lawful User Instructions Far More Than Other Models, Finds Paper - OfficeChai",
+   "source": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUNlSy1EZXl0NVVMYXBGTXJtOURBcS1OaW1yQW04NmlfNlRaU2ZEYzVzcFZBTEdwTXQ4X2RnZnpHNHJmUTBweWZFRTlIdHoyOUZvR2doQS1BVGpmQl85R3k1Vnl3TTlUblN3aXZjdE94c2dxLVZXdF9NWFJUWXNfZFdOa0JNa2dTeE95VExDcHhHbmN1NnAtQ1JaRW1VeHNvV09fUmw2c1hxNDZuVlNOdHZMQTYzX0xpYWxncUtDaWlXVDlJ?oc=5",
+   "date": "2026-12-08 02:54",
+   "publishedAt": "2026-12-08T02:54:19+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic's Models Silently Override Lawful User Instructions Far More Than Other Models, Finds Paper - OfficeChai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "輝達、微軟及OpenAI組聯盟 推進AI智能體互通 - 新城廣播",
+   "source": "新城廣播",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1NLN0lELW1DRzRVTkN1Y3RKenhNRVpscVZYVUI1VEx3eDFoSkIwbXVxWnR3ajYzSkVyeW9US28xUmdvUXg0Z0RVckFOM0U5eEo5a0dGVG5vU2pWWmxoSFBYQ25ZSjk4T1dEaF93UlYxLWxyT0I0RTZZNXJiTkRTZkM5eVRYd19lSlVRWFlucGdpWWk0?oc=5",
+   "date": "2026-12-08 02:50",
+   "publishedAt": "2026-12-08T02:50:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "輝達、微軟及OpenAI組聯盟 推進AI智能體互通 - 新城廣播",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseHlEYlZxWE9uYjl1Q0tlbjlmU0RuTnpsaU0xV2MtMm9IY1dzdnAwYzJWbWxud3Zzd1FUdzdfRl9ValpB?oc=5",
+   "date": "2026-12-08 02:49",
+   "publishedAt": "2026-12-08T02:49:46+08:00",
+   "summary": "",
+   "models": [
+    "Llama"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "meta"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英偉達、OpenAI 和微軟將組建聯盟，推動人工智能代理的互操作性 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aWGdXRHpFWDRJNkJjemlCeW11X3JpZmIxdFdZc2xILVlJR3JUWjA1TjB0MVktM1VvUC1HbkZZT0U0STZFZmNGMWxCX2ZSNUxxdjIteW1DLVRPRllhZVpzV2RZTHlHNFlVLTBBdkZHbWt0eERLdUJr?oc=5",
+   "date": "2026-12-08 02:39",
+   "publishedAt": "2026-12-08T02:39:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英偉達、OpenAI 和微軟將組建聯盟，推動人工智能代理的互操作性 - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6 Astra solves 49 of 50 theoretical physics problems - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3FVN1EtUmRpWFhlWGlaNmJXazhLT1BhamVGdFpqb2t4eFVQUV9GQmdWUGlaVXpWVFFtLTZqRUNoZmJKMGNNaEhLdVUwRTRkS2VOR19Ka3k4Z2VCS2J5UVVYbzh4NFVFSzJRRWdBaVdwTWd4c2M0MXZ4SnBwcV9TR2wtNFl5Mm80VDB0SjhzczEwdUNlbllTZi1TWEp0NEtzNGc?oc=5",
+   "date": "2026-12-08 02:35",
+   "publishedAt": "2026-12-08T02:35:57+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-6 Astra solves 49 of 50 theoretical physics problems - Pasquale Pillitteri",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "source": "MIT Tech Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "date": "2026-12-08 02:28",
+   "publishedAt": "2026-12-08T02:28:21+08:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be"
+    }
+   }
+  },
+  {
+   "title": "美官方要防 AI 解密失控 Google、OpenAI、Anthropic 已暫停相關研究 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91amRtLU13T0xkSlhLbUlEV3JYLTJ2NE1hWGQ0eGh4ems2VXBROFVoME5ROEY5M053bTNBZUs5Z0VyNS1uSGlmZm5DMVE?oc=5",
+   "date": "2026-12-08 02:27",
+   "publishedAt": "2026-12-08T02:27:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai",
+    "anthropic",
+    "google"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "美官方要防 AI 解密失控 Google、OpenAI、Anthropic 已暫停相關研究 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "date": "2026-12-08 02:26",
+   "publishedAt": "2026-12-08T02:26:12+08:00",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and"
+    }
+   }
+  },
+  {
+   "title": "美官方防AI解密失控暫停Google、OpenAI、Anthropic相關研究| 全球財經| 全球 - UDN",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSOUNxQmY4SjZwNXpHY2l0YmU2eEJydFdSZ2M2czVNeFZFc3FHTGhoQVlQazZKSlJSZUlMaW01Tnp3VDZEbHpRV3lFcmxNY2JI?oc=5",
+   "date": "2026-12-08 02:19",
+   "publishedAt": "2026-12-08T02:19:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai",
+    "anthropic",
+    "google"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "美官方防AI解密失控暫停Google、OpenAI、Anthropic相關研究| 全球財經| 全球 - UDN",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-4o, GPT-4o mini and GPT-4.1 shut down in the API on January 14. Here is how to move to GPT-6 Luna - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3lwSWhlUC1BQ05ydjdLTDRTaE93b1U5VGJLdFFxN056b2RNUFlYRjhYRzl0QU85TEdzeE5sTHZRS2FLMUQzZEF6cjhIOGxRYkFBZ3dpWjFmU3hXbm1vVmR1ZVdNQU9YWEQ0dF95Qjg3OHVfZ25vZW16RXpwYXBhTC0tVVhmSnpIUVhPSUN1X2VyR1k?oc=5",
+   "date": "2026-12-08 02:16",
+   "publishedAt": "2026-12-08T02:16:49+08:00",
+   "summary": "",
+   "models": [
+    "GPT-4"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-4o, GPT-4o mini and GPT-4.1 shut down in the API on January 14. Here is how to move to GPT-6 Luna - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Usage Limits: Session, Weekly and Message Caps - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuRU1sWDNJbzV5dlhaUGZDRXRzUzN1eFRhVmpORFJ5TlVMREpENHRXNFVBSGpPMTJGRk9famxhWmxLd1dIS3ZncTJ2b1BoWlQ3U1E?oc=5",
+   "date": "2026-12-08 02:11",
+   "publishedAt": "2026-12-08T02:11:50+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Usage Limits: Session, Weekly and Message Caps - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them - ADWEEK",
+   "source": "ADWEEK",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUmZ6ODFNT1VwYmhWWVBSX3FGWnpUUFNRX2h6akZjNl84WkRZLTBHNURUei1IY2MyX1JibnR5Q0JxNmE3Q214MUJqOWJjeEZYLVpNSjJybHpPalZSaDJqUUlGYTVYd3Y0ZGNZSXp6Q1Q?oc=5",
+   "date": "2026-12-08 02:10",
+   "publishedAt": "2026-12-08T02:10:42+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them - ADWEEK",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Jensen Huang Tells Congress DeepSeek Is Not Dangerous by Itself - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CUjRMNEhUN0hnenNUOUZaQWgtLVZoQ3V0WDVoTGJJVTRyd2RMZno3QWdLdTRPbzRlUUJ5TkpoNV8xVXlUQng2YkQ5SS02NGI4clN5UHBKYjdnOUE?oc=5",
+   "date": "2026-12-08 02:09",
+   "publishedAt": "2026-12-08T02:09:56+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Jensen Huang Tells Congress DeepSeek Is Not Dangerous by Itself - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Nvidia’s Jensen Huang tells Congress DeepSeek is not dangerous on its own - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13T1hZRnNsZy10RE1SYzFIdFVMUEJGV0ZOWTZWeTJkT08tS3llckZMYnloaHBWRjFVcnhTX0tNaWgyMER0eHpDN2ZReEVURHoydUg5MDJIbFltbl9lWkFyVVFpay11NUVpa3BNTjcwcUhuUzQ?oc=5",
+   "date": "2026-12-08 02:07",
+   "publishedAt": "2026-12-08T02:07:08+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia’s Jensen Huang tells Congress DeepSeek is not dangerous on its own - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "date": "2026-12-08 02:00",
+   "publishedAt": "2026-12-08T02:00:00+08:00",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+    }
+   }
+  },
+  {
+   "title": "Anthropic 挺暫停 AI 發展 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xNXVjNl9xZFVzcFF6YW5GUDNOX19JNU1jbld2RkF5WUJYQVZ0dXMtbXJ5X1pYeFVkTXdHV0pwSjlBaGVOeWdsMjN1MnE?oc=5",
+   "date": "2026-12-08 01:52",
+   "publishedAt": "2026-12-08T01:52:20+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "經濟日報"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic 挺暫停 AI 發展 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI Value Per Task: Nadella's Cost-to-Outcome Idea - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMk52d0xtRGlTbmZQZTR4Y3lBMGtWWjVnMjFoTXZaTkg5QlJPUDJWYUpEdW9ZMGxSZ1FIRmRGc0s2NFhmSzZtV2tCeTVlWURDQnZkeHd0YkF3dWVmdjdwR1NYYmFfUXJzcmR6Y05LQnlOYUFhc1JhWUdGbjdQa1dEU3dackpnRDg?oc=5",
+   "date": "2026-12-08 01:47",
+   "publishedAt": "2026-12-08T01:47:44+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI Value Per Task: Nadella's Cost-to-Outcome Idea - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【即時新聞】Anthropic(ANT)與OpenAI揪出銀行加密漏洞，美國官方急籲資安升級，股價大漲逾4%！ - CMoney",
+   "source": "CMoney",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44QnBidWl6SkNBUkQ5UHVVbjZmdkJwZGZWdmI1d3d0UU0zZXZTb3B4OGhaLW9lc0k2QTBnb1YyNWsyU3VZTFJKc1VSM2dXSzR4MlFhQUE1YzQ?oc=5",
+   "date": "2026-12-08 01:44",
+   "publishedAt": "2026-12-08T01:44:12+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 30,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [
+    "CMoney投資網誌"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【即時新聞】Anthropic(ANT)與OpenAI揪出銀行加密漏洞，美國官方急籲資安升級，股價大漲逾4%！ - CMoney",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Huang tells Congress DeepSeek 'by itself is not dangerous,' prefers US-made open models - digitimes",
+   "source": "digitimes",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2ZOcmRQS2ZBWkQ5UlNVYzRzaGZQaGl5RmNrM2pOa3VsMTVwMHZsblBBNkpoa2FORHNaMnpPUE5uZHpmZm1IazhaUnRyU1VoaDNhSFJ4bGNja3NQX1Vnd3hqTUtSTmppRUkxSU52Tmh4eEhEOVgyYnpEY0N3eHEzTzFYeXpjc3l5eTNiWGlPdlBwcDcxMHdn?oc=5",
+   "date": "2026-12-08 01:33",
+   "publishedAt": "2026-12-08T01:33:00+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Huang tells Congress DeepSeek 'by itself is not dangerous,' prefers US-made open models - digitimes",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "據《彭博新聞》報導，英偉達、OpenAI和微軟將組建一個聯盟，以實現人工智能代理之間的互操作性 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KcGJCSnFQYktUeUhEMnIxNWpvRkltTy1FbENpcFhycmZHclhVQUhLQWhuS204TTNaOU5ZU2k3UnE1N2pWMVBsOGtfZGptQndVZkN2bV80cVpOYVd0WlozeXk3Mm02Sl8tdnBHQmgteWdQQlNsQUVB?oc=5",
+   "date": "2026-12-08 01:30",
+   "publishedAt": "2026-12-08T01:30:30+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "據《彭博新聞》報導，英偉達、OpenAI和微軟將組建一個聯盟，以實現人工智能代理之間的互操作性 - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Nvidia, OpenAI et Microsoft vont former un consortium visant à assurer l'interopérabilité des agents d'IA, selon Bloomberg News - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42RjMwb2dYM1dpUjAzUlg4bDNHeWVCbHpEeGkzQUx3VmdoMUtTTEZIWnRkYkcza0JFaVRFaUROV3ZFX1MxVnVoUHpWb3RFSmFNNVlWYjRkaGdYN0VsaThkZFEyeTd6SHNCeWlNT0t4T2dlUU1iN1Vv?oc=5",
+   "date": "2026-12-08 01:30",
+   "publishedAt": "2026-12-08T01:30:07+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia, OpenAI et Microsoft vont former un consortium visant à assurer l'interopérabilité des agents d'IA, selon Bloomberg News - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek-V3.2 Pulls 13.5M Downloads: 61 Open-Weight Models Over 100B - HackerNoon",
+   "source": "HackerNoon",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkFwT2Y4aDdueXJwb1VOWUpFcE4xS1JlOUxfMlQ5UTR5R25CM09Db1dFOWQxMXN1SE9BdWZIeG0zNVhxTG1aT1VuQ1Q5RGNEWmVhSEVrVEJ1amc5Z2dyNS1qVF8yNjVKaE9ENXdFUDRMM1RyNV9lRW53TXgwNkExekwtQUZJeUsyd3pFLVBIQkF3dw?oc=5",
+   "date": "2026-12-08 01:21",
+   "publishedAt": "2026-12-08T01:21:13+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek-V3.2 Pulls 13.5M Downloads: 61 Open-Weight Models Over 100B - HackerNoon",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI reshapes enzyme discovery, optimization and de novo design - EurekAlert!",
+   "source": "EurekAlert!",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wcWpaaG0wSTJvOVF2U3NCaEhNS2Z3Y3R2WGJCSGtuZEp4V0dybXVGZ1lVZjJVRXQxTkg5ajNyLTItWk9CMW1rMmplNnZmZ3ZGZkEwTGlsc0R0UnZu?oc=5",
+   "date": "2026-12-08 01:18",
+   "publishedAt": "2026-12-08T01:18:33+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI reshapes enzyme discovery, optimization and de novo design - EurekAlert!",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英偉達OpenAI與微軟聯手 提升AI智能體實用性 - 觀點網",
+   "source": "觀點網",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rLUZES1k3NTI1QnlZVS12My1hZUFMV2RIY1NXSVkyZFlXcmFucUFOaDdvdmRyS243MWF2LTRLSHh0dlVNaW4tamhpVEx0bDNPc2xjV3BJZGFZSHI0cFN0dEJjeGQ?oc=5",
+   "date": "2026-12-08 00:59",
+   "publishedAt": "2026-12-08T00:59:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英偉達OpenAI與微軟聯手 提升AI智能體實用性 - 觀點網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "從治理到落地，一次看懂企業 AI 全貌，日辰資訊匯聚跨域戰力 - iThome",
+   "source": "iThome",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0OUs0NlIxdU9sSVlYQ3R4WUtOQUI0bnlXNGVhVUw1bkh0N2cxc1JqUnRUZzJXR0Vnb3RyRzZnRmpDaWFfTFJfdG9WUQ?oc=5",
+   "date": "2026-12-08 00:45",
+   "publishedAt": "2026-12-08T00:45:52+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "從治理到落地，一次看懂企業 AI 全貌，日辰資訊匯聚跨域戰力 - iThome",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNW5hd3lTSkpwem0wTDBHdG85U2ZxTnpZTVpwOG5JMHcwaTg4SGVwV3o0WVVKa3V0Wm1KcGd3Rnl5U2FtY09peC1wQ2dxWW1nYXRzSFFCSEQwMUp4MDA3OXktcm9GbGI5c0thcENB?oc=5",
+   "date": "2026-12-08 00:38",
+   "publishedAt": "2026-12-08T00:38:31+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考 - TechNews 科技新報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英偉達微軟OpenAI組建聯盟 推進AI智能體數據互通 - 觀點網",
+   "source": "觀點網",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5meE5kZy02TDlFYWQxUEZJM21ER0E0VlhhQU0zRGNaMlJndGFLemJOSlJkX2JMWWhsZUdBN002UlZxdmh5ZHRqSlB5QUw4V2pNR2UyX3oxNjg3SEJsTTVEUHdyU3o?oc=5",
+   "date": "2026-12-08 00:37",
+   "publishedAt": "2026-12-08T00:37:16+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英偉達微軟OpenAI組建聯盟 推進AI智能體數據互通 - 觀點網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DaRo: Post-Train 8-Step Diffusion Models From Images Alone - explainx.ai",
+   "source": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSmFRd2F3enVSSmd4S0R3YVNibHJ0dEF3ZXJxeGdNdTNpaUFGRGZWQzluLWZYdkFCWEtkNVg1aFJsXzR2WUh5QjcyZ0pMTHU2OURSMEotRUMyaGszV1VrTVNNUHBLbVpyc0ZEX3FMU2hwNWJ2WnZuaVJwWEFiMUR0bFVicGs5UnlVdVU3S2g4YkpXdm5GZ2RkdzFsTkVrMGhiSFlTem5fZkVSeXFjbnJUNnlvbU9naXI1RUFsamNDTlAwUWtwSXZfOTkwdGM?oc=5",
+   "date": "2026-12-08 00:33",
+   "publishedAt": "2026-12-08T00:33:38+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DaRo: Post-Train 8-Step Diffusion Models From Images Alone - explainx.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英偉達、微軟、OpenAI聯手組建聯盟 推進AI智能體互通 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHgzN1JwOHBHaThBcEU5dERNMUw2RzlkYUhMc0VvQkZBXzk2X2J6RmFlYWZNbXl6cXJqdjI4X3N5UWU5QXVzX1UxSC04ZGdzT1IyYU5jaVZ6RHFraEx6dkpZdldKZDJMWGVJcW5ISjB3aFJFcm5hODNYdEdSM2gyZm13ay0?oc=5",
+   "date": "2026-12-08 00:31",
+   "publishedAt": "2026-12-08T00:31:05+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英偉達、微軟、OpenAI聯手組建聯盟 推進AI智能體互通 - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "英偉達、微軟、OpenAI聯手組建聯盟推進AI智能體互通美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+   "source": "AAstocks",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNODRFRS1RWk41SDZQQXhkNDlVbFFnMmFReU1abWVYM1V6dlpUanVvOFhWcE96TFhrTU4yaHJFM05DMy1VM3ZzYUdwUjVFV2FsQmNZZmtyWFNMYUt4MmhzU2ZsaFVmY1ZlS1pjSFNHRVBBSHpxUDcyN0k5MlNNb1JKUEpsQTVxRy1HU2c?oc=5",
+   "date": "2026-12-08 00:31",
+   "publishedAt": "2026-12-08T00:31:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "英偉達、微軟、OpenAI聯手組建聯盟推進AI智能體互通美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic CEO 有條件撐全球停研 AI 須中國參與兼可核實 - unwire",
+   "source": "unwire",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGUzZThqYmlKTVl2Yk9VdThkXzZGS25LOTdGTDFLaWRXN1VNQ0k5enZ3NGstczlfY1BUM3BqMFFuMXZJSTdVQWZuYmVLcFBDU0dHZ0ZDQ2NaUG5KZFJ1SkgtLTNwNUhrZ28xSlFTaUUyN0hFdXIwU1cxc1hFVFR4YlRpZw?oc=5",
+   "date": "2026-12-08 00:21",
+   "publishedAt": "2026-12-08T00:21:23+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic CEO 有條件撐全球停研 AI 須中國參與兼可核實 - unwire",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI’s Pachocki says AI may soon drive pretraining breakthroughs - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5cUlLdHlFNlk2OE9jSS1tZjQ4VVdQd2ZMREhXSUpOYTFZazh2akRZcGtoYWlZUGNMN0ZMQ1U0eE55SUloeG9meHJaeDE5Rlg2LS1aVEd3ZkZPbW91TXhBdDZ2ZVgyM1FXaG5VdUVYazA1eG9QYnNDMVNWX0g?oc=5",
+   "date": "2026-12-08 00:11",
+   "publishedAt": "2026-12-08T00:11:16+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI’s Pachocki says AI may soon drive pretraining breakthroughs - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini 4 Live Translate 怎麼運作？壓低 2 秒延遲並支援70 種語言，一般耳機就能變隨身口譯員 - 鷹眼觀察",
+   "source": "鷹眼觀察",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcTg3ZlpjY3dlcGJCNW5pZ2taLWppY3E4aVd2YVVib1VsNTlkQjVCOUs5eS13bEFHWjNXQmY3UlYzVUxQSktBSjI2dFl3ZFBTZW5FaDRnWHRSTUtpQ01xX1RXS2lHMTFDSzFOOFZFNHdsZ01sVld4VHpXWjBxZGR6bmY0ellpVU43a0E?oc=5",
+   "date": "2026-12-08 00:09",
+   "publishedAt": "2026-12-08T00:09:21+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Gemini 4 Live Translate 怎麼運作？壓低 2 秒延遲並支援70 種語言，一般耳機就能變隨身口譯員 - 鷹眼觀察",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google 調漲 Gemini 程式碼模型 API 價格 2 倍，優惠結束效應發酵 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vQ2RqMDktSkVFOFFNTk5HM3pkMkJzTk43aU43dWY5NUFUSE92NWY0T0lQclZSNTJ0aWRuOVBQaGpDU0loSGhjNGdyakkzaUprTjVPaDNiWVpLQkNPNXNlVzlDcWZqaHNfSTEtVkFvNnFWc0l5Zmx1NUNB?oc=5",
+   "date": "2026-12-08 00:02",
+   "publishedAt": "2026-12-08T00:02:42+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google 調漲 Gemini 程式碼模型 API 價格 2 倍，優惠結束效應發酵 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral AI Releases Clipstral for Multimodal Search on One GPU - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tU2E4bG1oaExTS3l2c0VwMU9Bbk9CeEZnX3M5cVJ5ekROdldJTlFSeXRNZkt0ZFdoUHJmbnQ2dklydVNOR3FyNU0zbkJ4U1NfU2NOYVo1a3NvQ00?oc=5",
+   "date": "2026-12-07 23:59",
+   "publishedAt": "2026-12-07T23:59:09+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral AI Releases Clipstral for Multimodal Search on One GPU - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations - TechCrunch",
+   "source": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5",
+   "date": "2026-12-07 23:47",
+   "publishedAt": "2026-12-07T23:47:33+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "政策",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations - TechCrunch",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "date": "2026-12-07 23:47",
+   "publishedAt": "2026-12-07T23:47:33+08:00",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "政策",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    }
+   }
+  },
+  {
+   "title": "AWS And Anthropic Expand Partnership To Help Even More Organizations Expand Their Use Of AI - MENAFN.com",
+   "source": "MENAFN.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUNtYlduMjJqT21Jd3VoYVAtemVsbzB3TnVrSG95S3hQRnZReXdjNnNGdFM0NEpEUjk2MkFoVkxLM0xGb05TVFFYcXQ0MkhKM2lLeFprSjIxN1ZOckpWUVFrcWFrOVBodHFKQUpxUVVuTUo0OHNLSUdkcVZDaGQzaTBYWnZ1am9iZnZTbUVYaFhSVl95dlBDMDRtLUZ3TmNXYl9HRk5tSV9maTdYMXM2LS1KZEFYbmZRWWxYNVdB?oc=5",
+   "date": "2026-12-07 23:45",
+   "publishedAt": "2026-12-07T23:45:15+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AWS And Anthropic Expand Partnership To Help Even More Organizations Expand Their Use Of AI - MENAFN.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral releases Clipstral, an open-weight model for searching images, video and text - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VV1Y3UXhzdUNvVHVQVHBndTVkQ185MXJfZVF6N1k0SHhQcTZOR05LY2t1bzRBbVY1dW9TUGoyQnZkdkFhcEJORF9zVEtaTVVfTEJIdGxpMnZlNzNuUmtZVGx2UGF0dzAzVXN2cnNTa1hmZGswNGZwUzY5ekN2Vm8?oc=5",
+   "date": "2026-12-07 23:40",
+   "publishedAt": "2026-12-07T23:40:05+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral releases Clipstral, an open-weight model for searching images, video and text - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI新模型GPT-6.3灰度測試流出，程式碼生成能力壓過Gemini 4 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VaUxSU3pvVzNkdHpSQk5Xd05xamFwT1JsWFltVXhVdXdhVkp1V19uTUUzeDNOVmpjLXVpeE5iUTk1M01oYnc5VFBpX2JYN24zWTBIRWlxQW1ieGFUUkFPRUkwNHdiV21PQlotbGFWeGtvSjlJbnk3b0Zn?oc=5",
+   "date": "2026-12-07 23:25",
+   "publishedAt": "2026-12-07T23:25:00+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "google"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI新模型GPT-6.3灰度測試流出，程式碼生成能力壓過Gemini 4 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
+   "date": "2026-12-07 23:25",
+   "publishedAt": "2026-12-07T23:25:00+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test - TIKR.com",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWWlsdEVmakVJRmpURkVlNnRiZ0xvTElJM2RHWTNrQk5fRE92QW9WSnlCZkpiNDFDTVotSWpISGRiYjZEcW1RTnU1MU9aWmxpX1J1UTV5TXBCOXg0ZG1GNVBISk9xRDRTMTNPRlJYRk1rU1lpRnJRZHR5cmwtcW8ycWVqcVVKZFk4WHdxQW82Z1lTLUdKNXV4RmZjSGMxcjRIdV9ZQW9OSUh1UURYdnJwOVVoVTl6aXktQnFINDBkeWdYbXdKaW9mTk5xVXdNNUpjUC02aXpiVnI0aFVOVDYtaG82WTE4WGh5OVlVOHk0NDR6VXk4bEpjZUxtQWs3dGN0V0FQZnlua2hYUQ?oc=5",
+   "date": "2026-12-07 23:22",
+   "publishedAt": "2026-12-07T23:22:30+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test - TIKR.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek may lock down its top models over safety risks - Dealroom",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdndQZGVnSlhOR3BQYTB6LUxDRWQ4YWREa2QzTHdJV1Qway12MnhCRFNya1Q3WExGNGlUU3RwMk1sYkpGNHNaMDVhdUs1SXVwbzhRYW5PR2VIMTFmbmVjMG1QRzVMQi11RllxRUFLVHNZbnBTdUJnSFZORU9FWnNiYkljNWRaX0pUOF8tcllZZTRoMVE?oc=5",
+   "date": "2026-12-07 23:11",
+   "publishedAt": "2026-12-07T23:11:38+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "安全",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek may lock down its top models over safety risks - Dealroom",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "2026年歐盟生成式AI採用率達67%，但僅21%企業看到效益 - 新聞與統計 - IndexBox",
+   "source": "IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRExHRDI3OXV5dTFTRmNUNVB2azFkeEFTcDVJOWE1RG1FZEtlOU1fczQwMWpmdVdobENMa25IMEdIWGhXeFB2ZUxfZE9kaFk3cEdsY2V0QlhaS1dBNUxON19yN0RYZlVTckx1Znp5Q2pYOHFSQl9tLUZ1aFF5SUcwSEMyNWVqVm9td045RUQ5WG9lTnFLUzhXemZIdzRRWDdqdmxmdUVPVUF2Z01lY0l1aA?oc=5",
+   "date": "2026-12-07 23:10",
+   "publishedAt": "2026-12-07T23:10:31+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "2026年歐盟生成式AI採用率達67%，但僅21%企業看到效益 - 新聞與統計 - IndexBox",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

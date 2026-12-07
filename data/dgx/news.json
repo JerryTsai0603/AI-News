@@ -1,8 +1,8 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-07T05:34:29.409178+08:00",
- "edition": "2026-12-07",
+ "fetchedAt": "2026-12-08T05:38:47.144476+08:00",
+ "edition": "2026-12-08",
  "count": 4,
  "languages": [
   "zh-TW",
@@ -19,24 +19,25 @@
   "asus": 0,
   "acer": 0,
   "hp": 0,
-  "msi": 0,
+  "msi": 1,
   "dell": 0,
   "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 4
+  "nvidia": 3
  },
  "byLine": {},
  "items": [
   {
-   "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
-   "source": "YouTube · Raymundo Ojeda",
-   "url": "https://www.youtube.com/watch?v=6S_RJRZyE98",
-   "date": "2026-12-07 04:03",
-   "publishedAt": "2026-12-07T04:03:55+08:00",
-   "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it ",
+   "title": "DIU ICE1141, Computer Fundamentals Presentation | NVIDIA GB10 Grace Blackwell Superchip Presentation",
+   "source": "YouTube · Nechar",
+   "url": "https://www.youtube.com/watch?v=CcLueeuHfc0",
+   "date": "2026-12-08 04:39",
+   "publishedAt": "2026-12-08T04:39:59+08:00",
+   "summary": "Name: Nechar Uddina ID: 263-50-030 Course Code: ICE1141 Course Name: Computer Fundamentals",
    "models": [
-    "DGX Spark"
+    "GB10",
+    "Grace Blackwell"
    ],
    "tag": "影片",
    "camps": [
@@ -44,44 +45,76 @@
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/6S_RJRZyE98/mqdefault.jpg",
-   "views": 27526,
-   "comments": 29,
-   "dupes": 32,
+   "image": "https://i.ytimg.com/vi/CcLueeuHfc0/mqdefault.jpg",
+   "views": 71689,
+   "comments": 37,
+   "dupes": 38,
    "also": [
-    "YouTube · jawbreaker",
-    "YouTube · AI Made Simple",
-    "YouTube · RHT",
-    "YouTube · がじぇおたTube",
-    "YouTube · TheAywengo",
-    "YouTube · 興澤發人工智慧"
+    "YouTube · Yourshoppy® Computer Store Bangalore",
+    "YouTube · NVNexus | GPU Center",
+    "YouTube · BularisTech",
+    "YouTube · AI for the Working Data Engineer",
+    "YouTube · BivoTecholit",
+    "YouTube · ViralzoTechzz"
    ],
    "lines": [],
-   "score": 198,
+   "score": 1561,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Can Four DGX Sparks Pay for Themselves in Two Years?",
-     "summary": "Can four DGX Sparks pay for themselves in two years? Someone commented on my API costs post that four Sparks could replace my two Claude plans for $20k up front and pay off in two years. I checked it "
+     "title": "DIU ICE1141, Computer Fundamentals Presentation | NVIDIA GB10 Grace Blackwell Superchip Presentation",
+     "summary": "Name: Nechar Uddina ID: 263-50-030 Course Code: ICE1141 Course Name: Computer Fundamentals"
     }
    }
   },
   {
-   "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S2tDdHJ5TnNfMS0wdGo1VlV4TDRTYTZENHhjVlI0aFg4cjZmN0Z6VldTUzRkbVNfODFhSW9lOUFSbFV6WHpDSEx3MWxDNlExSXZJT1BLUUZJTXFIUjUyaWc5elpEcEU1TFlIbUZ2aGJhZw?oc=5",
-   "date": "2026-12-05 15:34",
-   "publishedAt": "2026-12-05T15:34:36+08:00",
+   "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
+   "source": "ServeTheHome",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1FhakFScUxjVU9xa1FzUTFJLW5JdXBKT2tFTnJELWlTWndmaUk4dlVHVEZrUklzUnF1cEVjYW1NMjYwdmJDQTgwUnFBVnJMc0cxVDNhd3ZNbGJuU3hwelhMTUdPT25KY1Flc0cxQ2wtNjR4S1pleUdYSWZ5eVh5OURVVDNLZ21PSTdF?oc=5",
+   "date": "2026-12-08 04:33",
+   "publishedAt": "2026-12-08T04:33:52+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "EdgeXpert"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 39,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQjZhMjV3bm8tNndFSmE3d0VyRGhuTVVCcTVZakY2eEZYa2s4SmJnUEw5TXhtY2NsM1pmZHZrTElpdHlzQzhEdGxFZWdnLUZEQ0tPOVFKc1NmNWhKNkFDZnB5YmpqTEdTbXBXZXM4VVE?oc=5",
+   "date": "2026-12-07 08:20",
+   "publishedAt": "2026-12-07T08:20:00+08:00",
    "summary": "",
    "models": [
     "DGX Spark"
    ],
-   "tag": "產品發表",
+   "tag": "開箱評測",
    "camps": [
     "nvidia"
    ],
    "press": false,
-   "heat": 17,
+   "heat": 20,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -92,38 +125,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Qwen4-35B-A3B 在 DGX Spark 上：FP8 可用，NVFP4 失敗 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQW1TVVhGb09LNnFLeGFOcHNRSUlSOFkxYWF5Z2tXb0dyNG5NQU9aMU9HRnNrOHByOGpCN3NfdnJUekpjaFBidVZZdzNQZ1prRHp1Mmt6SVFVcjRDNndtUElVYy1Vd2w3dHc?oc=5",
-   "date": "2026-12-05 15:34",
-   "publishedAt": "2026-12-05T15:34:36+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 9,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Qwen4-35B-A3B on DGX Spark: FP8 Works, NVFP4 Fails - OrcaRouter",
+     "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
      "summary": ""
     }
    }
@@ -143,7 +145,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 7,
+   "heat": 3,
    "image": "",
    "views": 0,
    "comments": 0,
