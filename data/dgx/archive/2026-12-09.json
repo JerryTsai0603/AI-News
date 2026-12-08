@@ -1,0 +1,228 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-09T05:43:06.313287+08:00",
+ "edition": "2026-12-09",
+ "count": 6,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 3,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 3
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "My AI Box Can Finally Run Everything at Once",
+   "source": "YouTube · AI Made Simple",
+   "url": "https://www.youtube.com/watch?v=H0h62dx6bGM",
+   "date": "2026-12-09 05:42",
+   "publishedAt": "2026-12-09T05:42:16+08:00",
+   "summary": "In my DGX Spark review, the one catch was memory: Qwen took about 85 GB, so the LLM had to stop every time ComfyUI made a video or a song. Qwen 4 is smaller. Now both run side by side at about 45 GB e",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/H0h62dx6bGM/mqdefault.jpg",
+   "views": 56784,
+   "comments": 130,
+   "dupes": 42,
+   "also": [
+    "YouTube · Drawn Out Tech",
+    "YouTube · Alex Ziskind",
+    "YouTube · Kagansky Live",
+    "YouTube · Lokales erklärt",
+    "YouTube · WikiWayne",
+    "YouTube · Auria_Kai"
+   ],
+   "lines": [],
+   "score": 894,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "My AI Box Can Finally Run Everything at Once",
+     "summary": "In my DGX Spark review, the one catch was memory: Qwen took about 85 GB, so the LLM had to stop every time ComfyUI made a video or a song. Qwen 4 is smaller. Now both run side by side at about 45 GB e"
+    }
+   }
+  },
+  {
+   "title": "Inkling 2 Mini 上 DGX Spark 實測：看圖與工具呼叫都到位，思考關不掉、速度稍慢 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TWUVVMlBNZHFSV1BtNnlWVUZiWi1VRTAyVlpKeEl0V0RCdGlDREpmZ2NKMG1pa1pGRjcycEd2NEJrZFVLOFhCTmRUdWZ0WWNhOGxzY1BtSG1KY3J3SW1rR2FJRE9ERnVZUlJ4OWZ0bTUza1hsTmZF?oc=5",
+   "date": "2026-12-08 13:29",
+   "publishedAt": "2026-12-08T13:29:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Inkling 2 Mini 上 DGX Spark 實測：看圖與工具呼叫都到位，思考關不掉、速度稍慢 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeXpert MS-C931 review: GB10 mini-PC with dual 200Gbps ports - news.lavx.hu",
+   "source": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXEwZy1yV0paWUlNVGZ6OTVSOEd6ZUFBekJmdVVCdDZqUmcxQ25oMVJtUjVUZExrdnRyTEVKWktOTUJ4SnVZSG4ybG9TVFV5UjZta0t1OVVMOGw4TkYybkNRM2FUcUlaREhIc3dNakNza0lldUU3U19zdVl1MjZmUmxWNmhSVHExLXd1OUREcnFGNHF0a2MyUmNR?oc=5",
+   "date": "2026-12-08 11:27",
+   "publishedAt": "2026-12-08T11:27:17+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "EdgeXpert"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert MS-C931 review: GB10 mini-PC with dual 200Gbps ports - news.lavx.hu",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
+   "source": "ServeTheHome",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1FhakFScUxjVU9xa1FzUTFJLW5JdXBKT2tFTnJELWlTWndmaUk4dlVHVEZrUklzUnF1cEVjYW1NMjYwdmJDQTgwUnFBVnJMc0cxVDNhd3ZNbGJuU3hwelhMTUdPT25KY1Flc0cxQ2wtNjR4S1pleUdYSWZ5eVh5OURVVDNLZ21PSTdF?oc=5",
+   "date": "2026-12-08 04:33",
+   "publishedAt": "2026-12-08T04:33:52+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "EdgeXpert"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 35,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeXpert MS-C931 Review: MSI's Expert Take on GB10 - Page 4 of 5 - ServeTheHome",
+   "source": "ServeTheHome",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFNJMklhS21xbE1LQzVHMTdIcjZHTlBzZThzVWhUWnBEbTNpTWJaQjVWTWhsbXJZYlpoQWZBMnNtNzZXU21KUEFTUjNZZUpxeV9Ock1nMDFvU3lxa1BqTnpCWmNRTFUwMjJCakx2Si1Ib0lyVVBXWS1GUEx2TngyeWNDa3VqQms4eHdfUUJ3?oc=5",
+   "date": "2026-12-08 04:33",
+   "publishedAt": "2026-12-08T04:33:52+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "EdgeXpert"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert MS-C931 Review: MSI's Expert Take on GB10 - Page 4 of 5 - ServeTheHome",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQjZhMjV3bm8tNndFSmE3d0VyRGhuTVVCcTVZakY2eEZYa2s4SmJnUEw5TXhtY2NsM1pmZHZrTElpdHlzQzhEdGxFZWdnLUZEQ0tPOVFKc1NmNWhKNkFDZnB5YmpqTEdTbXBXZXM4VVE?oc=5",
+   "date": "2026-12-07 08:20",
+   "publishedAt": "2026-12-07T08:20:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 16,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
