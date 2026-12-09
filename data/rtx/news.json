@@ -1,9 +1,9 @@
 {
  "channel": "rtx",
  "version": "v26",
- "fetchedAt": "2026-12-09T05:41:50.303849+08:00",
- "edition": "2026-12-09",
- "count": 7,
+ "fetchedAt": "2026-12-10T05:46:11.446341+08:00",
+ "edition": "2026-12-10",
+ "count": 11,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,58 +16,245 @@
   "it"
  ],
  "byGroup": {
-  "asus": 2,
+  "asus": 3,
   "acer": 0,
-  "hp": 0,
-  "msi": 1,
+  "hp": 1,
+  "msi": 0,
   "dell": 1,
   "lenovo": 0,
-  "gigabyte": 0,
+  "gigabyte": 1,
   "microsoft": 0,
   "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "ai update 2026 10 18",
-   "source": "YouTube · Jake Wells",
-   "url": "https://www.youtube.com/watch?v=vwoZOfFmTUA",
-   "date": "2026-12-09 04:28",
-   "publishedAt": "2026-12-09T04:28:02+08:00",
-   "summary": "\"Google Gemini 4 Argon hits 97.5 percent on the ARC-AGI-3 reasoning test. DeepSeek V4.1 Flash goes open-source, beating Claude Opus 5 at under a tenth of the cost. And NVIDIA RTX Spark laptops pack 12",
+   "title": "$1499 RTX Spark HP Omnibook",
+   "source": "YouTube · Andrew Solis",
+   "url": "https://www.youtube.com/watch?v=SWTMFYSfNjg",
+   "date": "2026-12-10 04:42",
+   "publishedAt": "2026-12-10T04:42:42+08:00",
+   "summary": "Showing the performance of the RTX Spark in real time #Nvidia #rtx #hp #omnibook #gaming #pcgaming",
    "models": [
     "RTX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "nvidia"
+    "hp"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/vwoZOfFmTUA/mqdefault.jpg",
-   "views": 51863,
-   "comments": 112,
-   "dupes": 53,
+   "image": "https://i.ytimg.com/vi/SWTMFYSfNjg/mqdefault.jpg",
+   "views": 12918,
+   "comments": 33,
+   "dupes": 58,
    "also": [
-    "YouTube · New Tech Today",
+    "YouTube · Technokrata",
+    "YouTube · MSI Gaming",
+    "YouTube · HardReset_Arabic",
     "YouTube · HardReset_info Español",
-    "YouTube · HardReset_tr",
-    "YouTube · HardReset_jp",
-    "YouTube · Experto Mundi",
-    "YouTube · NVIDIA"
+    "YouTube · HardReset_kr",
+    "YouTube · ANDO TV"
    ],
    "lines": [],
-   "score": 893,
+   "score": 146,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "ai update 2026 10 18",
-     "summary": "\"Google Gemini 4 Argon hits 97.5 percent on the ARC-AGI-3 reasoning test. DeepSeek V4.1 Flash goes open-source, beating Claude Opus 5 at under a tenth of the cost. And NVIDIA RTX Spark laptops pack 12"
+     "title": "$1499 RTX Spark HP Omnibook",
+     "summary": "Showing the performance of the RTX Spark in real time #Nvidia #rtx #hp #omnibook #gaming #pcgaming"
     }
    }
   },
   {
-   "title": "RTX Spark vs RTX 5090 for Local LLMs: 128 GB vs 32 GB - shattered.io",
+   "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
+   "source": "آي-فون إسلام",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2pVaW9vbEM1dEkzYVNncFBJM0RzMkROYzIyYUJlSmp6NXM5Z1B0NTNpcGFueS1XUWE0LVJMRHU5ZURMZ2xKVzhEaFlGMDY3Q2RTb21xN3N1VkNCbDR1Z3RfWC11SkptdF9jMjdEb2ZpcFQ4VThmQzJhSVRWRExYaWxHbEJISjQ4Vnd3aDRVMGt3N2pZdHZRLXVLRWhVVlM4RGxQZnpkSGZia0c4US1pM0F1MVhoc29DbmxVYjJQTVJMMjVGNnRXbjIwQ1BjUjNROFVHMEo2S0VIZEpGQXc?oc=5",
+   "date": "2026-12-10 03:58",
+   "publishedAt": "2026-12-10T03:58:15+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 31,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NVIDIA confirms RTX Spark desktop PCs do not have to be mini - VideoCardz.com",
+   "source": "VideoCardz.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGxzNlREMjYxLTJzZXN3aTZIVy02eHhEV0VQemhpNmotTG1iMmJ6ZXpqMjRua2VBMlhLbWRyT3l5elJHM3RmNUo1b2tlRzAzZ1B4OExyMHBhSGZsMGJjc3hnemRxanhSenQtZTcxdHNQTEVraFFLU2tpQ2tNUF9zNTU0NE9VZm11eXVfRUl2VERBZw?oc=5",
+   "date": "2026-12-10 01:01",
+   "publishedAt": "2026-12-10T01:01:51+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 30,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA confirms RTX Spark desktop PCs do not have to be mini - VideoCardz.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DLSS 5 and RTX Spark named among PCMag's top tech breakthroughs of 2026. - GameGPU",
+   "source": "GameGPU",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM19rb18ySjNYR0FsS3hyc2FueTVoNGNvQ2VrcVBvVnVBMVlPZmxMTk5aZkRtQk1fcjREMUpmdXppN29MM01WVnNBS1dIcUNYVlgxS3FDQm1RMFZzcHFFWExGRktHMk8xdWFTNjZnVjMxdTk1WFhFaUNrWVd4SnlNeTN2dXlUVi1rUUJRRTc2QnRwSmJUbEhKUVRWNDI5VjFmQTBoVnRnUFpSZWpjdUVQT2pPTU9uRzFCWmVLWXdDNzZCdGFYMTZSWDU2NFUtdw?oc=5",
+   "date": "2026-12-09 12:43",
+   "publishedAt": "2026-12-09T12:43:37+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DLSS 5 and RTX Spark named among PCMag's top tech breakthroughs of 2026. - GameGPU",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "華碩 ProArt 創 14 RTX Spark 開啟預約，搭載英偉達處理器及高效能顯卡 - Techritual",
+   "source": "Techritual",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JaVhPNlBKR2c0cHUyQUxvNkZ2R3Jtek13QU5kSlphMFFSY3U2TE9WcVpJRXdlbGIxY3VOeF9aSlNxd1p1T0NZUThlZUxIZXV5WHVSV2xTTlY?oc=5",
+   "date": "2026-12-09 10:31",
+   "publishedAt": "2026-12-09T10:31:05+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "規格效能",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "華碩 ProArt 創 14 RTX Spark 開啟預約，搭載英偉達處理器及高效能顯卡 - Techritual",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NVIDIA RTX Spark N1X in a 1.1L Chassis! GIGABYTE Announces \"AI TOP AERO\" Starting Around 1.32 Million Yen - ASCII.jp",
+   "source": "ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oZTJseXVYMGpMV25SNDdWa1NKY2Y1UVBXQVBfY0VZVnBxTldxVEJsUkdPcmdNY1ktUFRMQkxhRTl0ZWlxSWoyVzZzd2thREJPY2hNb3c0cW0?oc=5",
+   "date": "2026-12-09 09:30",
+   "publishedAt": "2026-12-09T09:30:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA RTX Spark N1X in a 1.1L Chassis! GIGABYTE Announces \"AI TOP AERO\" Starting Around 1.32 Million Yen - ASCII.jp",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "RTX Spark vs. RTX 5090 for Local LLMs: Choose by Model Fit and Workload - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGJCeTlyNkxzRnY3eUxJZnJnTDYxUkx0ZVZDRVJ6X2kzcnJDdEh3MU1waVgydUdrT0tBNF8zMG5RY0xLWkNLVlVqdVduZ1Zib282RWFTX0VYTUZaeDBWUm1WS1QzVUpHbXg4WlFJem9UR191TS14ZzA2bTlFMElTNUxKSW16TVRMX1dBdmd1d3VWTWFZZHFXdkMzOA?oc=5",
+   "date": "2026-12-09 06:22",
+   "publishedAt": "2026-12-09T06:22:34+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 19,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "RTX Spark vs. RTX 5090 for Local LLMs: Choose by Model Fit and Workload - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "RTX Spark vs RTX 5090: 128 GB vs 32 GB for Local LLMs - shattered.io",
    "source": "shattered.io",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJa2dsTDNRNHUwcnlHLUFfSFRnYlJmSUtXSFdaYmJNQnZRb1M4SzRKZFFjRnJPcWwxMnc2RWIxTjU2N1FncWliWDlHN21ObzBHWmpjX29vSFYtR2VwZHlweGFfS1hpXzNQVG9QS3JWRmg5bVNKc1RDbm01TTZUQQ?oc=5",
    "date": "2026-12-09 00:35",
@@ -81,7 +268,7 @@
     "other"
    ],
    "press": false,
-   "heat": 38,
+   "heat": 34,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -92,7 +279,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "RTX Spark vs RTX 5090 for Local LLMs: 128 GB vs 32 GB - shattered.io",
+     "title": "RTX Spark vs RTX 5090: 128 GB vs 32 GB for Local LLMs - shattered.io",
      "summary": ""
     }
    }
@@ -112,7 +299,7 @@
     "dell"
    ],
    "press": false,
-   "heat": 30,
+   "heat": 26,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -143,7 +330,7 @@
     "asus"
    ],
    "press": false,
-   "heat": 29,
+   "heat": 25,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -162,9 +349,9 @@
   {
    "title": "ASUS Launches ProArt P14/P16 in Sri Lanka, Bringing NVIDIA RTX Spark™ Powered AI Computing to Creators & AI Developers - Colombo Gazette",
    "source": "Colombo Gazette",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSVRCSHFSa0tqT3hMTDh6UlVFZ0R1S25BYUFXRGprOG1zSzBkYjJPd196VDlWc2F2T01BVEhxbzNRQ0JXbXNWb2VsLW5YaUZSQlJxbmVibWhDUWstYm5IQUVEa2w0VHUxYkxneGVPSm51QlRTZ0VGLUotbzc2R1NqMThBRGJ3bXkxSlk4SHJISG0tbzlRek05Z0VFNlFYUFFkOHZaR1dYc3gwR0VVa1FqZGlvNmhfT0Z4VW1mbDdkV0pVMjNrYkRQd0cwUzViN3NPRjhieGxiQ3VfUFF1SUFSMU9yVERNYmVQdlE?oc=5",
-   "date": "2026-12-08 12:04",
-   "publishedAt": "2026-12-08T12:04:17+08:00",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUW42T29UTTNielpaSkpVcjQzRkg0MnR4eE1VWDJoV09PcHB1bnJFdzFFSV8wRm1wMEkxWU5VQ2pacTFTX1VNY1d0VENHelVsb3BEbF9YM2RJVFZkSTA0ano5XzNsQmpvNm5xX0xqdUhTa01KS3I0MmtiV3h5SjdObFptOHJrRGRfMlYyMUczaDI0bEdqRzJBVmVOWVFINlNURUhzOF8yaXl3aXJzVVVTTm5xRjk2SGhpNDRDaTM1Wlg3Z2V5U0VnSXRHVjlqVkZuVk1TcHJKT2RJV3Y1dTRDRVdsVEY5Zm1T?oc=5",
+   "date": "2026-12-08 11:44",
+   "publishedAt": "2026-12-08T11:44:37+08:00",
    "summary": "",
    "models": [
     "RTX Spark"
@@ -174,7 +361,7 @@
     "asus"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -186,69 +373,6 @@
    "i18n": {
     "en": {
      "title": "ASUS Launches ProArt P14/P16 in Sri Lanka, Bringing NVIDIA RTX Spark™ Powered AI Computing to Creators & AI Developers - Colombo Gazette",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
-   "source": "آي-فون إسلام",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2pVaW9vbEM1dEkzYVNncFBJM0RzMkROYzIyYUJlSmp6NXM5Z1B0NTNpcGFueS1XUWE0LVJMRHU5ZURMZ2xKVzhEaFlGMDY3Q2RTb21xN3N1VkNCbDR1Z3RfWC11SkptdF9jMjdEb2ZpcFQ4VThmQzJhSVRWRExYaWxHbEJISjQ4Vnd3aDRVMGt3N2pZdHZRLXVLRWhVVlM4RGxQZnpkSGZia0c4US1pM0F1MVhoc29DbmxVYjJQTVJMMjVGNnRXbjIwQ1BjUjNROFVHMEo2S0VIZEpGQXc?oc=5",
-   "date": "2026-12-08 01:55",
-   "publishedAt": "2026-12-08T01:55:42+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 27,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MSI EdgeMesa N AI+ (Nvidia RTX Spark N1X) Review: a serious mini PC for local AI - Smartprix",
-   "source": "Smartprix",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2xvd2NTUnN0Ql9zdVc1dlJFYW5TbGJqb2ZRSTZENC1MV2VMeHdzdEFZay1xSGtpODhOSGE4Z3BpU25MR0ltLWxrQng1MFRWa3ZiUUZOdThkM3EyY1ljd2k4Q2pvWjJsMmhYT09SWFcxUTlBQXhlQkpfemlVNnpPTnM0aDdHbmZSS29B?oc=5",
-   "date": "2026-12-08 00:57",
-   "publishedAt": "2026-12-08T00:57:36+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark",
-    "N1X"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "msi"
-   ],
-   "press": false,
-   "heat": 27,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MSI EdgeMesa N AI+ (Nvidia RTX Spark N1X) Review: a serious mini PC for local AI - Smartprix",
      "summary": ""
     }
    }

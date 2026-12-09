@@ -1,8 +1,8 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-09T05:43:06.313287+08:00",
- "edition": "2026-12-09",
+ "fetchedAt": "2026-12-10T05:47:37.316119+08:00",
+ "edition": "2026-12-10",
  "count": 6,
  "languages": [
   "zh-TW",
@@ -19,22 +19,22 @@
   "asus": 0,
   "acer": 0,
   "hp": 0,
-  "msi": 3,
-  "dell": 0,
-  "lenovo": 0,
+  "msi": 2,
+  "dell": 1,
+  "lenovo": 1,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 3
+  "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "My AI Box Can Finally Run Everything at Once",
-   "source": "YouTube · AI Made Simple",
-   "url": "https://www.youtube.com/watch?v=H0h62dx6bGM",
-   "date": "2026-12-09 05:42",
-   "publishedAt": "2026-12-09T05:42:16+08:00",
-   "summary": "In my DGX Spark review, the one catch was memory: Qwen took about 85 GB, so the LLM had to stop every time ComfyUI made a video or a song. Qwen 4 is smaller. Now both run side by side at about 45 GB e",
+   "title": "DGX Spark | AIXX Pedia (日本語)",
+   "source": "YouTube · AIXX Pedia — the AI compute encyclopedia 🧠",
+   "url": "https://www.youtube.com/watch?v=p_EMJM2QWTA",
+   "date": "2026-12-10 04:10",
+   "publishedAt": "2026-12-10T04:10:36+08:00",
+   "summary": "AIXX Pedia — the compute hardware encyclopedia. Entry: DGX Spark. Watch in 日本語. More at aixx.ai",
    "models": [
     "DGX Spark"
    ],
@@ -43,26 +43,88 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/H0h62dx6bGM/mqdefault.jpg",
-   "views": 56784,
-   "comments": 130,
-   "dupes": 42,
+   "heat": 99,
+   "image": "https://i.ytimg.com/vi/p_EMJM2QWTA/mqdefault.jpg",
+   "views": 11916,
+   "comments": 8,
+   "dupes": 45,
    "also": [
-    "YouTube · Drawn Out Tech",
-    "YouTube · Alex Ziskind",
-    "YouTube · Kagansky Live",
-    "YouTube · Lokales erklärt",
-    "YouTube · WikiWayne",
-    "YouTube · Auria_Kai"
+    "YouTube · Billionaires Explained",
+    "YouTube · Nilson1489",
+    "YouTube · Wael SnoossY",
+    "YouTube · Borderline Game Dev",
+    "YouTube · Newegg Studios",
+    "YouTube · Lokales erklärt"
    ],
    "lines": [],
-   "score": 894,
+   "score": 72,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "My AI Box Can Finally Run Everything at Once",
-     "summary": "In my DGX Spark review, the one catch was memory: Qwen took about 85 GB, so the LLM had to stop every time ComfyUI made a video or a song. Qwen 4 is smaller. Now both run side by side at about 45 GB e"
+     "title": "DGX Spark | AIXX Pedia (日本語)",
+     "summary": "AIXX Pedia — the compute hardware encyclopedia. Entry: DGX Spark. Watch in 日本語. More at aixx.ai"
+    }
+   }
+  },
+  {
+   "title": "Lenovo ThinkStation PGX Hackathon: Local AI Privacy Gateway - explainx.ai",
+   "source": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNi1sSTBGRWhpSmhlUDh4bzF6eThhYTVrNlhRRFREV1lVbDZXbW5iczMzcHlpTmp1LURnVkhXRkMxN2VYWXR3eHlleElRQXZ5U3oyNmFobzdQSUNXRFpJdlFwbkRBTjY5eTIzejdMakRpdzdzMGFpQ1F0cmdBYWZ0dUVLdUpIQjlid2JtTzl1Z0dLYVhvQ0U5ZmtxaHlod09fX0hPbmRPaWVZMkFZMllUQ0hrOUUzYV9WNnc?oc=5",
+   "date": "2026-12-09 08:00",
+   "publishedAt": "2026-12-09T08:00:00+08:00",
+   "summary": "",
+   "models": [
+    "ThinkStation PGX"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "lenovo"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Lenovo ThinkStation PGX Hackathon: Local AI Privacy Gateway - explainx.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams - PCMag",
+   "source": "PCMag",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzdHalVFQUNDWUFGM2o0aV9KcXNNbzk3Yk1qWC16elktOXN0UlBka2lkR3hjSUdud05xM3B6ck1ORHI3VFZ4eks2b2lQczR5VU83cFJyeVlZazFUWFlxa0dPQTJESVhBTm84d01jVUk5VFRuNVpza3d4WkVuYkF5ZDFzejRJaVp5MGRUVnBNY1JKWndwaUVsMlVhYnhLSy1KVkVv?oc=5",
+   "date": "2026-12-09 07:15",
+   "publishedAt": "2026-12-09T07:15:13+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 19,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams - PCMag",
+     "summary": ""
     }
    }
   },
@@ -81,7 +143,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 17,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -113,7 +175,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 12,
+   "heat": 8,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -130,9 +192,9 @@
    }
   },
   {
-   "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
+   "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
    "source": "ServeTheHome",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1FhakFScUxjVU9xa1FzUTFJLW5JdXBKT2tFTnJELWlTWndmaUk4dlVHVEZrUklzUnF1cEVjYW1NMjYwdmJDQTgwUnFBVnJMc0cxVDNhd3ZNbGJuU3hwelhMTUdPT25KY1Flc0cxQ2wtNjR4S1pleUdYSWZ5eVh5OURVVDNLZ21PSTdF?oc=5",
+   "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/",
    "date": "2026-12-08 04:33",
    "publishedAt": "2026-12-08T04:33:52+08:00",
    "summary": "",
@@ -145,39 +207,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 35,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 3,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 - ServeTheHome",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MSI EdgeXpert MS-C931 Review: MSI's Expert Take on GB10 - Page 4 of 5 - ServeTheHome",
-   "source": "ServeTheHome",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFNJMklhS21xbE1LQzVHMTdIcjZHTlBzZThzVWhUWnBEbTNpTWJaQjVWTWhsbXJZYlpoQWZBMnNtNzZXU21KUEFTUjNZZUpxeV9Ock1nMDFvU3lxa1BqTnpCWmNRTFUwMjJCakx2Si1Ib0lyVVBXWS1GUEx2TngyeWNDa3VqQms4eHdfUUJ3?oc=5",
-   "date": "2026-12-08 04:33",
-   "publishedAt": "2026-12-08T04:33:52+08:00",
-   "summary": "",
-   "models": [
-    "GB10",
-    "EdgeXpert"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "msi"
-   ],
-   "press": false,
-   "heat": 11,
+   "heat": 7,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -188,38 +218,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "MSI EdgeXpert MS-C931 Review: MSI's Expert Take on GB10 - Page 4 of 5 - ServeTheHome",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQjZhMjV3bm8tNndFSmE3d0VyRGhuTVVCcTVZakY2eEZYa2s4SmJnUEw5TXhtY2NsM1pmZHZrTElpdHlzQzhEdGxFZWdnLUZEQ0tPOVFKc1NmNWhKNkFDZnB5YmpqTEdTbXBXZXM4VVE?oc=5",
-   "date": "2026-12-07 08:20",
-   "publishedAt": "2026-12-07T08:20:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MiniCPM5-15B-A2.5B 上 DGX Spark 實測：讀長提示快 1.8 倍，decode 卡在 41 tok/s - https://cyberq.tw/",
+     "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
      "summary": ""
     }
    }
