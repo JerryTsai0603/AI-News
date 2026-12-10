@@ -1,9 +1,9 @@
 {
  "channel": "rtx",
  "version": "v26",
- "fetchedAt": "2026-12-10T05:46:11.446341+08:00",
- "edition": "2026-12-10",
- "count": 11,
+ "fetchedAt": "2026-12-11T05:50:42.299865+08:00",
+ "edition": "2026-12-11",
+ "count": 24,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,53 +16,584 @@
   "it"
  ],
  "byGroup": {
-  "asus": 3,
+  "asus": 4,
   "acer": 0,
-  "hp": 1,
-  "msi": 0,
-  "dell": 1,
+  "hp": 2,
+  "msi": 5,
+  "dell": 4,
   "lenovo": 0,
-  "gigabyte": 1,
+  "gigabyte": 3,
   "microsoft": 0,
   "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "$1499 RTX Spark HP Omnibook",
-   "source": "YouTube · Andrew Solis",
-   "url": "https://www.youtube.com/watch?v=SWTMFYSfNjg",
-   "date": "2026-12-10 04:42",
-   "publishedAt": "2026-12-10T04:42:42+08:00",
-   "summary": "Showing the performance of the RTX Spark in real time #Nvidia #rtx #hp #omnibook #gaming #pcgaming",
+   "title": "【ローカルLLMレーダー】12/11の注目3本｜RTX Spark小型機・Nanbeige4.3-3B・Kimi K3.1 Pro評価 #Shorts",
+   "source": "YouTube · シンオン株式会社 (Synon,Inc) 公式",
+   "url": "https://www.youtube.com/watch?v=8Gs2PhW05ZE",
+   "date": "2026-12-11 05:36",
+   "publishedAt": "2026-12-11T05:36:00+08:00",
+   "summary": "ローカルLLM（オンプレ／閉域で動かすLLM）まわりの動きを20秒でまとめたショート版です。2026年12月11日（金）。 ① RTX Spark 搭載の小型機が国内で出そろう。MSI「EdgeMesa N AI+」が12/11発売、GIGABYTE も1.1Lの「AI TOP AERO」を発表（128GB・2TB版は予想価格 約132万円） ② 3B級の小型モデル「Nanbeige4.3-3B」",
    "models": [
     "RTX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "hp"
+    "msi",
+    "gigabyte"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/SWTMFYSfNjg/mqdefault.jpg",
-   "views": 12918,
-   "comments": 33,
-   "dupes": 58,
+   "image": "https://i.ytimg.com/vi/8Gs2PhW05ZE/mqdefault.jpg",
+   "views": 13024,
+   "comments": 31,
+   "dupes": 59,
    "also": [
-    "YouTube · Technokrata",
-    "YouTube · MSI Gaming",
-    "YouTube · HardReset_Arabic",
-    "YouTube · HardReset_info Español",
+    "YouTube · 西川善司のYouTubeチャンネル",
+    "YouTube · Bosses & Bytes",
+    "YouTube · Alex Ziskind",
+    "YouTube · HardReset_jp",
     "YouTube · HardReset_kr",
-    "YouTube · ANDO TV"
+    "YouTube · Hard-Reset_it"
    ],
    "lines": [],
-   "score": 146,
+   "score": 355,
+   "lang": "ja",
+   "i18n": {
+    "ja": {
+     "title": "【ローカルLLMレーダー】12/11の注目3本｜RTX Spark小型機・Nanbeige4.3-3B・Kimi K3.1 Pro評価 #Shorts",
+     "summary": "ローカルLLM（オンプレ／閉域で動かすLLM）まわりの動きを20秒でまとめたショート版です。2026年12月11日（金）。 ① RTX Spark 搭載の小型機が国内で出そろう。MSI「EdgeMesa N AI+」が12/11発売、GIGABYTE も1.1Lの「AI TOP AERO」を発表（128GB・2TB版は予想価格 約132万円） ② 3B級の小型モデル「Nanbeige4.3-3B」"
+    }
+   }
+  },
+  {
+   "title": "Dell Creator Edition Desktop Powered By NVIDIA RTX Spark Launches In Malaysia - Pokde.Net",
+   "source": "Pokde.Net",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbFk0bjFTX2tCQlVIUERmaFRsaWVWTmkwenBjNUlkby1EMWlFRk1vS1NfeThjS1pZSHBhSldVSF9EY1dNOHlMbGRXVU5STXUxUkFWLUV6ZGJ6SkRFMndwR0p2a05ya2NIN3pyRmhMN3FueG8?oc=5",
+   "date": "2026-12-11 02:15",
+   "publishedAt": "2026-12-11T02:15:51+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "$1499 RTX Spark HP Omnibook",
-     "summary": "Showing the performance of the RTX Spark in real time #Nvidia #rtx #hp #omnibook #gaming #pcgaming"
+     "title": "Dell Creator Edition Desktop Powered By NVIDIA RTX Spark Launches In Malaysia - Pokde.Net",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "HP Brings Omen Gaming PCs and RTX Spark Laptops to Business Customers in Winter 2027 - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWRkRkEzeFhib2JGX2ZsZEhoMzNWNnJTbDRuR2Jwd3JGdEZaTGxYc21YcFB0LVJ6Wnk5YXJaTmY1WERKNVhyNlROR3N4d0dfSGdIc0ItaG4yN1ViUmtRbk9xTmxNb0ltV0h0ZG9FRnZpVW9MMzBCUGp4SmRuMTBqLQ?oc=5",
+   "date": "2026-12-11 02:06",
+   "publishedAt": "2026-12-11T02:06:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "hp"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "HP Brings Omen Gaming PCs and RTX Spark Laptops to Business Customers in Winter 2027 - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "HyperX and RTX Spark as your work PC: HP expands its Agentic AI offering for corporate customers - Notebookcheck",
+   "source": "Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRDh4V3ZmbDlGanNKYS1ZVTZQRTRZR3RPQWE1aThOanJZdVNmMW02NW9YNll4ZklEREZHbXlVNjRvREJGcVVyeDFTWlZzNmxicm5kYUYtV1hCdnpMUC1CLURpazJHZnZfd2xIWkpaUXBYZ3lYMzBoaUUzamJycTFsMzNrSFlDbTBGRDB0SmVhRmJrQmJMcHJyQkxpZzVsNkFKLTJJdG55YkJhakk4dDFEOUVuUFVodllyS0ZMQ0gwVlo5S3pOWkVfaEhOY09JVVZaR2tjZGNxYw?oc=5",
+   "date": "2026-12-11 01:28",
+   "publishedAt": "2026-12-11T01:28:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "hp"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "HyperX and RTX Spark as your work PC: HP expands its Agentic AI offering for corporate customers - Notebookcheck",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI Unveils Prestige N16 Flip AI+: An NVIDIA RTX Spark-Powered 2-in-1 Built for the Agentic AI Era - Enduins",
+   "source": "Enduins",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazhsdWdJWWxJR2pMMzJkNTZER29OMU45MlRCLU9xM2haTTZsWUt1Z3lUQVBPOUx4NUZraUpNSnBMN3RFZW4zbTNPY3Q0cFFONDVsanFidWV6cEZxcFpFc1BJazhqdUQ3MDd6cHBQb09DdTAwR1YtUk9Iekt4dzVnUzZTbXhQZmd0aUJkdmRabTFpZlRtOGtuSGIxVzZYc2JrZkMzNU5ZWTFfWXhsV1h5aTJLNUppbmNWRlB0Y1dSTjFUanM?oc=5",
+   "date": "2026-12-10 21:15",
+   "publishedAt": "2026-12-10T21:15:10+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 30,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI Unveils Prestige N16 Flip AI+: An NVIDIA RTX Spark-Powered 2-in-1 Built for the Agentic AI Era - Enduins",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI Unveils Prestige N16 Flip AI+ Powered by RTX Spark - TechPorn",
+   "source": "TechPorn",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVhBQU1qckNjcl9tVE51NXJxa3dzck91NjcwRnRqZDNVWHE3VUtzM3owaDJiQ3NuYnFiSjhEX1FZR0xzNnVJNDRyUHhoOHNkODJLTzNhWlB2Z1ZBMTlVMDFHVmR0YWQzSE00Zk9WWnVGLTRrVlF5RVVmajcxaUt5Tks5a3A?oc=5",
+   "date": "2026-12-10 20:59",
+   "publishedAt": "2026-12-10T20:59:49+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 30,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI Unveils Prestige N16 Flip AI+ Powered by RTX Spark - TechPorn",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "東海1500萬建置全國首間RTX Spark教室 65台最新AI主機上線 - 觀傳媒",
+   "source": "觀傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80OEFwdXNvbzV3Qm9LQUZ6QThBTnMxM3Y5TkIzNFNDSGVYQkpaRS1QTGl3dkFNaFF2REdJcjBGRmhraXlIQ2ZWTTdYaEpoN05wZVlBUlVQSQ?oc=5",
+   "date": "2026-12-10 20:42",
+   "publishedAt": "2026-12-10T20:42:58+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "東海1500萬建置全國首間RTX Spark教室 65台最新AI主機上線 - 觀傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "東海大學斥資1,500萬元導入NVIDIA 全球最新AI主機 打造全國首間RTX Spark地端AI教室 - Yahoo新聞",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPdmF6b3EtSmdyeG5WUTBRdVc1UEZreG42T0w1XzJtdGJEWWZKWG1MaDdKa0lORzJSV2VmUV9iOTFXcGdKNmZEeWhfRlBvTUV2ZjFFMWRfQ1FXczJONHJURC1BZTZKQWw5TW1vN3kyenhvRWRWTHRubzNXZFlFWEk2bVcwbkFHSGg2eW9aWE8ydHlFNmpRNFVSekdTWE5hc1dNdDI3TVZkSUJPZEhieDVOU2lTZDRobVZ5bWRvRmJsV1FlZzRFZ2Q0X21rZ2loMk1FaFk0b0x5SmdJc3FBZmpJVEtHWE1sX0lCQjBwQlZBVEt5M3hJSllQSS1taW10bGRDS0pMWGZPTkk1aVZmanMtOVBrMWJia3dLR1cydlBkMjI2VzlXZXMyRzRMTjBTc3Nma2tpaEZzVGZoak1nNTFZQlBZSUF6NXkwd3FHWDd4YU5MOHhEUFZEYkpNTEsxWk5uU3Y2cVliS1NCUEtqb0NTLU1DNXYzc2hmTFg3TTJkN3BYYmVWdjd2RnIwd1U2Mld4bDVwekZDMXBaRlkwX2cwZEJQUFhMelQ3dHFvUzRB?oc=5",
+   "date": "2026-12-10 19:45",
+   "publishedAt": "2026-12-10T19:45:07+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "東海大學斥資1,500萬元導入NVIDIA 全球最新AI主機 打造全國首間RTX Spark地端AI教室 - Yahoo新聞",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI Prestige N16 Flip AI+ brings NVIDIA RTX Spark power to Pinoy creators - astig.ph",
+   "source": "astig.ph",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGJ5am5HMnBZSC1XQ3lwWE9NY05NSEI5UzMxZGZuRk9yb3B4RTNKaWR3aEZqWEx6Nk8xRGptQTdEWEtTZS1UQjdMV2hqeE5VR3ZEM2d0Znd3cVRpXzNQeS1admxlWEtNa2pFa1NjRHZ1WGpBZFMzS0x5MnZ0QlJIUWhR?oc=5",
+   "date": "2026-12-10 18:59",
+   "publishedAt": "2026-12-10T18:59:45+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI Prestige N16 Flip AI+ brings NVIDIA RTX Spark power to Pinoy creators - astig.ph",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "東海斥資近1,500萬布署NVIDIA全球最新AI主機 打造全國首間RTX Spark地端AI教室 攜華碩導入65台AI主機 全校AI電腦達622台 - Newtalk新聞",
+   "source": "Newtalk新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5iMndNOG13N1NPTHo4NlhoZlBXZzRsQTJzWjRuWG9fYVNTZ1MyNk1ZWHgwTkVVUnlyTkdoNUxXLW9OUjdPVTV0NQ?oc=5",
+   "date": "2026-12-10 18:57",
+   "publishedAt": "2026-12-10T18:57:59+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "東海斥資近1,500萬布署NVIDIA全球最新AI主機 打造全國首間RTX Spark地端AI教室 攜華碩導入65台AI主機 全校AI電腦達622台 - Newtalk新聞",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeMesa N AI+ (Nvidia RTX Spark N1X) Review: a serious mini PC for local AI - Smartprix",
+   "source": "Smartprix",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2xvd2NTUnN0Ql9zdVc1dlJFYW5TbGJqb2ZRSTZENC1MV2VMeHdzdEFZay1xSGtpODhOSGE4Z3BpU25MR0ltLWxrQng1MFRWa3ZiUUZOdThkM3EyY1ljd2k4Q2pvWjJsMmhYT09SWFcxUTlBQXhlQkpfemlVNnpPTnM0aDdHbmZSS29B?oc=5",
+   "date": "2026-12-10 18:56",
+   "publishedAt": "2026-12-10T18:56:30+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeMesa N AI+ (Nvidia RTX Spark N1X) Review: a serious mini PC for local AI - Smartprix",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台 - 中時新聞網",
+   "source": "中時新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbjZLNWxLcnlyMGZYeC02ajFhZ0hCaHV4enFpZGJwQ2c1Ym9TY0ZBdVFYdkNpcDlaZW0zRThNX1BzWGp2Mm16UURWT2Vod0JxSW9aUzlKUExfVVF2bkY5ZXRtaXhHZw?oc=5",
+   "date": "2026-12-10 17:48",
+   "publishedAt": "2026-12-10T17:48:24+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "東海大學斥資近1,500萬元導入65台NVIDIA RTX Spark 打造全國首間地端AI教室、AI電腦達622台 - 中時新聞網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell Creator Edition Desktop brings NVIDIA RTX Spark-powered local AI to Malaysian users - Newswav",
+   "source": "Newswav",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHREaDFSeTFBZi1TT085R1ZkV0xtR2NSeUUtQ1dickVBMGdjc1Q1OHd5MUUyZXczSWQycF9mSHYwODJ6OWZrQ3lpemJfa2h4WlIyY0h0WXcyUG1rQTkwMklBYVlrQWRRWnVfZnotdGR5dU41SEN0WFpFU09seVQyRldiQU1qbjNzdEFBbTZKbXR3alFmWUtocXRlYzVDU1R3S0tfbjJYeENKOGlDSUtFblQtelZ4Y00?oc=5",
+   "date": "2026-12-10 13:59",
+   "publishedAt": "2026-12-10T13:59:19+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell Creator Edition Desktop brings NVIDIA RTX Spark-powered local AI to Malaysian users - Newswav",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "ASUS ProArt GR1X RTX Spark 64GB Review - Gadget Pilipinas",
+   "source": "Gadget Pilipinas",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZkhBNnZOa3hpTkpIbXZpU0NGczFUNmVUazBLb19rcnJYS0ZxUmRpNlo5d3VKTS1WcTB4R2ZsU2p4VXdpZ1lfSTllOHFDR0hDcFVMNEstV0xXZ3ljQ2t1QUFlLUh1Rm5FZWZ1YnlYcHlwMHRUZjAzWDdVUVpFV3RLdHNLdWNnZw?oc=5",
+   "date": "2026-12-10 13:32",
+   "publishedAt": "2026-12-10T13:32:01+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "ASUS ProArt GR1X RTX Spark 64GB Review - Gadget Pilipinas",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "ASUS ProArt P16 RTX Spark: A slim Copilot+PC laptop with serious creative ambitions - Gulf News",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQTYyN3g5QnVkbVhHWEhXbFFacHlsNEpQaFFjckkzVmZPM1V4QTBjb1QzWWpzRWZSYkREZHVsUmotNlpaZDFRSGtncHhwRGxOSi1FbnNMRVRVWF9DeElMS2R4cDRqRnlYcTc5dGRBa2tLc0htLTd5bFBvcGtyVzk4TmtFdUFucnpxRHFWRTBxYWx5amNSSHBiWDN2YjZCcHViMm1Oa0NxVzdXODJWcHV2NG9HUzhhVEZYV1BqOUtIdWF1R0k3TVk5X05sVDV3VEw0S0lPMi1WQnotbzNtb0dR0gHyAUFVX3lxTE4zUFZKcXJicWhMWGVmc1lPaW9fSUU4Zmxwd0lXblU5YXFiOENjeVFLOExOTG9kdzVyZUlSMFNXSzhOem5qX091QTR4N0VXcXp5UVlLbU1TdWZjcFFub285X05rYy1ONmN6eC1jZFFINV9nQ3ZhZVBMQVR4ZDhzd2o0UlEtS2xsUkxkeWtOUnhWY2dlWHhTRDlocGlQOENiUXdaVkZMbFl0OTB0cnBTMV9GZWtQWndUb1AwYWJPM1EwbkxoQV9JWkpUaDhyVld6ektkczA2b1VTbTlGMGN1U2VDQTVGR2w5NTNIcGlSN2VHeldn?oc=5",
+   "date": "2026-12-10 12:26",
+   "publishedAt": "2026-12-10T12:26:55+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "ASUS ProArt P16 RTX Spark: A slim Copilot+PC laptop with serious creative ambitions - Gulf News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell XPS 16 Creator Edition Brings NVIDIA RTX Spark N1X to Prosumer Laptops - news.lavx.hu",
+   "source": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzd4QVRCY0FHS2NVbGtneElyREdsaEZQejBTZHpCTXFzUVVnSkxFUlFxdHhWRzJvTDBjSm5lNnhoMTM5TVJXejBQZnJvZDRYUDRlRjVXYWZBcVptWjBIS25IMF9GU3MyU2RzWU1jRjNNdlhEZEs3ajZXTldLLXo2TnZpMUZMYTBLbzRmOUktN1o3aEJ3OHlVSVpSSHFMcjlkWWVJakViYw?oc=5",
+   "date": "2026-12-10 11:07",
+   "publishedAt": "2026-12-10T11:07:12+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 28,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell XPS 16 Creator Edition Brings NVIDIA RTX Spark N1X to Prosumer Laptops - news.lavx.hu",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GIGABYTE Announces \"AI TOP AERO\" Space-Saving AI Desktop PC Powered by NVIDIA RTX Spark N1X - ASCII.jp",
+   "source": "ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03NFVrcG0wdHFQSDNUa2tYRnUtX0d5QXZGVmpPMmdJMmhwWldXSlhyd2taaW1QUjBtNFAySE42RHl6bGlnb1c4QmRfbVJ5eUtHekJlTzdtMkM?oc=5",
+   "date": "2026-12-10 08:00",
+   "publishedAt": "2026-12-10T08:00:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GIGABYTE Announces \"AI TOP AERO\" Space-Saving AI Desktop PC Powered by NVIDIA RTX Spark N1X - ASCII.jp",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell XPS 16 DX16263-NVIDIA RTX Spark Superchip 1 - ServeTheHome",
+   "source": "ServeTheHome",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUndsMkZnN20yaFN4TGl1VTNfelVZZmxTaHBJd2VBT2JMcDlQTFJzMjZRQzRReXRmODBfTHdiWjZRUjZFcTVjQ0o1b2w1Y05QclFyMTl0ejRMWXZJeFZ1c0VPLTBMUXk2VGxGM2pXMlJ1MFFNemhOSTF0eldhQUhqVkViNHk3MVVoWW40RTJuVWdkcUdsOGNSa3R1T2lYWTRLa3VJS1JfLXNKbFQ1U19VOXROYll3NHBidC10aQ?oc=5",
+   "date": "2026-12-10 04:23",
+   "publishedAt": "2026-12-10T04:23:40+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 19,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell XPS 16 DX16263-NVIDIA RTX Spark Superchip 1 - ServeTheHome",
+     "summary": ""
     }
    }
   },
@@ -81,7 +612,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 31,
+   "heat": 27,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -112,11 +643,11 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 30,
+   "heat": 18,
    "image": "",
    "views": 0,
    "comments": 0,
-   "dupes": 2,
+   "dupes": 1,
    "also": [],
    "lines": [],
    "score": null,
@@ -143,7 +674,7 @@
     "other"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 17,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -174,7 +705,7 @@
     "asus"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -206,7 +737,7 @@
     "gigabyte"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -237,130 +768,6 @@
     "other"
    ],
    "press": false,
-   "heat": 19,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "RTX Spark vs. RTX 5090 for Local LLMs: Choose by Model Fit and Workload - NeoTeo",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "RTX Spark vs RTX 5090: 128 GB vs 32 GB for Local LLMs - shattered.io",
-   "source": "shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJa2dsTDNRNHUwcnlHLUFfSFRnYlJmSUtXSFdaYmJNQnZRb1M4SzRKZFFjRnJPcWwxMnc2RWIxTjU2N1FncWliWDlHN21ObzBHWmpjX29vSFYtR2VwZHlweGFfS1hpXzNQVG9QS3JWRmg5bVNKc1RDbm01TTZUQQ?oc=5",
-   "date": "2026-12-09 00:35",
-   "publishedAt": "2026-12-09T00:35:13+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 34,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 3,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "RTX Spark vs RTX 5090: 128 GB vs 32 GB for Local LLMs - shattered.io",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "XPS 16 Creator Edition Review: Dell's RTX Spark Laptop Is Difficult to Open, Even Harder to Afford - CNET",
-   "source": "CNET",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVBHWXJnWXdMVjVpRGdNdG04bzRnbXFoSjhJNnVhOWpFalNMZERORDg4NGdmTXFvcFU4WVJpRUd5aEQxNHZPaktFNHVnakhUandEcTBwSXFVQU9hN3F2SmdTWnJCNjBFVFF3dFNkaW1CQzNFMGFvTFNMWEd0SUxTVG9zZ3I?oc=5",
-   "date": "2026-12-08 22:06",
-   "publishedAt": "2026-12-08T22:06:06+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "dell"
-   ],
-   "press": false,
-   "heat": 26,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "XPS 16 Creator Edition Review: Dell's RTX Spark Laptop Is Difficult to Open, Even Harder to Afford - CNET",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "The Asus ProArt P16 shows RTX Spark in its best light - but I don't need offline AI enough to justify one - Stuff",
-   "source": "Stuff",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTFtZjRNWWFsM0Z4bnZ6UDdOZDlvVE54Rk45NlhVRDZhMy1rc3FRYl9MVWRiSzdGX2VtVnEzVjUxak13NDFWbjNhSGtybklaRFRWRENWUFFiV3lVOWRZX3BKNUk2YzZtNTVvTndCT0o0OGJiNk14clJ2LU1wS1BWTVhMTFk3VS1QN0QyR3VzN0xMbWZPMjkwZmVYTVVIc2JxdzlHX2hQaEJUeUxZQUpxSkp2MFFhR0c3QUcxR2I2bTFBWG9aYi1VX3U0UQ?oc=5",
-   "date": "2026-12-08 16:00",
-   "publishedAt": "2026-12-08T16:00:00+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "asus"
-   ],
-   "press": false,
-   "heat": 25,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "The Asus ProArt P16 shows RTX Spark in its best light - but I don't need offline AI enough to justify one - Stuff",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "ASUS Launches ProArt P14/P16 in Sri Lanka, Bringing NVIDIA RTX Spark™ Powered AI Computing to Creators & AI Developers - Colombo Gazette",
-   "source": "Colombo Gazette",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUW42T29UTTNielpaSkpVcjQzRkg0MnR4eE1VWDJoV09PcHB1bnJFdzFFSV8wRm1wMEkxWU5VQ2pacTFTX1VNY1d0VENHelVsb3BEbF9YM2RJVFZkSTA0ano5XzNsQmpvNm5xX0xqdUhTa01KS3I0MmtiV3h5SjdObFptOHJrRGRfMlYyMUczaDI0bEdqRzJBVmVOWVFINlNURUhzOF8yaXl3aXJzVVVTTm5xRjk2SGhpNDRDaTM1Wlg3Z2V5U0VnSXRHVjlqVkZuVk1TcHJKT2RJV3Y1dTRDRVdsVEY5Zm1T?oc=5",
-   "date": "2026-12-08 11:44",
-   "publishedAt": "2026-12-08T11:44:37+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "應用案例",
-   "camps": [
-    "asus"
-   ],
-   "press": false,
    "heat": 16,
    "image": "",
    "views": 0,
@@ -372,7 +779,7 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "ASUS Launches ProArt P14/P16 in Sri Lanka, Bringing NVIDIA RTX Spark™ Powered AI Computing to Creators & AI Developers - Colombo Gazette",
+     "title": "RTX Spark vs. RTX 5090 for Local LLMs: Choose by Model Fit and Workload - NeoTeo",
      "summary": ""
     }
    }

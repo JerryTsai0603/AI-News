@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-10T05:47:37.316119+08:00",
- "edition": "2026-12-10",
- "count": 6,
+ "fetchedAt": "2026-12-11T05:52:00.241755+08:00",
+ "edition": "2026-12-11",
+ "count": 5,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,53 +16,84 @@
   "it"
  ],
  "byGroup": {
-  "asus": 0,
+  "asus": 1,
   "acer": 0,
   "hp": 0,
-  "msi": 2,
+  "msi": 1,
   "dell": 1,
   "lenovo": 1,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 2
+  "nvidia": 1
  },
  "byLine": {},
  "items": [
   {
-   "title": "DGX Spark | AIXX Pedia (日本語)",
-   "source": "YouTube · AIXX Pedia — the AI compute encyclopedia 🧠",
-   "url": "https://www.youtube.com/watch?v=p_EMJM2QWTA",
-   "date": "2026-12-10 04:10",
-   "publishedAt": "2026-12-10T04:10:36+08:00",
-   "summary": "AIXX Pedia — the compute hardware encyclopedia. Entry: DGX Spark. Watch in 日本語. More at aixx.ai",
+   "title": "Qwen4-35B-A3B Local on GX10: Thinking Off vs On, 7 Games #shorts #Shorts",
+   "source": "YouTube · WikiWayne",
+   "url": "https://www.youtube.com/watch?v=0p_xS8odbgk",
+   "date": "2026-12-11 05:14",
+   "publishedAt": "2026-12-11T05:14:31+08:00",
+   "summary": "HC-Cascade v4.0 Qwen4-35B-A3B running locally on my ASUS Ascent GX10 (0xBakeer's NVFP4 pack). Thinking off: 60.6 tok/s, 0.076 s to first token. Then I gave it 7 game prompts, thinking off, and the sam",
+   "models": [
+    "Ascent GX10"
+   ],
+   "tag": "影片",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/0p_xS8odbgk/mqdefault.jpg",
+   "views": 12275,
+   "comments": 10,
+   "dupes": 46,
+   "also": [
+    "YouTube · Ayush Singroul",
+    "YouTube · Alex Ziskind",
+    "YouTube · Laudo IA",
+    "YouTube · Silqon",
+    "YouTube · AILabwithMani",
+    "YouTube · Pop Theories"
+   ],
+   "lines": [],
+   "score": 194,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Qwen4-35B-A3B Local on GX10: Thinking Off vs On, 7 Games #shorts #Shorts",
+     "summary": "HC-Cascade v4.0 Qwen4-35B-A3B running locally on my ASUS Ascent GX10 (0xBakeer's NVFP4 pack). Thinking off: 60.6 tok/s, 0.076 s to first token. Then I gave it 7 game prompts, thinking off, and the sam"
+    }
+   }
+  },
+  {
+   "title": "Flint 1.1 上 DGX Spark 實測：單機 NVFP4 跑出 97 tok/s、4 路 228，寫程式快但不取代現役助理 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UVnN1bHEzZjhBaVNkSzJSSENxb0d2N0R1bHc1ZHVnWmNGVlIxQ3B6RkU2MktLSjFfNkV6bGtCRHZJbmJfWHVKekpGY3JxWHNWakFPYWo1WnZrbGtkWFhXN2pha09aeGFwYVo4VFJ3NGZQTFVha2E4ZUF3?oc=5",
+   "date": "2026-12-10 08:50",
+   "publishedAt": "2026-12-10T08:50:00+08:00",
+   "summary": "",
    "models": [
     "DGX Spark"
    ],
-   "tag": "影片",
+   "tag": "開箱評測",
    "camps": [
     "nvidia"
    ],
    "press": false,
-   "heat": 99,
-   "image": "https://i.ytimg.com/vi/p_EMJM2QWTA/mqdefault.jpg",
-   "views": 11916,
-   "comments": 8,
-   "dupes": 45,
-   "also": [
-    "YouTube · Billionaires Explained",
-    "YouTube · Nilson1489",
-    "YouTube · Wael SnoossY",
-    "YouTube · Borderline Game Dev",
-    "YouTube · Newegg Studios",
-    "YouTube · Lokales erklärt"
-   ],
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
    "lines": [],
-   "score": 72,
-   "lang": "en",
+   "score": null,
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "DGX Spark | AIXX Pedia (日本語)",
-     "summary": "AIXX Pedia — the compute hardware encyclopedia. Entry: DGX Spark. Watch in 日本語. More at aixx.ai"
+    "zh-TW": {
+     "title": "Flint 1.1 上 DGX Spark 實測：單機 NVFP4 跑出 97 tok/s、4 路 228，寫程式快但不取代現役助理 - https://cyberq.tw/",
+     "summary": ""
     }
    }
   },
@@ -81,7 +112,7 @@
     "lenovo"
    ],
    "press": false,
-   "heat": 12,
+   "heat": 8,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -112,7 +143,7 @@
     "dell"
    ],
    "press": false,
-   "heat": 19,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -124,69 +155,6 @@
    "i18n": {
     "en": {
      "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams - PCMag",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Inkling 2 Mini 上 DGX Spark 實測：看圖與工具呼叫都到位，思考關不掉、速度稍慢 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TWUVVMlBNZHFSV1BtNnlWVUZiWi1VRTAyVlpKeEl0V0RCdGlDREpmZ2NKMG1pa1pGRjcycEd2NEJrZFVLOFhCTmRUdWZ0WWNhOGxzY1BtSG1KY3J3SW1rR2FJRE9ERnVZUlJ4OWZ0bTUza1hsTmZF?oc=5",
-   "date": "2026-12-08 13:29",
-   "publishedAt": "2026-12-08T13:29:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Inkling 2 Mini 上 DGX Spark 實測：看圖與工具呼叫都到位，思考關不掉、速度稍慢 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MSI EdgeXpert MS-C931 review: GB10 mini-PC with dual 200Gbps ports - news.lavx.hu",
-   "source": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXEwZy1yV0paWUlNVGZ6OTVSOEd6ZUFBekJmdVVCdDZqUmcxQ25oMVJtUjVUZExrdnRyTEVKWktOTUJ4SnVZSG4ybG9TVFV5UjZta0t1OVVMOGw4TkYybkNRM2FUcUlaREhIc3dNakNza0lldUU3U19zdVl1MjZmUmxWNmhSVHExLXd1OUREcnFGNHF0a2MyUmNR?oc=5",
-   "date": "2026-12-08 11:27",
-   "publishedAt": "2026-12-08T11:27:17+08:00",
-   "summary": "",
-   "models": [
-    "GB10",
-    "EdgeXpert"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "msi"
-   ],
-   "press": false,
-   "heat": 8,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MSI EdgeXpert MS-C931 review: GB10 mini-PC with dual 200Gbps ports - news.lavx.hu",
      "summary": ""
     }
    }
@@ -207,7 +175,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 7,
+   "heat": 4,
    "image": "",
    "views": 0,
    "comments": 0,
