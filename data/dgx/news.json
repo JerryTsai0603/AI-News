@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-11T05:52:00.241755+08:00",
- "edition": "2026-12-11",
- "count": 5,
+ "fetchedAt": "2026-12-12T05:56:16.867133+08:00",
+ "edition": "2026-12-12",
+ "count": 3,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,53 +16,85 @@
   "it"
  ],
  "byGroup": {
-  "asus": 1,
+  "asus": 0,
   "acer": 0,
   "hp": 0,
-  "msi": 1,
-  "dell": 1,
-  "lenovo": 1,
-  "gigabyte": 0,
+  "msi": 0,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 1,
   "microsoft": 0,
-  "nvidia": 1
+  "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "Qwen4-35B-A3B Local on GX10: Thinking Off vs On, 7 Games #shorts #Shorts",
-   "source": "YouTube · WikiWayne",
-   "url": "https://www.youtube.com/watch?v=0p_xS8odbgk",
-   "date": "2026-12-11 05:14",
-   "publishedAt": "2026-12-11T05:14:31+08:00",
-   "summary": "HC-Cascade v4.0 Qwen4-35B-A3B running locally on my ASUS Ascent GX10 (0xBakeer's NVFP4 pack). Thinking off: 60.6 tok/s, 0.076 s to first token. Then I gave it 7 game prompts, thinking off, and the sam",
+   "title": "Nvidia Dgx Spark",
+   "source": "YouTube · Ramazan Emin Doğan",
+   "url": "https://www.youtube.com/watch?v=MRIMAzvpQoI",
+   "date": "2026-12-12 05:03",
+   "publishedAt": "2026-12-12T05:03:38+08:00",
+   "summary": "Sadece 1,2 kiloluk bir masaüstü kutuda 1 PetaFLOP yapay zeka gücü mümkün mü? NVIDIA DGX Spark, bulut bağımlılığı olmadan 200 milyar parametreli modelleri doğrudan evdeki prizden çalıştırıyor. Bu video",
    "models": [
-    "Ascent GX10"
+    "DGX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "asus"
+    "nvidia"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/0p_xS8odbgk/mqdefault.jpg",
-   "views": 12275,
-   "comments": 10,
-   "dupes": 46,
+   "image": "https://i.ytimg.com/vi/MRIMAzvpQoI/mqdefault.jpg",
+   "views": 211356,
+   "comments": 241,
+   "dupes": 33,
    "also": [
-    "YouTube · Ayush Singroul",
-    "YouTube · Alex Ziskind",
-    "YouTube · Laudo IA",
-    "YouTube · Silqon",
-    "YouTube · AILabwithMani",
-    "YouTube · Pop Theories"
+    "YouTube · Rogerio Trani - IA na prática!",
+    "YouTube · Adão Rodrigues",
+    "YouTube · IT Talk",
+    "YouTube · ToolCall",
+    "YouTube · SHYUXINPC | AI Hardware Singapore",
+    "YouTube · Forward Pass"
    ],
    "lines": [],
-   "score": 194,
+   "score": 2232,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Qwen4-35B-A3B Local on GX10: Thinking Off vs On, 7 Games #shorts #Shorts",
-     "summary": "HC-Cascade v4.0 Qwen4-35B-A3B running locally on my ASUS Ascent GX10 (0xBakeer's NVFP4 pack). Thinking off: 60.6 tok/s, 0.076 s to first token. Then I gave it 7 game prompts, thinking off, and the sam"
+     "title": "Nvidia Dgx Spark",
+     "summary": "Sadece 1,2 kiloluk bir masaüstü kutuda 1 PetaFLOP yapay zeka gücü mümkün mü? NVIDIA DGX Spark, bulut bağımlılığı olmadan 200 milyar parametreli modelleri doğrudan evdeki prizden çalıştırıyor. Bu video"
+    }
+   }
+  },
+  {
+   "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
+   "source": "ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SDVQeEJjRGFpcnBPaU9CZ3U5UWp3ZDJ3dmN0dFcyWXlIa1hyeGJTcmw4MlhMbG1xOEQ4NEYySmdoOHpmcnl2TVp5YzlyMW1oZFVBWDhpbDU?oc=5",
+   "date": "2026-12-11 14:30",
+   "publishedAt": "2026-12-11T14:30:00+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
+     "summary": ""
     }
    }
   },
@@ -81,7 +113,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -93,100 +125,6 @@
    "i18n": {
     "zh-TW": {
      "title": "Flint 1.1 上 DGX Spark 實測：單機 NVFP4 跑出 97 tok/s、4 路 228，寫程式快但不取代現役助理 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Lenovo ThinkStation PGX Hackathon: Local AI Privacy Gateway - explainx.ai",
-   "source": "explainx.ai",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNi1sSTBGRWhpSmhlUDh4bzF6eThhYTVrNlhRRFREV1lVbDZXbW5iczMzcHlpTmp1LURnVkhXRkMxN2VYWXR3eHlleElRQXZ5U3oyNmFobzdQSUNXRFpJdlFwbkRBTjY5eTIzejdMakRpdzdzMGFpQ1F0cmdBYWZ0dUVLdUpIQjlid2JtTzl1Z0dLYVhvQ0U5ZmtxaHlod09fX0hPbmRPaWVZMkFZMllUQ0hrOUUzYV9WNnc?oc=5",
-   "date": "2026-12-09 08:00",
-   "publishedAt": "2026-12-09T08:00:00+08:00",
-   "summary": "",
-   "models": [
-    "ThinkStation PGX"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "lenovo"
-   ],
-   "press": false,
-   "heat": 8,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Lenovo ThinkStation PGX Hackathon: Local AI Privacy Gateway - explainx.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams - PCMag",
-   "source": "PCMag",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzdHalVFQUNDWUFGM2o0aV9KcXNNbzk3Yk1qWC16elktOXN0UlBka2lkR3hjSUdud05xM3B6ck1ORHI3VFZ4eks2b2lQczR5VU83cFJyeVlZazFUWFlxa0dPQTJESVhBTm84d01jVUk5VFRuNVpza3d4WkVuYkF5ZDFzejRJaVp5MGRUVnBNY1JKWndwaUVsMlVhYnhLSy1KVkVv?oc=5",
-   "date": "2026-12-09 07:15",
-   "publishedAt": "2026-12-09T07:15:13+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "應用案例",
-   "camps": [
-    "dell"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams - PCMag",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
-   "source": "ServeTheHome",
-   "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/",
-   "date": "2026-12-08 04:33",
-   "publishedAt": "2026-12-08T04:33:52+08:00",
-   "summary": "",
-   "models": [
-    "GB10",
-    "EdgeXpert"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "msi"
-   ],
-   "press": false,
-   "heat": 4,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
      "summary": ""
     }
    }

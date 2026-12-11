@@ -1,0 +1,133 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-12T05:56:16.867133+08:00",
+ "edition": "2026-12-12",
+ "count": 3,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 1,
+  "microsoft": 0,
+  "nvidia": 2
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Nvidia Dgx Spark",
+   "source": "YouTube · Ramazan Emin Doğan",
+   "url": "https://www.youtube.com/watch?v=MRIMAzvpQoI",
+   "date": "2026-12-12 05:03",
+   "publishedAt": "2026-12-12T05:03:38+08:00",
+   "summary": "Sadece 1,2 kiloluk bir masaüstü kutuda 1 PetaFLOP yapay zeka gücü mümkün mü? NVIDIA DGX Spark, bulut bağımlılığı olmadan 200 milyar parametreli modelleri doğrudan evdeki prizden çalıştırıyor. Bu video",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/MRIMAzvpQoI/mqdefault.jpg",
+   "views": 211356,
+   "comments": 241,
+   "dupes": 33,
+   "also": [
+    "YouTube · Rogerio Trani - IA na prática!",
+    "YouTube · Adão Rodrigues",
+    "YouTube · IT Talk",
+    "YouTube · ToolCall",
+    "YouTube · SHYUXINPC | AI Hardware Singapore",
+    "YouTube · Forward Pass"
+   ],
+   "lines": [],
+   "score": 2232,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia Dgx Spark",
+     "summary": "Sadece 1,2 kiloluk bir masaüstü kutuda 1 PetaFLOP yapay zeka gücü mümkün mü? NVIDIA DGX Spark, bulut bağımlılığı olmadan 200 milyar parametreli modelleri doğrudan evdeki prizden çalıştırıyor. Bu video"
+    }
+   }
+  },
+  {
+   "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
+   "source": "ASCII.jp",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SDVQeEJjRGFpcnBPaU9CZ3U5UWp3ZDJ3dmN0dFcyWXlIa1hyeGJTcmw4MlhMbG1xOEQ4NEYySmdoOHpmcnl2TVp5YzlyMW1oZFVBWDhpbDU?oc=5",
+   "date": "2026-12-11 14:30",
+   "publishedAt": "2026-12-11T14:30:00+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Flint 1.1 上 DGX Spark 實測：單機 NVFP4 跑出 97 tok/s、4 路 228，寫程式快但不取代現役助理 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UVnN1bHEzZjhBaVNkSzJSSENxb0d2N0R1bHc1ZHVnWmNGVlIxQ3B6RkU2MktLSjFfNkV6bGtCRHZJbmJfWHVKekpGY3JxWHNWakFPYWo1WnZrbGtkWFhXN2pha09aeGFwYVo4VFJ3NGZQTFVha2E4ZUF3?oc=5",
+   "date": "2026-12-10 08:50",
+   "publishedAt": "2026-12-10T08:50:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 16,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Flint 1.1 上 DGX Spark 實測：單機 NVFP4 跑出 97 tok/s、4 路 228，寫程式快但不取代現役助理 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
