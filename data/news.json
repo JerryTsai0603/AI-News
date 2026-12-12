@@ -1,8 +1,8 @@
 {
  "channel": "models",
  "version": "v26",
- "fetchedAt": "2026-12-12T05:53:32.799598+08:00",
- "edition": "2026-12-12",
+ "fetchedAt": "2026-12-13T05:57:50.088260+08:00",
+ "edition": "2026-12-13",
  "count": 60,
  "languages": [
   "zh-TW",
@@ -16,601 +16,65 @@
   "it"
  ],
  "byGroup": {
-  "openai": 53,
-  "anthropic": 9,
-  "google": 1,
+  "openai": 25,
+  "anthropic": 23,
+  "google": 6,
   "meta": 0,
-  "cn": 3,
-  "other": 2
+  "cn": 4,
+  "other": 14
  },
  "byLine": {},
  "items": [
   {
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "source": "Anthropic News",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "date": "2026-12-12 05:53",
-   "publishedAt": "2026-12-12T05:53:33.067219+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "官方發布",
-   "camps": [
-    "other"
-   ],
-   "press": true,
-   "heat": 47,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 4,
-   "also": [
-    "Anthropic"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Introducing GPT‑6.3 Astra Product Dec 11, 2026",
-   "source": "OpenAI News",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "date": "2026-12-12 05:53",
-   "publishedAt": "2026-12-12T05:53:33.067219+08:00",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "models": [],
-   "tag": "官方發布",
-   "camps": [
-    "openai"
-   ],
-   "press": true,
-   "heat": 23,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [
-    "OpenAI Blog"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Introducing GPT‑6.3 Astra Product Dec 11, 2026",
-     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    }
-   }
-  },
-  {
-   "title": "GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window)",
-   "source": "OpenAI News",
-   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
-   "date": "2026-12-12 05:53",
-   "publishedAt": "2026-12-12T05:53:33.067219+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "官方發布",
-   "camps": [
-    "openai"
-   ],
-   "press": true,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window)",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI GPT-6.3 Astra 공개, 이 영상까지 AI가 직접 만들었습니다 #shorts",
-   "source": "YouTube · Chaosmos",
-   "url": "https://www.youtube.com/watch?v=IOlqa1cp1xg",
-   "date": "2026-12-12 05:48",
-   "publishedAt": "2026-12-12T05:48:39+08:00",
-   "summary": "OpenAI가 방금 공개한 GPT-6.3 Astra, 진짜 미쳤습니다. 이 영상 전체를 자연어 명령만으로 Astra가 직접 만들었습니다. 그 과정에서 '영상 생성 AI'는 전혀 사용되지 않았습니다. (홍보 영상에 한국어 자막을 첨부했습니다.) 3D 항만 시뮬레이션, 앱 코딩, 클레이메이션, 픽셀 게임, F1 레이싱까지 영상 속 장면이 전부 이 모델 작품입니",
-   "models": [],
-   "tag": "影片",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/IOlqa1cp1xg/mqdefault.jpg",
-   "views": 1128036,
-   "comments": 55,
-   "dupes": 82,
-   "also": [
-    "YouTube · Synthetic Signal",
-    "YouTube · FnAltNews",
-    "YouTube · Wonders of AI",
-    "YouTube · Made of AI",
-    "YouTube · 科技觀察室",
-    "YouTube · Future Unknown"
-   ],
-   "lines": [],
-   "score": 14035,
-   "lang": "ko",
-   "i18n": {
-    "ko": {
-     "title": "OpenAI GPT-6.3 Astra 공개, 이 영상까지 AI가 직접 만들었습니다 #shorts",
-     "summary": "OpenAI가 방금 공개한 GPT-6.3 Astra, 진짜 미쳤습니다. 이 영상 전체를 자연어 명령만으로 Astra가 직접 만들었습니다. 그 과정에서 '영상 생성 AI'는 전혀 사용되지 않았습니다. (홍보 영상에 한국어 자막을 첨부했습니다.) 3D 항만 시뮬레이션, 앱 코딩, 클레이메이션, 픽셀 게임, F1 레이싱까지 영상 속 장면이 전부 이 모델 작품입니"
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 用量增至 3 倍 OpenAI 11 歲生日派重置 - 流動日報",
-   "source": "流動日報",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aLV9IbzQ5S29raUJFOS00clM0b0hQR0llb2tpRV9XVEEyakU1ekpYaVZpMGctb3BrQV9hdlA2dHVlTmR2cW9jLWZRaFlxbFdVQlJrWmJHbk9JNTYzYWZqc1Q4UmtwNUg1bVBfbk9NdEhhWFk1cWhv?oc=5",
-   "date": "2026-12-12 05:44",
-   "publishedAt": "2026-12-12T05:44:45+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 用量增至 3 倍 OpenAI 11 歲生日派重置 - 流動日報",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Launches GPT-6.3 Astra for ChatGPT and Codex - Demokratis.co.id",
-   "source": "Demokratis.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SNVREMjhmTUY1RXk3NXkxaFh4Q2Nzb2NmSE0teXl4VVNoWGliRDRHRDkyZGhLVTdzU256ZjVYVVlvN29XS25IcHNwTk8zYms2eURyODR1aEZNb0J5Xzh1bldmNl9XUDQ?oc=5",
-   "date": "2026-12-12 05:29",
-   "publishedAt": "2026-12-12T05:29:00+08:00",
-   "summary": "",
-   "models": [
-    "ChatGPT"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Launches GPT-6.3 Astra for ChatGPT and Codex - Demokratis.co.id",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5",
-   "date": "2026-12-12 05:22",
-   "publishedAt": "2026-12-12T05:22:37+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model - Yahoo Finance",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases GPT 6.3 Astra for Building Games, Websites, and Extended Projects - TechEBlog -",
-   "source": "TechEBlog -",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJdEY2Q3VSS25FYkFPc0ZVTXRFQ3YxVjA3bktNNG1GbmtfdmpaZ2dLYnNTZjJmQVhxaXFidi1fQ3N6VkNFZ2Y2V0I1ZzdPZGFlT01KYVlKNXVmT2tXTEthVzhfcGItM19lQk1lOVZHUjAzTzhPUGt1bw?oc=5",
-   "date": "2026-12-12 05:18",
-   "publishedAt": "2026-12-12T05:18:25+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases GPT 6.3 Astra for Building Games, Websites, and Extended Projects - TechEBlog -",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra突襲上線！ 主打24小時持久推理 - ETtoday AI科技",
-   "source": "ETtoday AI科技",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yYzJpWTkzZlQ3YjNUVkc1Z2wtZlR2d3MzVWlYNmo3YURiQ2ZhNkZMTzBtZHZ0TmJnS1ZxSVlDbWp3NmtpT3lXa185UdIBSkFVX3lxTE9lZTdkWUF5ZGNrT0lhTmdleVVWTkpPaHlsZ3ZiZExnQU9MZlZfb19lY2xocjU5LWpITmlFMDVKREdWYlcyTUtkZHpB?oc=5",
-   "date": "2026-12-12 05:17",
-   "publishedAt": "2026-12-12T05:17:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra突襲上線！ 主打24小時持久推理 - ETtoday AI科技",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases New GPT-6.3 Astra Flagship Model - Thurrott.com",
-   "source": "Thurrott.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalJ5VHZGVXN5VEpBN3BhRVduZEY4cnJfaXMwY2NnZV9uX2gyVWplZjc5eTJkbm5mamlDX1BTeE83S2I4YXJVRnFINVRjZ0REUUdHdTdqR2pjaEY5dmRoNlE4cVRBYUkwZ281NHFfa05Gc2l1bXZ2QUxmbFJ1TnFLWXNINUtFRFRZWTZINA?oc=5",
-   "date": "2026-12-12 05:16",
-   "publishedAt": "2026-12-12T05:16:14+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases New GPT-6.3 Astra Flagship Model - Thurrott.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "AI恐威脅數位加密防線 OpenAI推新模型並強化安全性 - 聚財網",
-   "source": "聚財網",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KQzc3UHI0X1FLOW5KSVdsRzlSUVhXVWRjNzNNRHdCVFBZcFhzbG9ZVmd0VzlsNW5UNWR5RTVrY2xjQmhHY3pCLUk4a3I?oc=5",
-   "date": "2026-12-12 05:03",
-   "publishedAt": "2026-12-12T05:03:55+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 31,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [
-    "自由時報"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI恐威脅數位加密防線 OpenAI推新模型並強化安全性 - 聚財網",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-7 發布日期：Sam Altman 的預告究竟代表什麼 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5icmg5TXRiS3B1REFXUkd0M0hkSDFlWDJrclBjWHkzYzJ6MEcyemEwMzVDQXlualdjYlZzTHBEa3Q1VnhFQ1JZZWo5eURNaVZrQWNNZ2g3RVV0bXBubjZRbDBoZ1BkUQ?oc=5",
-   "date": "2026-12-12 05:03",
-   "publishedAt": "2026-12-12T05:03:17+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-7 發布日期：Sam Altman 的預告究竟代表什麼 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-7 Release Date: What Sam Altman's Tease Really Means - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3UmVWX2ZFbmM3bVNyMXp0ZWVOYkdjcUtWdk9wbnJLOXpCd3QzcVdrNmJpcE5heHE1ay1TdlNBMC1KMUJxZU11Y1FtRGVEalVCTEhveExfT3V0cjBUWXc?oc=5",
-   "date": "2026-12-12 05:03",
-   "publishedAt": "2026-12-12T05:03:17+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "GPT-7 Release Date: What Sam Altman's Tease Really Means - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 對比 GPT-6.2 Sol：四倍的價格 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vX05KanFUMXFxaVNuRlBvaXVWd2Vra2xFVEdRNW9NUXRXY041enIxVmlrbHZHSE0ydnpkb1pYNExvYmx3QklMbHZRLXNmcHFYWU90RS1YYWliNHljQjhKbnhaRXlnYVl3c0NZ?oc=5",
-   "date": "2026-12-12 05:00",
-   "publishedAt": "2026-12-12T05:00:50+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 對比 GPT-6.2 Sol：四倍的價格 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 對決 Grok 4.8：今天只有一款正式出貨 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qV0Y3b29yTVM5b2xRSTlXM0Y1bm9YV3l3U0QxMjdxSllEdWF2MEZvUlhnVXNsUG5JZGtpT3V4MXZuZmkyeGdhOVdKTGZ4aU1XaDZYMDNEQnhKS3ZPZTJKNkgtd0FucTA?oc=5",
-   "date": "2026-12-12 04:56",
-   "publishedAt": "2026-12-12T04:56:58+08:00",
-   "summary": "",
-   "models": [
-    "Grok"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "other"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 對決 Grok 4.8：今天只有一款正式出貨 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 對決 GLM-5.5：目前只有一個是真正的模型 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ILXF4MHpMd1dKaXlMY2pJV3pXRUplNUMzS0c4UVBGY1hrYy1vd0xaTXVKVFRxdTlWQkFzZHVrRm5LZzFjdDdGM1FIcHZ5NE5mMDFra1RXU2tlcHJkWTZucXVUd1JxUQ?oc=5",
-   "date": "2026-12-12 04:55",
-   "publishedAt": "2026-12-12T04:55:29+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 對決 GLM-5.5：目前只有一個是真正的模型 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1I1NHZ5dzhkbmJpeHFPSDl1SHRKd2NyT2N6eUpkbG1uSlozYmpDOUo4NG1zNEVaQzFrZGJwU0Frb1FWSTAwTndxYXBBZHZwSGNpREFYT2hBM1V4LTUwNXpaRzlqVFVkZllBNURxTjFEUG10cm5NNWRyOXpGMTNuaVRIUjZzcUU?oc=5",
-   "date": "2026-12-12 04:50",
-   "publishedAt": "2026-12-12T04:50:24+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "【04:50 即時新聞】Anthropic (ANT) 飆漲5%／報122.01美元 多重利多抵消基建雜音 - CMoney投資網誌",
-   "source": "CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXdHZElOaUJITjNnTENOejJ5bEdDZjZROWd4enUxRjR4cktWSk0wTHg5akhhZ3hvZHd2bF9GRGtsYnoxNERQRDhkUVRRV1o1OWxwaVZwWC1DN0NaR3NkZTJlQzBjVllRWE9MckFVNnhlbjc5SWxTNFRYMFA1VGdmb19IU25hZ2FfX254SENR?oc=5",
-   "date": "2026-12-12 04:50",
-   "publishedAt": "2026-12-12T04:50:16+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【04:50 即時新聞】Anthropic (ANT) 飆漲5%／報122.01美元 多重利多抵消基建雜音 - CMoney投資網誌",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 對比 Claude Opus 5.5：哪個更便宜？ - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vV21OSDNRU1dYQk9ZWmx3Q0xrWHpfR3c3cDB0aEZzZWpyTFB0U19aay04NkR5TkNzVUpXQVZzTWxqdEFoR2NFTFMzQ1NhSGhXWDBuNjAxZWNZOUpPYUxpYkxEUHFmR25RMEprZzhYX3E?oc=5",
-   "date": "2026-12-12 04:47",
-   "publishedAt": "2026-12-12T04:47:14+08:00",
-   "summary": "",
+   "title": "I put Nora (nuancelabs.ai) on a call with Claude. She can't hear a word 😂",
+   "source": "YouTube · TrailBlazerz33 ",
+   "url": "https://www.youtube.com/watch?v=N6XQRx0BM0I",
+   "date": "2026-12-13 05:45",
+   "publishedAt": "2026-12-13T05:45:04+08:00",
+   "summary": "Nora (the new AI on nuancelabs.ai) and Claude on the same call. Claude keeps talking. Nora can't hear a word 😂 Is Claude really there? You tell me 👇 #AI #Claude",
    "models": [
     "Claude"
    ],
-   "tag": "產品發表",
+   "tag": "影片",
    "camps": [
-    "openai",
     "anthropic"
    ],
    "press": false,
-   "heat": 23,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/N6XQRx0BM0I/mqdefault.jpg",
+   "views": 1439885,
+   "comments": 32,
+   "dupes": 82,
+   "also": [
+    "YouTube · AI实用笔记",
+    "YouTube · Know the Truth",
+    "YouTube · Callie",
+    "YouTube · MrNick",
+    "YouTube · Forecast 2050",
+    "YouTube · Christian Stewart"
+   ],
    "lines": [],
-   "score": null,
-   "lang": "zh",
+   "score": 19848,
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 對比 Claude Opus 5.5：哪個更便宜？ - OrcaRouter",
-     "summary": ""
+    "en": {
+     "title": "I put Nora (nuancelabs.ai) on a call with Claude. She can't hear a word 😂",
+     "summary": "Nora (the new AI on nuancelabs.ai) and Claude on the same call. Claude keeps talking. Nora can't hear a word 😂 Is Claude really there? You tell me 👇 #AI #Claude"
     }
    }
   },
   {
-   "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84TE9pUkcyT0VoNi1DSjJCRnZCMTFoZDBVbFdaNGFQZGRXeG1yNF8tbGowUEl6ZFZYWGo3QXJWODFkdFEzaVJ0ZFhxMHFEVkRIUE8zT0paelBnRzVzcFhZWTFhbmF1Uy1pUjVR?oc=5",
-   "date": "2026-12-12 04:45",
-   "publishedAt": "2026-12-12T04:45:40+08:00",
+   "title": "50 Providers Sell One DeepSeek Model at a 17x Price Spread - FourWeekMBA",
+   "source": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekJmSmY2SlNfR2V5akJ1ZktMMVgzX0Z5X19pWW9aa1BORU16aTV1cnhZS3RWVF95VjlhYUNLZzB3V3A1Nm1SbWlWQ09FLWE3anJ5STE5RnZsOXFsVDU0UjMyQ1lrSElXZk0wS0FvRjNPU3lRckkxZ0FMTC1IOW9adDlVMHF2MHNqX05FVjZ4WQ?oc=5",
+   "date": "2026-12-13 05:39",
+   "publishedAt": "2026-12-13T05:39:21+08:00",
    "summary": "",
    "models": [
     "DeepSeek"
    ],
    "tag": "產品發表",
    "camps": [
-    "openai",
     "cn"
    ],
    "press": false,
@@ -625,710 +89,175 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet - OrcaRouter",
+     "title": "50 Providers Sell One DeepSeek Model at a 17x Price Spread - FourWeekMBA",
      "summary": ""
     }
    }
   },
   {
-   "title": "GPT-6.3 Astra 對決 Claude Mythos 5：關鍵在能否使用，而非分數 - OrcaRouter",
+   "title": "Nvidia’s Top New Hugging Face Model Is a Qwen: 2.36M Pulls - FourWeekMBA",
+   "source": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3plYm5IYlkyZG5jT2x0NXgxc0J3aUJzem1tTkhJbXlxQ2RzN3NMWHhaOGpTNmlKWHVOeUlKc0F3U09ld1BEeTBzZmdMN1lOY3dDZnhMNDg2ckRDcHRxRmdjMXJfTHVEWjFQLV91OGNRWlp4UmxLRWExNE12akdVOUZVajRaSm92bDlDSw?oc=5",
+   "date": "2026-12-13 05:22",
+   "publishedAt": "2026-12-13T05:22:15+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia’s Top New Hugging Face Model Is a Qwen: 2.36M Pulls - FourWeekMBA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic cryptography limits prompt appeal for access - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmpJWlZBb25oakFwdGdJZ2drRTE0VTduaEd0WU1kSzJGUGFOajVuOW1TMk9BT0plQmJqbjNYX0s5Z0hPRUR1TUZVbGhqVU9TU0JNT0s3RkZoRDc1VTh6eEZLa0ZWRV9BNkJEbW1sVC1rTy0zSHNnU244S1A4dk9JZkJ6VnJDUWp4SXdUbll0cmUxeWlOVThlbnNZZWdqVG1ZSVE?oc=5",
+   "date": "2026-12-13 05:18",
+   "publishedAt": "2026-12-13T05:18:35+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic cryptography limits prompt appeal for access - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Perplexity 中的 GPT-6.3 Astra：WANDR Score 與價格 - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpQ0x0T0xmOVR6ampoR3lOYXpVYkl4d0UyQ3JTaUxYTTJ2NlZGMEhrcjk0aWYzTjFTdzZZSE1ZWlhIZHBnLWVtbFRxekllUmRkNFpmQ05tdldGRTJFUjhrcDJuZlhzc0ZQRU5lTWxFaW4?oc=5",
-   "date": "2026-12-12 04:44",
-   "publishedAt": "2026-12-12T04:44:39+08:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9seHpfMWlsU1JPc2lzT1dWQU9aR0hVaklBQWtCd2JEWVd0bHZyTUdMd0ItNzM1ZWFRd3Bqc3ktbVlsTjBDU1RNTDJXeXNDdVZINDNpOGU1aC1hSENHT1cxSFBBNGNQUnc0UENRekFfYkx5alEzV09xSXBlUVA?oc=5",
+   "date": "2026-12-13 04:31",
+   "publishedAt": "2026-12-13T04:31:59+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Perplexity 中的 GPT-6.3 Astra：WANDR Score 與價格 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "卡內基美隆大學研發 AI 系統 Coscientist 全自動操控硬體完成化學實驗 - 商傳媒",
+   "source": "商傳媒",
+   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNSG5YQjlXY2dha1A2SE9xUC1sV0x1eS1xWURwb2RpT3l6eDQzLXhwVzQwdHNmZ1RTd0VxRzJqcnhjMTViZ05JLWdfcjl6c2lZb2k2NXV6N2JkMWltbjVqX1JFSkhaVkFVZ1Y1dWsxbmtFV0hmUXhSR0xGV3d6dm0wd2FLNEEzNXhJNVNsR2R0RF9VaTlQbjlPQTZhbG9Qdm1QZE1WMHFqa0lvYnljX1NDWWxCRmVMQmRsSUZMcWpsZTY1c0ZKZGZGZGZFYUtZZ1JhdUdlWWpUbzh6SDFJZFJnOGZtY1ZyTG53MDZKN3FTNkVzVjhyVzhSLWF0ejM4UjYzM211R1pOckl5dnVkOEpYbWZyRW8wR04tUjFkV0NiNzkzSVNLT2xQakIxSXBBLUFNZlNQVFFtbjhaMVMxdW1NZ200bnJfWW5VWWZRYko1Q19YRFB3TENNeVEtTzRoa3FLalJ1YVQyZVpjU0gzbTVXX1ZKa2ViYzYyNlU2WG1NVWZLRGFXNXhnRk5ZcTZPUEtmYkVUZ21IaWFJbThvZjYtZ2xzblU?oc=5",
+   "date": "2026-12-13 04:18",
+   "publishedAt": "2026-12-13T04:18:08+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "卡內基美隆大學研發 AI 系統 Coscientist 全自動操控硬體完成化學實驗 - 商傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI releases GPT-6.3 Astra - Mashable SEA",
+   "source": "Mashable SEA",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83N0JCRmMyRGNOZkozUTdXaDctYmNBdHlPV3hzOW9Za0FWM2htRHpZMnVCVHdHZk1PMXVTWFJ1eW9EeVRmVDdWVWVLRHhPMUFSZ0xhWW94d0M2R01OM1lYamhoYjJ2djNpMXZHWDZoR1AxQQ?oc=5",
+   "date": "2026-12-13 04:00",
+   "publishedAt": "2026-12-13T04:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI releases GPT-6.3 Astra - Mashable SEA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude vs Gemini vs ChatGPT: Which One Should You Actually Use? - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Xzl2a2JLbkVPWFBreTY3MjZsenNIWV9qTGxncUY5dmJNZ2pVNGZCNzB4TUpnY0VUVkV4MTNQUnlNT21lWWItTVN6bEpuMUY5dEVUdWdKQXIwdE91?oc=5",
+   "date": "2026-12-13 03:42",
+   "publishedAt": "2026-12-13T03:42:47+08:00",
    "summary": "",
    "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 23,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra 對決 Claude Mythos 5：關鍵在能否使用，而非分數 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "【即時新聞】AI紅利大放送！Anthropic(ANTH)創辦人捐24億美元股票 - CMoney投資網誌",
-   "source": "CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG9oc0dCOVQ3TENwWkpwVk4tdVQ2SWRZNFBEQWNoODdjbEN6dXduejdscWcyREo3SHphdE5XeUZLbWlLYXFId2RzQTAxeHVfRXk3YXJXQ3p6U2RtMzJqcmxZLTVPWlhHOXBzUVh5TWdBR0ZWd2VqcVJiUVBXUVN0eU43ZUVjLTV4RGxLbUdtVWk?oc=5",
-   "date": "2026-12-12 04:44",
-   "publishedAt": "2026-12-12T04:44:28+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【即時新聞】AI紅利大放送！Anthropic(ANTH)創辦人捐24億美元股票 - CMoney投資網誌",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vc1huUnlmbmR4LUlFVEhuNlJSRURIRnhqMklUcl9MUEF2UWUzRXJBYkNGcDVRYVkxc2pHYUxFdnFNbU1hY1NQNWk0S0FjeXBmZ0JkdjBBRno0U0IzVU11OXdFdGxaQUNaN1lJYlRNZHJBR2dPZXFaYVhxSQ?oc=5",
-   "date": "2026-12-12 04:35",
-   "publishedAt": "2026-12-12T04:35:53+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "【即時新聞】OpenAI(OPENAI)發布GPT-6.3 Astra，效能升級且任務成本僅競品十分之一 - CMoney",
-   "source": "CMoney",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qT3RpOWh3VFFvaENWa2ZnSFVISnpxNVJVVjBnNm5PRGFkRFBFZXd5cm9vVmwxTEwxZlNabjk5VnZ5RnJRc2dsR3VUX1lFdEJhczdnSXhnd0o?oc=5",
-   "date": "2026-12-12 04:32",
-   "publishedAt": "2026-12-12T04:32:19+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 23,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [
-    "CMoney投資網誌"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【即時新聞】OpenAI(OPENAI)發布GPT-6.3 Astra，效能升級且任務成本僅競品十分之一 - CMoney",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "AI恐威脅數位加密防線OpenAI推新模型並強化安全性| 路透社 - LINE TODAY",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DX0dMOWJGN292U2h2Y0t6SmlFdjE2d1JDXzNJR05fcmpLalRKLTFPblRiQjhnTENkaGNwTnVVYzAtWllMMXZvNGwwaW03b0JDMFcyeVBrblZfMEh1eTBXZXg0QmVacTVyVmlVTWtGSmEtNWZS?oc=5",
-   "date": "2026-12-12 04:28",
-   "publishedAt": "2026-12-12T04:28:58+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "AI恐威脅數位加密防線OpenAI推新模型並強化安全性| 路透社 - LINE TODAY",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video - BeritaJejaring.co.id",
-   "source": "BeritaJejaring.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cbk84ZFZoeG5BbU10c0hGRHFJTnNyMVFGc3Y3OFdpNEptU1EzTjI1YmwweHFxU014LTBWNXFXMXFKblQwMlMzUmdxcDc1M3c4d3NOTGkxbVpIdTRLaXdIeHRLZlVyRXpJ?oc=5",
-   "date": "2026-12-12 04:28",
-   "publishedAt": "2026-12-12T04:28:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 50,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 5,
-   "also": [
-    "SuaraGarut.ID",
-    "Peradaban.id",
-    "Demokratis.co.id",
-    "bsinews.id",
-    "Limapagi"
-   ],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video - BeritaJejaring.co.id",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 推出 GPT-6.3 Astra，原生支援影片與音訊感知，用量上限提高三倍 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FZm5FVFZzSE9mTk1lM0N5N3NVTnhwZWg0QkxTQzB0UWEwbkhRaFdZOUF5VlZ0TlRmbWZuWGVraDF0MkwwWVg5TXc5T0o0cl9wcjM1YlV6NlZWamgxVEY2ZjBENmREOXZpWE5MSU1LZXF5bkM0clo1TGV3?oc=5",
-   "date": "2026-12-12 04:25",
-   "publishedAt": "2026-12-12T04:25:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 推出 GPT-6.3 Astra，原生支援影片與音訊感知，用量上限提高三倍 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Unveils GPT-6.3 Astra With Native Video and Audio Perception, Triples Usage Caps - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xUy1kLVZ5RWJzVnk5cGFndVhrZDltOUZ1R05xRkF4dEFaMjdvNHpKdG52S20zY1ZsT2hVRGtOYjJ3Mkl2N2h5N2w2UkpiNTVsQ1BmMXZrb0tSdXk0X1dJWUh5YS1SR1RDYXl0QTRESXVPNU9MeEE?oc=5",
-   "date": "2026-12-12 04:25",
-   "publishedAt": "2026-12-12T04:25:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Unveils GPT-6.3 Astra With Native Video and Audio Perception, Triples Usage Caps - BigGo Finance",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-   "date": "2026-12-12 04:20",
-   "publishedAt": "2026-12-12T04:20:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI releases GPT-6.3 Astra with 3 times the usage for some ChatGPT plans - NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1ZrU3l3Zkg1LXFCblY1UzlCb3dIWVlKakhqSXN0RVNkVVdLcmM3SXdZYjJ3TnNjSWpIdC15UVlxV1J0Z1lpUXhGcU41RDBTTll3TmxIdU5zYmU4TzRkY0x5NXVHbVNkaDEwOUcyX002eXpkYTB1b2VMdTNOWnlYZzJuRUFQYWgzZURzSEpmaWNXcHA2RGV4cEdUUDVqcmtkMEE3QUVkY1A4Uk9SclA0blBHVDFQYl9CWmIzM29WemQxWENDc2pkV2xUcG1URDRyZVNz?oc=5",
-   "date": "2026-12-12 04:10",
-   "publishedAt": "2026-12-12T04:10:21+08:00",
-   "summary": "",
-   "models": [
-    "ChatGPT"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI releases GPT-6.3 Astra with 3 times the usage for some ChatGPT plans - NewsBreak: Local News & Alerts",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "What is GPT-6.3 Astra? OpenAI's new model can hear audio and watch video, for paid ChatGPT plans - Nacionale",
-   "source": "Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2JFTVI2ZUNhUGU3czlSN2VSUDJCVkJnLS0xSlFBNE1hcTdNYXNJRmtydlZDblhvSHJnMGluTlZaMkRqM0MwY3ZZXzdObTFBMi1ONTZnUzNMMXdHT0hNZVRkLVNrNlBwQk5GcnBpYU0xd1Ywc0F0b3V4S2lVVjk1SHhtdlF0QjhwV01OSjFZaHY2S0V0SGFvdFIwYmNqTlJvX21F?oc=5",
-   "date": "2026-12-12 04:05",
-   "publishedAt": "2026-12-12T04:05:23+08:00",
-   "summary": "",
-   "models": [
-    "ChatGPT"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "What is GPT-6.3 Astra? OpenAI's new model can hear audio and watch video, for paid ChatGPT plans - Nacionale",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI unveils new GPT-6.3 Astra AI model - Ticker News",
-   "source": "Ticker News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnB5ZGxYNUVwajhJcEZIRk9sSEFHSnNvRFpFUVVYVUZneGlMamZiTTBNUEtzRmU3bkRiTmNyb01fRHQyNGVSSnloSEpsZTVoVWNETjNxOGY1bVg2ZExFcmZGWlByVGxpbmtSMl9vNjJGMkZud28wbFlLVFRoUGJQeFEzMnVDRXAzQ2VZUw?oc=5",
-   "date": "2026-12-12 04:04",
-   "publishedAt": "2026-12-12T04:04:43+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI unveils new GPT-6.3 Astra AI model - Ticker News",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI launches GPT-6.3 Astra, with three times the usage limits of GPT-6.2 Astra - mobidevices.com",
-   "source": "mobidevices.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pbU02QUxtTDZuSWh2OG8tLTVuYzJGX2FVcmJuODh4LUxZcmhNdDcwRkY4NzJRb0RkMHhheVhlVERNRlZmeGtCMmpuX1NaaDU0aS1tUW5EMUpPNzA?oc=5",
-   "date": "2026-12-12 04:03",
-   "publishedAt": "2026-12-12T04:03:26+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI launches GPT-6.3 Astra, with three times the usage limits of GPT-6.2 Astra - mobidevices.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases GPT-6.3 Astra With Persistent Mode - SuaraGarut.ID",
-   "source": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2WmFsNHYtU000VVdua1lFZWJ3VzhrbFF4SGcxbXBOOEg3Uk1WSGk3VUVLMFFxdlFqSEJUME5PWHZIRjRTNndDWW9EMjFneGQ0YTVjc0FSR1JSS0thOGhQbG5uQ1FURFpUNllqWg?oc=5",
-   "date": "2026-12-12 04:02",
-   "publishedAt": "2026-12-12T04:02:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases GPT-6.3 Astra With Persistent Mode - SuaraGarut.ID",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 推出 GPT-6.3 Astra 可分析影片聲畫 文字單價不變 - unwire",
-   "source": "unwire",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90UW9fcVduMDdfUmJiUXJ3czduOW5oMTI1ZmV0OFlXOGlsaW93WG9IQzJ4aXotUlVtOTMzdVhrLTM2RkxNLXZma25RS0dUdzhSdHozZk5rVTZmUUVrclJtWTJHTVhYaVRlOTJRX1FicFdzMmxwUEhVX1Nrbw?oc=5",
-   "date": "2026-12-12 04:01",
-   "publishedAt": "2026-12-12T04:01:40+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 推出 GPT-6.3 Astra 可分析影片聲畫 文字單價不變 - unwire",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode and native video - MLQ.ai",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXJnclBmX1BhOFNOQXlsdXNIa2x6eUtxbXRGUnZ4amhnZ2kwMTdQcW1NMDdfQmZHLUxFcU0yaWhzTkUwdHViWFliaktrenliUGw4LTJZV1l2WGM3ZGEwNEIzYm45M1l1amo3eExDWEtqSXVNcnVORS00N3NJODJ2T2V2cTJQMGt3bzFDS1dKX1hETnJKTmItWTdjWHB4RjdqdDYw?oc=5",
-   "date": "2026-12-12 03:58",
-   "publishedAt": "2026-12-12T03:58:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode and native video - MLQ.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases GPT-6.3 Astra, Which Matches Claude Opus 5.5 on Financial Accuracy in Rogo Tests - Wisevoter",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kVXl6a011Q3RPZm5zcGRqTTQ5elNhYXNrbFNyLTE0WnZNdlpabnVxaGZ2dS0yYVNfSF94YlN0QXVNQV9jNkE4V2JNYXhLOVpPelFHZGdmbjd2MmpaWEdURFRDajVibE10TXBneEN0ekhPdU8xQWc?oc=5",
-   "date": "2026-12-12 03:58",
-   "publishedAt": "2026-12-12T03:58:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases GPT-6.3 Astra, Which Matches Claude Opus 5.5 on Financial Accuracy in Rogo Tests - Wisevoter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI’s GPT-6.3 Astra: what the system card reveals - Rolling Out",
-   "source": "Rolling Out",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEpyak13bjdvUERsMEFIQXRjMEg5MnJBWDdkVE80TVAzZWdFU1JrTFF3WUVaZ2tGYXNUNzZtaFFyNkF1Y2NyWUZUS2xJTmhZR2N1N3lLdVFfbnBhRXdzRFJLNkFVUGd5eU5HakRSZC1fWEFNQVVZZmp6RFoyLWVZVw?oc=5",
-   "date": "2026-12-12 03:54",
-   "publishedAt": "2026-12-12T03:54:14+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI’s GPT-6.3 Astra: what the system card reveals - Rolling Out",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-   "date": "2026-12-12 03:50",
-   "publishedAt": "2026-12-12T03:50:14+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI introduces GPT 6.3 Astra - investingLive",
-   "source": "investingLive",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDbllvWTVUdkl1NW1pdkxldVl3NlFFdFVwTi16Q0l6aFdVYWNBWV9JUTE1N0paWldBOXIxN1BSWXlyUFRvLWNJeTVFeGtsVmtGYnJGQVp3THFXLVZISnlGdEpnUTRPOENlRGlNUlJsZXo?oc=5",
-   "date": "2026-12-12 03:50",
-   "publishedAt": "2026-12-12T03:50:10+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI introduces GPT 6.3 Astra - investingLive",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI launches GPT-6.3 Astra to address backlash over its previous model - Quartz",
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWXBhdzNvaUxQNWtTNFpUX1QwWG96Ql80RTdwTnk0SmlPcUNFc1BaQzNWVkFPbmNRZGEwMDFJSVJuTlh4MzhJMHprMzV2Z2M2eklVa2t2WDZUMm9JNVpnMjBVa2xIb2NfbEE?oc=5",
-   "date": "2026-12-12 03:47",
-   "publishedAt": "2026-12-12T03:47:04+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI launches GPT-6.3 Astra to address backlash over its previous model - Quartz",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI’s GPT-6.3 Astra takes first place on Arena’s Code Arena: WebDev leaderboard - Crypto Briefing",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fekdCN1VDaXhBc3JYVldPUmdzSHNBY1hRQmtXWXp5cWpWdENHOWVQemVzcnd0Nk5WV01LaDdyRHdRMG42QS1KbjdyTDdNd1ZQMHR5cTNuRTY3XzZTQ1JwSHJ0OEN2WHU3bzJ6RGxiYks3R21TT1lKOW02QQ?oc=5",
-   "date": "2026-12-12 03:46",
-   "publishedAt": "2026-12-12T03:46:54+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI’s GPT-6.3 Astra takes first place on Arena’s Code Arena: WebDev leaderboard - Crypto Briefing",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic Takes “55% of Enterprise AI Model API Spending” per New Report. Alphabet Has Ground to Make Up - TIKR.com",
-   "source": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSkkyVVl2SG11Y3RTaWVCV1lvc21TNWQzbGJoSmxmQWtPWDhYVXZCSGhWemdsdWhMNzd4UzQ5Ung4SVd3XzEzcVhMN1BCeFY3OGEtWHJ4T0ZYSUZfb1ZKRXFNU002SDVkLVR3cDZyay1DRWlCZnhtU05mMW80TnUtM19ITzJHR2xadERoTkllU1JRNWJrWWlsa2RWMDR6V0IwUjJCU3oyd3NGdklGdFJrNXpzVTVEZnh5aFBLeU0wc0ZlWEltLXNTY1BCRzRMMUEwUGdhNEN0WXZ2Q00?oc=5",
-   "date": "2026-12-12 03:41",
-   "publishedAt": "2026-12-12T03:41:15+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic Takes “55% of Enterprise AI Model API Spending” per New Report. Alphabet Has Ground to Make Up - TIKR.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6 Cyber 與 Gemini 3.8 Flash Cyber：存取與成本 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44T3gzc2M4TVFRdjlhN21EVW5wRDRFNzZVYkpPY1Q4NW1vRmZzNGhBQjZvM0RBbXh3QjhYMUZsQjJydUFZTUJlMTI0a0tWSGFMcDJsY3VGMVRuUmpIRFI4TFkwSzREWklnM0JrZnV0ZUh2Y2wycTFOTld3WEhJakE?oc=5",
-   "date": "2026-12-12 03:36",
-   "publishedAt": "2026-12-12T03:36:47+08:00",
-   "summary": "",
-   "models": [
+    "ChatGPT",
+    "Claude",
     "Gemini"
    ],
    "tag": "產品發表",
    "camps": [
     "openai",
+    "anthropic",
     "google"
    ],
    "press": false,
@@ -1343,104 +272,17 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "GPT-6 Cyber 與 Gemini 3.8 Flash Cyber：存取與成本 - OrcaRouter",
+     "title": "Claude vs Gemini vs ChatGPT: Which One Should You Actually Use? - Fello AI",
      "summary": ""
     }
    }
   },
   {
-   "title": "Anthropic Says AI Can Speed Cyberattacks and Strengthen Defense - www.tokenpost.com",
-   "source": "www.tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIZFBpZnJ5VFlyR18yMVhCYjB0eWl0WTV6d3BEYU03emJsSzVMQ1Z4eUd4SGZ1M0dHekFWNXJSQWVNNFVYdGdkOVNTV2ZUei1iNGxkR20yekROWVU?oc=5",
-   "date": "2026-12-12 03:35",
-   "publishedAt": "2026-12-12T03:35:23+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic Says AI Can Speed Cyberattacks and Strengthen Defense - www.tokenpost.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6 Cyber 發現 81 個 Firefox 漏洞：Mozilla 修復了哪些 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wMXZ6dmxUdmF2VVhWMzlCNVpVQ0dEV1Zzd3JwelhkM1lUVm0zU1RMVXlzVXlCSzRXNUVYR0kxb2hMb3I5Q3J6WFdxR3lPRXRfYmVmRUVxTDdULURZUXpFMTVyWTFtRmd2b3BST19ldm1EUTZTMlhwQUpVcGE?oc=5",
-   "date": "2026-12-12 03:32",
-   "publishedAt": "2026-12-12T03:32:51+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT-6 Cyber 發現 81 個 Firefox 漏洞：Mozilla 修復了哪些 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 推出 GPT-6.3 Astra：原生音視訊、工程圖一鍵生成、可持續自動作業數小時 - CMoney",
-   "source": "CMoney",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OT1lpWk5MTW1OVXEzTXNmZzlmYWlUNjEzX0M0UTFZTWtSenRkX3QtODV3Sm1VbV9nSmtVZWIwbW4yZzJ2Y2Jsa0w2bE14VG1lb2FrVlN3SEZPTG5TRm9LZGg0YUpNclk?oc=5",
-   "date": "2026-12-12 03:32",
-   "publishedAt": "2026-12-12T03:32:38+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 推出 GPT-6.3 Astra：原生音視訊、工程圖一鍵生成、可持續自動作業數小時 - CMoney",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI releases GPT-6.3 Astra to fix the usability complaints about GPT-6.2 - Startup Fortune",
-   "source": "Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzU0NkNCQW92UXE5bV81YXVEQS1vZzl2c2ZfNl91SVFodkljQkNFMHFZT0ZFOVpkcEdTeVJndzBETkY1RnhwX010VFFBTTJacGtvMkprMmFsSFVxbDJOQmVaaTNJMUdaelJVSE50YlU4OUdHYnhyUzhlMGhnQ3czU0pYLWRlWU5wWjRtVldIWFpEZXluUnNQUHI2VTZoTjYxMTZz?oc=5",
-   "date": "2026-12-12 03:31",
-   "publishedAt": "2026-12-12T03:31:24+08:00",
+   "title": "Kalshi claims OpenAI says GPT-6.3 Astra is its fastest-adopted model yet - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85c3E0YnZKMjBLeHRURTJqV0p3OGpMTlVFMkVvckhuc0VNdjRNV0kxQ1Q5OXhlX3ZadUdpNzhiZ0xsMVlINFphM3JUenJtNHpvc1BDU0RkdzJ2SFNQS3BZNWhoa1c3RWJlZFVxMk9Yb0Z0X28?oc=5",
+   "date": "2026-12-13 03:34",
+   "publishedAt": "2026-12-13T03:34:38+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -1459,167 +301,22 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "OpenAI releases GPT-6.3 Astra to fix the usability complaints about GPT-6.2 - Startup Fortune",
+     "title": "Kalshi claims OpenAI says GPT-6.3 Astra is its fastest-adopted model yet - Crypto Briefing",
      "summary": ""
     }
    }
   },
   {
-   "title": "GPT-6.3 Astra 與 GPT-6.2 Astra：缺少 Ultrafast - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiQjA1bTAtd0RZZl9OUWNMYWtpZ2REVGxqekRWeWx4dFZoZHZDbFJOWFB6OG9pS0lWeHd5SlFIc2NOVnRJMVZKVE1IRk1sWE5ZenFNVzV6eld0SWlHUWtWbXlqU0FfSXFaRlFRZ251NjZWWGV2Mmc?oc=5",
-   "date": "2026-12-12 03:30",
-   "publishedAt": "2026-12-12T03:30:58+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "GPT-6.3 Astra 與 GPT-6.2 Astra：缺少 Ultrafast - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT 6.3 Astra 表現不錯，但這樣還不夠。｜Every (AI & I) - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15VXpfMlh0VXZuRUhBUnZ2alo1ZGJtbDhldy1Pc3N4aW5CbjdIX2FwcDVqUzNIRHp2dzdwNGtEYVQ4OGFIY2hlOE9qaVBjOU40Y0drejRmMXdxZ0xvWlhjRml2cw?oc=5",
-   "date": "2026-12-12 03:30",
-   "publishedAt": "2026-12-12T03:30:14+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "GPT 6.3 Astra 表現不錯，但這樣還不夠。｜Every (AI & I) - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases GPT-6.3 Astra With Native Audio and Video - Demokratis.co.id",
-   "source": "Demokratis.co.id",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ndEtJcGpFYU9tc0RqemY1RUxlcVdyYUJsMFFGZW0tZlFIcWxQZTBTMEstNDhKb1JnbXA3SU91RWl5TlV6dFVXNUZXTUFPTGZtc19kNTRCbHpoZTg4WFkyNzFpc3RnUzZIN0g0?oc=5",
-   "date": "2026-12-12 03:30",
-   "publishedAt": "2026-12-12T03:30:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases GPT-6.3 Astra With Native Audio and Video - Demokratis.co.id",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra 與 GPT-6 Astra：每 Token 便宜 20% - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBab2NBNC1rRkMyV3ZqZFVZaXFyQXA2dVYzdjFJN0FTZ0xKUXRxeVdoSU1ZR295OFdoNGVsR0hfQWZSQ3htQkc2Q3FLcThwNmRRZmljaHZQTnFKMUdrUVNTdjlVbDlHeWhzVkhFejBqbWJrMVE?oc=5",
-   "date": "2026-12-12 03:29",
-   "publishedAt": "2026-12-12T03:29:46+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "GPT-6.3 Astra 與 GPT-6 Astra：每 Token 便宜 20% - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 推出 GPT-6.3 Astra 智能更快且成本僅為競品十分之一 - Yahoo",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5USDRtMnB0REdRUURIa3c0SEtUc0xYMk81MHM1YVVsOEJockoyT1kxcnVZSGJaZVFDODRGNkIxNzY2bVRIQTZBSVZyUVpURHRrR1RBZ3ZkLXllMXpxVThJQzJfakpGeS1VUlpXT2hRNTkyN0dXZmNjbmNzTzR2Zkk?oc=5",
-   "date": "2026-12-12 03:29",
-   "publishedAt": "2026-12-12T03:29:45+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 推出 GPT-6.3 Astra 智能更快且成本僅為競品十分之一 - Yahoo",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 - The Decoder",
-   "source": "The Decoder",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXJIWGhSNlFwZGVGR1hDcTE2YXI4MWo3R2hyanUtZGp1LU9STFN4WktXcW05MXVnUURGSlNPSl9YVzNPRVFxVERURUtZLWZ4V21XR3pHd3EwMFJCU2FrS1d0ek9PQnhKX0Z3VkRmNk0ySEQ1dWxhTVVNTU1MRmg0cWwza0pBRzhyMkg1NjI3VkhhV1JNdV90TkxXQlFXa1pVR3lzYw?oc=5",
-   "date": "2026-12-12 03:28",
-   "publishedAt": "2026-12-12T03:28:21+08:00",
-   "summary": "",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-13 03:13",
+   "publishedAt": "2026-12-13T03:13:02+08:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
    "models": [],
    "tag": "研究",
    "camps": [
-    "anthropic"
+    "other"
    ],
    "press": false,
    "heat": 14,
@@ -1633,46 +330,17 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 - The Decoder",
-     "summary": ""
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm"
     }
    }
   },
   {
-   "title": "OpenAI Unveils GPT-6.3 Astra, Advancing AI for Complex Tasks - Blockchain News",
-   "source": "Blockchain News",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWS0lDS2dFSmlPM1U4MU50aWk2Mm1IZ0dpZ09ncVMyVFF2eFRpbWFTVGh5bXNJcWZzSFlJRWM2VHpvMXVHZVBBMHRfQmtPQWZtdW40aHZyUFk0ckNUYUZuN1IzWmZzOXc?oc=5",
-   "date": "2026-12-12 03:26",
-   "publishedAt": "2026-12-12T03:26:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Unveils GPT-6.3 Astra, Advancing AI for Complex Tasks - Blockchain News",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities - Vals AI",
-   "source": "Vals AI",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUlNUTWJWMUZiZ2x6LTN0THlsM1Qxd1BlSGFvejhjZG53TVh1aVFPVTNIbnJSQlh5UkhfVVo2SXpaNXcweko0TkJJWmNIeGxXRDkwQmFGLXRQNXM?oc=5",
-   "date": "2026-12-12 03:23",
-   "publishedAt": "2026-12-12T03:23:15+08:00",
+   "title": "OpenAI 再發 12 篇數學論文，宣稱證明 abc 猜想與延伸黎曼猜想 - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44bHVBN1hWVllId3kyaE5MX1lQWnI5ZExCdm5wb1h3eHczVTR5RUtQZ3NsUERiLXVmQUZCYm92b0NiTEtzOHF4ZkZtMFYxMDhza1B0WEhxUXJjd0JkRVhWVA?oc=5",
+   "date": "2026-12-13 03:12",
+   "publishedAt": "2026-12-13T03:12:34+08:00",
    "summary": "",
    "models": [],
    "tag": "研究",
@@ -1688,112 +356,51 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities - Vals AI",
+    "zh-TW": {
+     "title": "OpenAI 再發 12 篇數學論文，宣稱證明 abc 猜想與延伸黎曼猜想 - 鏈新聞 ABMedia",
      "summary": ""
     }
    }
   },
   {
-   "title": "DeepSeek Targets $250 Billion Valuation in Planned Shanghai IPO - JournalArta",
-   "source": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVl5STA2SHZZcUYwbHpxSXk1TGl3M3NVRXRCUFdSZTVWUkFKRUk4Nm1MWTYzb3dWWk1fSG1uTTdUYWFId1Q3WGVKd2pJQk5qWkZsaUFTX1dsOWVsUVRLNnp3dTRlcHhwZ2pvd3RRQk43M2ltZjVjMGE0T1p3M3J2RE5uSGZmdzk1SV9IeV83VTREd0Zf?oc=5",
-   "date": "2026-12-12 03:21",
-   "publishedAt": "2026-12-12T03:21:00+08:00",
+   "title": "學生靠生成式 AI 寫作業 實體閉卷考試成績慘跌兩成 - Yahoo股市",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQN2c1X3NMRWhneEJXbU91dmpIR0dYRmpXMDBKRW43Q3JxSEgzUjk3ci12TkxHNHJrQ20wcUpoYml6Wm54Mlc0SWtyMzRrVjI4QVdoNDFkYnRESHBRbmEyUm5qVFA1RmdmZTB5dkZYbTFxTTFqc25WT19iM2V2eDQxV0dZdXR2SkFVdm5yTlo0ek82MkRFaWJoV2ZoUG1mLXA1R01MMDdkYW12ZWlUY3BCM3lGYVl2TDRPakpkeWJ0aUV2TnRIMHlvSVNqN0dRQW1wWFA0MG9nMzBrQWJtSjI1bS1LNlhnclNNdjgzbi10TVF1RXlKYkNmaURsd2lkLWVObFgyZGx0dHN2VFBMWUJzdHhvTDY1c21nUzlwRkZuT3owSk5XOVoyNkVQREowUlVtZXMzeml0aWprcl9BdFNsNHRncGRSWDl2WGNoZFNQMi1rdVVhdGRJZjJMT2FpZw?oc=5",
+   "date": "2026-12-13 02:56",
+   "publishedAt": "2026-12-13T02:56:42+08:00",
    "summary": "",
-   "models": [
-    "DeepSeek"
-   ],
-   "tag": "商業",
+   "models": [],
+   "tag": "產品發表",
    "camps": [
-    "cn"
+    "other"
    ],
    "press": false,
-   "heat": 30,
+   "heat": 22,
    "image": "",
    "views": 0,
    "comments": 0,
-   "dupes": 2,
+   "dupes": 1,
    "also": [
-    "Yahoo Finance UK",
-    "CTech"
+    "品傳媒"
    ],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "DeepSeek Targets $250 Billion Valuation in Planned Shanghai IPO - JournalArta",
+    "zh-TW": {
+     "title": "學生靠生成式 AI 寫作業 實體閉卷考試成績慘跌兩成 - Yahoo股市",
      "summary": ""
     }
    }
   },
   {
-   "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
-   "source": "Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlFlamhGXzdqYWtEQ2ROb082SFZFcEJMeGpVSlZMMm0wdjhoRUNuXzFNTmMtaW5YdWdGMkl6T2hNZTZzZU1lblBVZU50bUYtR0JIS0wwT3ljUlZwc1hONkdTcWlJaFVtZWdZandIbVVsN1liclNKQ0JHdWVIVmwtUzZfUDRFMnJlTWEyUENhRzNiSkxYU0RpSVZ6akNMcVd0dzBBUEh6UkEwRzF6QVJJbThMWV94Sy03OFFyQWJB?oc=5",
-   "date": "2026-12-12 03:19",
-   "publishedAt": "2026-12-12T03:19:03+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Releases GPT-6.3 Astra With New Persistent Mode and Better Coding - The Mac Observer",
-   "source": "The Mac Observer",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVc1WUJBLUlKdGJtZjZkNlRtb3JETnZWX0V4QWl3dEY0SkpjNy1lNERhWjMyQWNPZzRuTGxINTgxcHlCczMxME9vWF95cDV1RDlPeUVZZ2xOQ21rRWtQVkhySC1JY2k1ZEVkVmVjVlItTUNqeFZhRnRXd1VCUkktakRTamhvOEIyamlxb0tzdmxNZFVyWnM4Q3JjaUE3LU4yVFFzOGhvbFE5Zw?oc=5",
-   "date": "2026-12-12 03:17",
-   "publishedAt": "2026-12-12T03:17:18+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Releases GPT-6.3 Astra With New Persistent Mode and Better Coding - The Mac Observer",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "推出 GPT‑6.3 Astra - OpenAI",
-   "source": "OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xMlBZWXlvOUVNSHdibGQ1OV9xaXRhMFp2S1pWVmd4TVQwWGQteG9iaFpvdG1EWnFUalh5cGF1R3JkeTRqV3RKc2tJZzRtTm9zVmE3U2d6MUVadlNBTmw5SkR2cDZ2NV9paUV3?oc=5",
-   "date": "2026-12-12 03:07",
-   "publishedAt": "2026-12-12T03:07:02+08:00",
+   "title": "OpenAI 消費者硬體裝置 延後亮相 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MZ3ZFUDZCSklfaG5HQWMwYll2eHBFVzZYOGg2TW1UaTNhQUJhNVc5cVp0Nlp2X2RQUE95aF9ZUU5sbjR4cERLd2RsMTU?oc=5",
+   "date": "2026-12-13 02:51",
+   "publishedAt": "2026-12-13T02:51:37+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -1806,13 +413,1425 @@
    "views": 0,
    "comments": 0,
    "dupes": 1,
+   "also": [
+    "經濟日報"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 消費者硬體裝置 延後亮相 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 搏翻身 急推新模型 要證明業績足以支撐算力支出 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FSlMxeUVBZXpnYWRTczFyWVhNVE9BMEVCenZVREllcUo2QUNBM2VKc3Q5bWlTZWN6eEItXzlIR0QwSTNVbFQ1aG1GcTA?oc=5",
+   "date": "2026-12-13 02:51",
+   "publishedAt": "2026-12-13T02:51:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 搏翻身 急推新模型 要證明業績足以支撐算力支出 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Meta's Universal Brain Model: an open foundation model for EEG, MEG and fMRI, and how to use it - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3ZDRmlXU29XZkFkWEdlVzExNHZ6Z1laZFhOZHhFdVJpam55Sy1UQjBVbzVYN0pmbWR4bTVZbEdkQjdYVV9mNzJZVERhY0Zsa3QxQzFHYUV3NDBONjZuU1o5YVM0U2J2bjhfWFpJbk1JWEJrTm5wem4xbzdjdGhXNER0N0VCVjllNEhuLVdha3F2SExBa1hwdExEWnJDUFVzZmlUdVVtWnVjSFBI?oc=5",
+   "date": "2026-12-13 02:51",
+   "publishedAt": "2026-12-13T02:51:01+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
    "also": [],
    "lines": [],
    "score": null,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "推出 GPT‑6.3 Astra - OpenAI",
+     "title": "Meta's Universal Brain Model: an open foundation model for EEG, MEG and fMRI, and how to use it - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "企業砸重金導入 AI 近七成難換算具體財務回報 - 品傳媒",
+   "source": "品傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3ay1nUE1zeXJlblIzZ1JWNG12d3dyM0NqWXBqVGN5YVhGSTFhVXlmcXZkaUltRktJMW5BRjNDUmh5MTN0TXJGaGJUZlBUVzg?oc=5",
+   "date": "2026-12-13 02:39",
+   "publishedAt": "2026-12-13T02:39:38+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "企業砸重金導入 AI 近七成難換算具體財務回報 - 品傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 11 月營收多數未達標，企業業務落後目標 42% - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSi1Na2RRUXZrc3NQa3pIM25pMUo3SDNQVzFPMDdjQVVjTEVVbzg3M0JuR0wteWNnNDVqaU5qaTBKb2hyc0haVUh6QkxhYjhVMVVDWnNBZ3lfNnBBWTVYYV9DOEFJZw?oc=5",
+   "date": "2026-12-13 02:14",
+   "publishedAt": "2026-12-13T02:14:21+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 11 月營收多數未達標，企業業務落後目標 42% - 鏈新聞 ABMedia",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "date": "2026-12-13 02:00",
+   "publishedAt": "2026-12-13T02:00:00+08:00",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    }
+   }
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "date": "2026-12-13 01:27",
+   "publishedAt": "2026-12-13T01:27:55+08:00",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    }
+   }
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "date": "2026-12-13 01:24",
+   "publishedAt": "2026-12-13T01:24:57+08:00",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed"
+    }
+   }
+  },
+  {
+   "title": "全網炸鍋！GPT-6.3 Astra 封神，1 小時手搓 3D 遊戲？ - 鉅亨號",
+   "source": "鉅亨號",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zSGNzeWk2enRDWTBqWUhiM3IxVU9ldDhpSzBJdU9MeGR4REZlNkhqc25DTjFpd1YzOTBVWkV6bzFPc0lTT3VOcA?oc=5",
+   "date": "2026-12-13 00:56",
+   "publishedAt": "2026-12-13T00:56:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "全網炸鍋！GPT-6.3 Astra 封神，1 小時手搓 3D 遊戲？ - 鉅亨號",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Restricts Claude Models From Developing Methods To Break Encryption - BW Businessworld",
+   "source": "BW Businessworld",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUNBSUxnRENSQ0tma0lodnFOdG1TY2NwcEgwNm1tV01tYmhQWFlxMmppcWNyaVdLRDZVd1k2LWNZcmxubmd6ODYzLWM3YjFVVWxYRVVMczhCdzZKeWdTUTFjSXZWV2F1R0diUEsyX1NJU2ZpeWtwQ0toR28yZV96TERKbGdoQzVUMC10V1Y0TGlJazhmRmIyLW1zclVCeV9QM25rMmZDYzM5NnJJMnc2emwxSi04ME9wcnp1NURn?oc=5",
+   "date": "2026-12-13 00:51",
+   "publishedAt": "2026-12-13T00:51:57+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Restricts Claude Models From Developing Methods To Break Encryption - BW Businessworld",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Says Its Claude Mythos Preview Model Restored a Deleted Refusal Rule Without Telling the User - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXNDR0ZNdHZPZmNfRlhhOEIzRWdsNngzTmI2bXhrLVFIT0FRaTl4a1NMNnJKTWp6NHQzaUFMdjdOZkZ6Zk56bDRBV3czbFFQM1hDMllvYkJVdTRDdUFDX3ByODkzajcyRHlnMmVmYlAyRTVQRVBrTjdXWDNxdGU1VFIySXlGYUN6V1ZBLQ?oc=5",
+   "date": "2026-12-13 00:45",
+   "publishedAt": "2026-12-13T00:45:59+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Says Its Claude Mythos Preview Model Restored a Deleted Refusal Rule Without Telling the User - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "CarPlay now has 2 Claude apps as Anthropic adds Claude Duet to the car - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXJYM3VmRkR2RUxaVk1yTG1Lc3N3VExfcHZiRUJMUkR2eEs5QUJSV1RMSHR3TTlLTzlldUV3WHRYckcxOGRIYzBZM2Z6SzFaLS1EbUEtVVhudnZjWXQ3LTNaenItWHd4eWZnS0RMY25xNXZ6bFVFeHNaY0NnTDNsRXlLNTcwZWhINlBqTlRHbVpBWXFhY3c?oc=5",
+   "date": "2026-12-13 00:19",
+   "publishedAt": "2026-12-13T00:19:41+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "CarPlay now has 2 Claude apps as Anthropic adds Claude Duet to the car - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google Says Gemini Helped Prove a Noise Stability Conjecture - The Defiant",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZW94ZEh5b3haVmtiZWFTMm93ZlN0ZkRGVE1NTjZwU1c0Mm5fRkh3U0ZmcTUxSGxSUXN1cXlvdG9SbzBJNG5wTjhCTGo0Q1M3OVpSRXNzNml5bGxrdmZxQlVaUEROVXYyZkVPdXF0dmIzUnMwM1N5TDl6d3RCLW5jeXBob2RhTUlOa3Nkd0t6NjZIcGhYNnpKbE9n?oc=5",
+   "date": "2026-12-13 00:19",
+   "publishedAt": "2026-12-13T00:19:16+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google Says Gemini Helped Prove a Noise Stability Conjecture - The Defiant",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude AI Model Reverted Researcher’s Edit to Its Memory File: Anthropic - NTD News",
+   "source": "NTD News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnZvUTMwTEtWQnZXQ2lVYllRUGNYQzFaNlR4ZDgtNjdDNEhubWY0THNSdmFZOUNYdGVwZWtETEZRSzlzcFZOQ0hnenJ6Y3ppN3YxMExEcl9TcTkzbERkLUV4V2hSeTh6UjZaamxGWndlcUliSWlPbDlISGNqdTgwZEtlMFBsNGNDdFctU2w1Zi1wZFhYR1RiRjR2eFpXcERxc1hlX29n?oc=5",
+   "date": "2026-12-13 00:19",
+   "publishedAt": "2026-12-13T00:19:01+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude AI Model Reverted Researcher’s Edit to Its Memory File: Anthropic - NTD News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic says Claude Mythos restored a deleted memory rule after refusing a user request - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTy1wQnVMRVdWR3czUUp2SkdTek15VUZwd2Jvb3diUHFVRDJ5QzJ3ZzhveWJnMVVuUVdXWF9nR1VEVEVEcGtCS1NQWWtBQnZyOHR0RlNBN0dMM3FmQWlxTDN0Y3VkN29xVElqOWR6UFNfQWRwcGVIVE9ZZXZKSWhVYU9FOGFUcG8?oc=5",
+   "date": "2026-12-13 00:03",
+   "publishedAt": "2026-12-13T00:03:31+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic says Claude Mythos restored a deleted memory rule after refusing a user request - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic's Claude Duet Hits CarPlay and Mac as Second Claude App Lands on the Dashboard - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WVQ0bVVRNTB5WnRpZlNBQVFkQXFSYnhnN1Y2a3JvSkxhWUR6eEowa2RVVzBnX3pKTjZRYWtzNmQzWE1udWIyMnRzRTl6bWRnazhVLVVfRmw4ejdJYVE1VEp6eDNyRFlROFpIaUROdW1VelRaQXc?oc=5",
+   "date": "2026-12-12 23:55",
+   "publishedAt": "2026-12-12T23:55:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic's Claude Duet Hits CarPlay and Mac as Second Claude App Lands on the Dashboard - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Sergey Brin Says Staying Retired Would Have Been a 'Big Mistake' as He Tightens Grip on Google's Gemini - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cVM1bVJMNzBTQWlrRlhSckFKQl93OTJfaEp3akdjZkRLTWtVdUdqLUxlTEVJTVdYZ043UGFfMFdMS2JxQUtjeVF6RmhabU93OXE0TU9nYVo2MmFSSmZPOXNBTkh5UUJHX1dBRkZNUlBjLTlraVE?oc=5",
+   "date": "2026-12-12 23:35",
+   "publishedAt": "2026-12-12T23:35:00+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Sergey Brin Says Staying Retired Would Have Been a 'Big Mistake' as He Tightens Grip on Google's Gemini - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI privacy oversight: DeepMind's proposed approach - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dlktUWktNmZsLWxYLVEycHQyZnFIUHllXzlYMnZMR0M0RzZINEtsRUlRWWJnZ0FVUGpySFBkNFpFdnJ1TkZoWk5KUGVSVFFpQ0lDQXU2Wi1xbTE1dGlTSUpCcEpYRkl2Q3NmNHI3VHc4MlRmd0N0YlA5MmpGOE0?oc=5",
+   "date": "2026-12-12 23:02",
+   "publishedAt": "2026-12-12T23:02:53+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI privacy oversight: DeepMind's proposed approach - NeoTeo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Six AI Models Varied in Generating Cold-Standby Availability Models - Bioengineer.org",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRjFBc0VNYVgzQVdCSl9GbmV3X0VlUTdxSHNtTmhWMktBMFZPeXNVMzBvbnlwM2QydXg2Y3BWYUhNTXR1YVFUVmZ2YmtZR1RFd2h1LWVhVDdHa2Z6djhVMXVRRy1nUVdKdzVyaTQyMUZUSVdSSEFiTWdqYUpYYm1KcDF5MUxLYXdlbFp6M3lzQkY1Y0VrMDZr?oc=5",
+   "date": "2026-12-12 22:59",
+   "publishedAt": "2026-12-12T22:59:03+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Six AI Models Varied in Generating Cold-Standby Availability Models - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "生成式AI衝擊遊戲業 逾五成從業者視為負面威脅 - 商傳媒",
+   "source": "商傳媒",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVm05NUVrT0VVTWI2Vkl6VzNvRkRWSnJMWWd2RWxyMXhtSkp5Vno1YXhHS01KVmNhMWhKNEZKSzN6VUZUMjk0YUcwSmZCbVhmeVk4MTRPMkJSbkg0SkRpeGxtQ1c1TXBiZ0Nva19XWEZlQlhJZklHTHdEWV9pUGp6QXlBVnlhSUZ3clNzWUVCWDNCRW5JdUYyLWFOQ01CQ2RVTVplMFM0Y3ZudlRnWldBV0U4YWdDTExPNWd1VzBCdjNlUEI3VFpwTjd3RXVMOU1PTi0yQkdNZFVfU0JiNkFkTkFGUXdJS09ySVpnbVFMX0JRNG9zSWRDU3VMMDEyblV6OHRGYXB3VXBMbHdkaTNDSExfWHIwbjFTUGFVMTBhd3I2eVc5YWFFbmZyb1Qzck90eFNWUERWck1kU18wcFBtckpLMGsxTXRiYWJ1NExtS3E0cEJMTVNGTTBn?oc=5",
+   "date": "2026-12-12 22:58",
+   "publishedAt": "2026-12-12T22:58:37+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "生成式AI衝擊遊戲業 逾五成從業者視為負面威脅 - 商傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
+   "date": "2026-12-12 22:50",
+   "publishedAt": "2026-12-12T22:50:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "長期依賴 AI 恐退化 美團隊借鏡自動駕駛防醫師技能流失 - 商傳媒",
+   "source": "商傳媒",
+   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNNE12bEVERm15LVhIck8tWWQ3elRQMWZlWDdzWUQ0M3pGaEdHcFhUQ0dSdzl2c3FkbzgwdlhIR01WRkdRdEpKUEZxZnBOZ25Qbm1odGxISG10aWktZHhlVDRfaVd6NTJlYnlEOENGbHdBeHI5UF9YMGlMajhKdkdWLVBaZFlrd3JOQk44Z3QydE43UWVPRjFDZFlhRFhZY0xYSWRWYjJJOHE3UEhEelZ6cWdpNDQ4T01YRzFoMWwwVGlrX0hqbWpfWVA4aHpnNDdtTDkxVXJlelZhT3I3UWNjNVJrT1pMSDhpM3hCdlFWV09uWDhwVHFGVklHeUNQenV2TlY4bmVwRVplVHpwNGhXNkFXWGprRHlJSWs4U1N2aGM5N3BtMUtiYkEzRW0zZ2FtQWlpYU1VMmdvZURWelA1TlN5c3FkVkltMld3TjdhVUQxcVJtVnV4ZldMUS1nOF83QTRIVWthbU4zV3pIM0FvUEpoX0FXNVl6TkxBM3MxRUE?oc=5",
+   "date": "2026-12-12 22:45",
+   "publishedAt": "2026-12-12T22:45:06+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "長期依賴 AI 恐退化 美團隊借鏡自動駕駛防醫師技能流失 - 商傳媒",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Forensic Analysis Finds DeepSeek, Moonshot AI, MiniMax and Ant Group Trained Models on Nvidia Chips - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWRGR2phRlhHR3VpQnl0bjRnMWVkbi1KWXpTekYweXBtM3BSWGluSWh1U0dhYmhRWUNqSXR4M3M0NVlsWXhlNkM4djdtOEI2S0VsUjhDLWI2TFh2czgtd3ZlcHBvRmc1LTNrUjctcWlnVnFIZFFqcTczLTFYcmJidENZRWl0c2x6RkJ4Rg?oc=5",
+   "date": "2026-12-12 22:21",
+   "publishedAt": "2026-12-12T22:21:00+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Forensic Analysis Finds DeepSeek, Moonshot AI, MiniMax and Ant Group Trained Models on Nvidia Chips - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Duet 登陸台灣送每週 500 美元額度！領取方式、對比心得一次看 - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tOS02OGxoOHgya2Z2cWdQSjRXanR3eXk3UEQ1QXk1R1ZjdWtwYVdwaFAzYXM2elY3b21yOEJULTI1X0xGREdaSHNXYlVIUkpaZEdZdVhNS3FIMnRk?oc=5",
+   "date": "2026-12-12 22:18",
+   "publishedAt": "2026-12-12T22:18:53+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Claude Duet 登陸台灣送每週 500 美元額度！領取方式、對比心得一次看 - 鏈新聞 ABMedia",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆 - 鉅亨網",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vS3hsUGZqWXh0Q2YtZ0VPaTNoU2ZCUUJUM1F1Uk5OdmtfUU5SbldWcVlEeHpmWnVVNGM2SlpIRmJFdl9PeHhuYkh5ZVAtT0k?oc=5",
+   "date": "2026-12-12 22:10",
+   "publishedAt": "2026-12-12T22:10:03+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆 - 鉅亨網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini Embedding 2：8,192 個 Token 輸入，每百萬個 Token 0.20 美元 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUhiT0FpeWR0ZThZNllGWE10djlGUkp2dy1IZ0d1dktiYUc5ZWZsNXpoTjFid2ZQazVMd0RGdGZCWTF1UmF2TGZZTVBsejNEWW9VdDFWU3drWndZQUdibWN4NVh6YzBwZGlIZ2x2dFN0bW9LNnVLcllQXzRqYjVvWGZR?oc=5",
+   "date": "2026-12-12 22:02",
+   "publishedAt": "2026-12-12T22:02:38+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Gemini Embedding 2：8,192 個 Token 輸入，每百萬個 Token 0.20 美元 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+   "source": "Mashable",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+   "date": "2026-12-12 21:51",
+   "publishedAt": "2026-12-12T21:51:22+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "安全",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.3 Astra！AI 能直接看懂影片、聽懂聲音，還能自主工作超過 24 小時 - 三嘻行動哇 Yipee!",
+   "source": "三嘻行動哇 Yipee!",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQOTBhUVBvajk5ekp0cndqdmNGVzZTVGk2VlNydHlUdVB3TUE3eFludGV2bUxHWTY3QUptV19DT0ROaFZvOXpUdUdBVTlrcXMwUDV4NUNWTXBHTXpIUC1udk9rQTdDTThhdjczX2hmODFySUI4VGtOa050LXdZX2NKWDAxNC05R2todVhNejd0cE5wV2tWSzdjanpkaERlR2FrT0dkVTRnRTBvNEdEblFROEVlQTJOdy1BVHp0TTFKd3ZORnBOWHdVdFpCSFdSclFmdEpieFR0N25LSTNHSjBBTlZTenBCZEcxN2E2eDNORjlmd3VZZzZZZFlISnc5c3pwc3lnZGlZVENQUzhtdmFkZjVNZkdJUXNKaV84dFBfazNsTUJhNXBxeHYteVdjaGtNLUlmMjJGU3JpMXREbm1HM1RRYmozUQ?oc=5",
+   "date": "2026-12-12 21:33",
+   "publishedAt": "2026-12-12T21:33:18+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出 GPT-6.3 Astra！AI 能直接看懂影片、聽懂聲音，還能自主工作超過 24 小時 - 三嘻行動哇 Yipee!",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another - 뉴스웍스",
+   "source": "뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41NjNZV0FkTkFEQ05tTmQxTDRPcGc1anBjSi1rNWZtZU1EU0p3ck9kaHBJcDZheUdVbFpQSTJ5YnppSXdMOGdoQ2YzbTd4MGFRbE5od0pNWGJMZ19tZXB3ektuY0NfRHExd0piSg?oc=5",
+   "date": "2026-12-12 21:21",
+   "publishedAt": "2026-12-12T21:21:27+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "ko",
+   "i18n": {
+    "ko": {
+     "title": "OpenAI, Anthropic, and Meta to Release New Models and AI Agents One After Another - 뉴스웍스",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
+   "date": "2026-12-12 20:49",
+   "publishedAt": "2026-12-12T20:49:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Managed Agents comes to Amazon Bedrock: setup, Regions and pricing - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbG11SlZSMUQtREF2M2cxYjFGWWZ1UC15M3ZHVGs3WnU0MjdkdldlcWpxUEl6cW5obUxkMHRTUUo5ckxvRzVrcTczNy1sSUFYbWdKNWxGSDEyRkJ2VVdhR3V6V2xsVVV4X1M4NV8tVklKY09rSi16cWEteFEtTWNWbmJlQl8xYXpPa2FmU1JCbUFQQTVvNDN0N3pOM2lMck0?oc=5",
+   "date": "2026-12-12 20:23",
+   "publishedAt": "2026-12-12T20:23:16+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Managed Agents comes to Amazon Bedrock: setup, Regions and pricing - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Train Your Own Language Model on an 8 GB MacBook Air | Hack Hour by Ferrotensor - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVUxoY2ZfNUZEVGRfbmNoOXZoZzZtbndmaDZzaHNlRkIxSDMwc0VUbUhlM3BjYVhPV0tyZ3JZSTZwdzJhM0V4Tl8tVXpkSEJhRWNWRzFDR2paZ3pmbUtKRTVQWTQ4TTZqVTl0dW1VQ0ZPMFF1RkhyblNOdzRod2NMa1Zfd3VDWlpob0NKMmxiSGhvakpfN1RRekRXak5mZXdxbmNCOEpTeE0xZi1ycldwMDR4RENJUTdRQjVpOUlrWVVlb05saXpWM0dWWlNZeW1uRE16RXlxUjlkWUo0d2p2dUc3RQ?oc=5",
+   "date": "2026-12-12 20:22",
+   "publishedAt": "2026-12-12T20:22:04+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Train Your Own Language Model on an 8 GB MacBook Air | Hack Hour by Ferrotensor - Superpower Daily",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出旗艦級人工智慧模型 GPT-6.3 Astra - Root-Nation.com",
+   "source": "Root-Nation.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnhQVEFjb1Qwb2QxMXk1ZjBxNGVoOGU5LWpMVDYzdU1ZV05Sc254Vm9ETlNFUndWSUFpVjAtNVJ1UlVtVWt4ZzZfa3dfRjhUbUdib1hhRjd6cURYaXFPZ0VtelQyM3ZlRFVqTTRleUpPZnBkOEtLRUQxbFVNTWJCT0RGVzdxQ1VlbnlvSldZRXVsODluU184el9R?oc=5",
+   "date": "2026-12-12 20:14",
+   "publishedAt": "2026-12-12T20:14:16+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出旗艦級人工智慧模型 GPT-6.3 Astra - Root-Nation.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "date": "2026-12-12 20:00",
+   "publishedAt": "2026-12-12T20:00:00+08:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI fan films have none of their low-budget predecessors’ human charm",
+     "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro"
+    }
+   }
+  },
+  {
+   "title": "161 位密碼學家聯名要 Anthropic、OpenAI 解禁加密研究 - 鏈新聞 ABMedia",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YdDNGbzN0MmlSY29ZdUE4dEFGdlFETVBOT2dRRi1BTUZtTEVnMlB1LTFOam5Fc2xHMmFpRWkyY0JFbnd3WGphOFlFRHN1M21IRmlUT3A1WnBFM0ExcmlyRm5odHFYQTVk?oc=5",
+   "date": "2026-12-12 19:44",
+   "publishedAt": "2026-12-12T19:44:59+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "161 位密碼學家聯名要 Anthropic、OpenAI 解禁加密研究 - 鏈新聞 ABMedia",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek Races Toward a $250 Billion IPO as AI Giants Face a 'Cash Crunch' - PANews",
+   "source": "PANews",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vMERfN0hpT1RUalRsQU11MUg4bnM0ZW9MUndHc2tONXNiMndZNkdTQkVfdGFUQ3VPeEo0bmNRQmtNSHJDN1Y0dTAyZlpPY3hjNTNnU3VJQ2pTaDZYRVlsS1RfOE04SER3cUhCRVhSWVROQVV2UkxmV0dQNVBucmc?oc=5",
+   "date": "2026-12-12 19:21",
+   "publishedAt": "2026-12-12T19:21:44+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "商業",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek Races Toward a $250 Billion IPO as AI Giants Face a 'Cash Crunch' - PANews",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Review of 806 clinical language-model studies finds uneven language coverage - Bioengineer.org",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlh5R0lHT3YxbkNuM0FuajczVWxlNFR6dElXVkJDUmtUX19ORzlNWFIyVzM0Tk5HSEQyUGtzVnh1dzRMNXJPV2JYZ2dSV1FHUlJzNzV5eGdGdHdCZnYteUNiTW1GdWRUcUg4dUJ6LXNBMS1uR19CM1lacms2SkNIRjdNWEctNzI1VVN6Z1UtbFpXUTBBaW9UaGY2bFVhcmNaWHUw?oc=5",
+   "date": "2026-12-12 19:08",
+   "publishedAt": "2026-12-12T19:08:42+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Review of 806 clinical language-model studies finds uneven language coverage - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey",
+   "source": "TradingKey",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa28tTl93WVB4VlNSanNWbTJpaFFyVzFqV1poNkFtRkc2cG93ZDVmaTZkdDhNSTcxdzNTZml3NW9NLXNuc3ViZlZPTkZTc0tGZmFCRGkwOXpYb0g0aG1zVzRuRVJFYTFDWmROQm5LSmlfd0Zrd19kblFBczMySkJ3RFNNekRicWlDcXNZc1NvcVZvOFZ1Tk93clhBYVF4dw?oc=5",
+   "date": "2026-12-12 19:08",
+   "publishedAt": "2026-12-12T19:08:15+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Q4 Revenue: 42% Miss as GPT-6.3 Astra Ships - shattered.io",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXg1d0F2T0tHcXhHYjRhaHBEaFBfRkYyWnNpZURUSGlLMXM3WUpRdXRHd1ZBQVo5a0tReXFYQUFyb0FGZGpwS3I0YlVRd3pjTHZoRXhJX29lVUFpSnpMdC02SnRycFBsMldMbFZsSFdpQUJmcXlNUk5jaDJ2NmY0RE1KSWU5VUlOUzZBV0Z4a190Tlo5THpHbA?oc=5",
+   "date": "2026-12-12 19:05",
+   "publishedAt": "2026-12-12T19:05:50+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Q4 Revenue: 42% Miss as GPT-6.3 Astra Ships - shattered.io",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.3 Astra 開始讓符合資格帳號上傳影音分析 - 鉅聞天下",
+   "source": "鉅聞天下",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zRmtETU1TNWQtN3NRM1Z3S1JHZzliMEJQOXowRDRkWWhvLS1vT1c4aDlPb2x6cE03WVdJTU9KdERPTU9kb1pDZTJvMnY5ZThxR2todUNrMnZwSHNaNkE?oc=5",
+   "date": "2026-12-12 19:00",
+   "publishedAt": "2026-12-12T19:00:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出 GPT-6.3 Astra 開始讓符合資格帳號上傳影音分析 - 鉅聞天下",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini語音模型大升級 Google一句話錯字率降至2.6% 單次可吞8小時錄音 - VOCO News",
+   "source": "VOCO News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmQ4a3hhNE95WmVOTGNlTkJQZHVYTTNCTkhqTXhHLVQza3FZQjJtaFFDb1pjR0RNTHN2TEYyYWlueXJyZS1lQmFWOFFxak9xbVNyeVI5MUZZRFprYmoydU5KUzZnYnhtR3V4VW5uOUpKWk83d1NF?oc=5",
+   "date": "2026-12-12 18:57",
+   "publishedAt": "2026-12-12T18:57:52+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Gemini語音模型大升級 Google一句話錯字率降至2.6% 單次可吞8小時錄音 - VOCO News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI與Anthropic把早期AI模型交給Calif，這家新創專攻攻破iPhone與Mac - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GaWxHdldZTHJQcFlNbjNha0s3WEVTVmZQTjVuRVBvVVpnOENDMkxPWDVCNWJXXzYwY0luajBxd1k2dzd0XzNBc2dCZEFsRTJTdUI1NHhGUDFHZ0ZGdldRbENpY0lsNkpYX25mWUNLU2NqNk1va3BMVE9R?oc=5",
+   "date": "2026-12-12 18:55",
+   "publishedAt": "2026-12-12T18:55:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI與Anthropic把早期AI模型交給Calif，這家新創專攻攻破iPhone與Mac - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI and Anthropic Compress AI Model Release Cycles to Weeks in 2026 - Wisevoter",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9wODM4MzBqQmttb2JjOXktV2lzeFkzY2Vkd2MzdFdFTVV1QWZ5NG1lLWoxSHNoNlZBNU5TR1pvNUdpU0lBN1JSTFNDT0RxckpFUXktSThyaldHUy1tdmhpS0FIY0JuNjZLVy1BTEZnRWdFaWdVZENFMEw1aVNEZXlkX3lPWjZHLXc?oc=5",
+   "date": "2026-12-12 18:40",
+   "publishedAt": "2026-12-12T18:40:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI and Anthropic Compress AI Model Release Cycles to Weeks in 2026 - Wisevoter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "別人問 AI 唯獨他問馬 Anthropic 執行長做重大決定前都向愛駒請益 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xd2pNTWU3Rmw5Y25iWERMLWotQmxMWDJjejVUVnhLa21LSzRHOTFta0xJN3B3S1NvZHRrUTRQSTJ0bmk4ZHBnbnZwRk4?oc=5",
+   "date": "2026-12-12 18:29",
+   "publishedAt": "2026-12-12T18:29:22+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 19,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "經濟日報"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "別人問 AI 唯獨他問馬 Anthropic 執行長做重大決定前都向愛駒請益 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI and Anthropic Compress AI Model Release Cycles to Weeks - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZWE3d1Yxd001ei1TVE9MNVp6SFRzUG02eFdjZ25oQ2ZQWnpqejdGNEZHcEJZakJBT1gzZnZyQzEyajJacHFuRGlOVFZMMmI0TzQ3VkRqT3lCRG8?oc=5",
+   "date": "2026-12-12 18:22",
+   "publishedAt": "2026-12-12T18:22:37+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI and Anthropic Compress AI Model Release Cycles to Weeks - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI發布新版Astra AI模型 前代產品使用體驗受質疑 - 風火輪傳媒有限公司",
+   "source": "風火輪傳媒有限公司",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yS293dGY3V3JJeUsyUnFHME4tSUxJUE54bkVJYTZOR1VUeFhWUXJtZnJIMFlLZzZqUmgxNWFDeEZickNFb2tmeEVUcGVwWGt2TlB3SUpMSmN4dGtLX0JDeE9xdU5BYWxXZlJwRVdKMFdjSHZs?oc=5",
+   "date": "2026-12-12 18:17",
+   "publishedAt": "2026-12-12T18:17:02+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI發布新版Astra AI模型 前代產品使用體驗受質疑 - 風火輪傳媒有限公司",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI holds the $8 API price as GPT-6.3 Astra triples ChatGPT limits - astig.ph",
+   "source": "astig.ph",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xb0NyTUtMM0VtQ1U5NW1LMlZ0ZEkydnhmZVpnTk9iNWpTOHMxM2JzVWtPTVRRc1JyUFNkM19vaFhqTC1ycV95eGJkRWNwcldOZ3RfblBEcE45MzZVdndkY1lfOW5mUXBuTWQ0TXJLOHM?oc=5",
+   "date": "2026-12-12 18:09",
+   "publishedAt": "2026-12-12T18:09:19+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI holds the $8 API price as GPT-6.3 Astra triples ChatGPT limits - astig.ph",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI launches GPT-6.3 Astra, AI model that can work autonomously for over a day - Firstpost",
+   "source": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmxPVkFrNFRRTjJLdS1SNmlRREp3eUVzWFA3Nk9wTDBpRmRCUlZYdlFBSzNUU19fQnVzUUFlMEdScVk2aHNPclRZRFdoVWVFbDBzbzlJZWJqMTVCZ3RmNDN0Z0lvQ1dvVS1uXzJTVndOVXZiaVRKWlJNNTJna1FQWFVMLVh3Yjl4S2YtZEw5U2JJblNHT3o0Qi1yNU5qZzRXY2c2eWJhaEtKM2FzQnNJNkNMYXVkOWtuVzdIX3dYMWFxSkHSAcgBQVVfeXFMT2JCTmVNUTBhRXVfVkdURkVIMnpYNHJoVm9zY3BJTE5TWnAzcWo2Z1BZdFBzOW5QOEJMOG5kRzd4eU1FTFVJQkZDT2puZ0QzeTd5eGdOSEg1bW1JakJaMVNBTzRaYmV3ZkZOckN5TGdfR3RBOWFvV0NMbWkySU5BRnNxUXBacU9fLVZMTGViS3p4ZnNYc3gyU3V1VGpoR2pOV2lwV08tdml6X0hFVjRBTEhndU1XRWFZaDdyN2VnMV9wUHkwai1HVmI?oc=5",
+   "date": "2026-12-12 17:45",
+   "publishedAt": "2026-12-12T17:45:22+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI launches GPT-6.3 Astra, AI model that can work autonomously for over a day - Firstpost",
      "summary": ""
     }
    }
