@@ -1,8 +1,8 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-13T06:00:34.448555+08:00",
- "edition": "2026-12-13",
+ "fetchedAt": "2026-12-14T06:05:22.157072+08:00",
+ "edition": "2026-12-14",
  "count": 3,
  "languages": [
   "zh-TW",
@@ -16,54 +16,84 @@
   "it"
  ],
  "byGroup": {
-  "asus": 1,
+  "asus": 0,
   "acer": 0,
   "hp": 0,
   "msi": 0,
   "dell": 0,
   "lenovo": 0,
-  "gigabyte": 1,
-  "microsoft": 0,
-  "nvidia": 1
+  "gigabyte": 0,
+  "microsoft": 1,
+  "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "I Returned The $6,000 AI Computer. A Cheaper Mac Beat It.",
-   "source": "YouTube · The Dark Factory",
-   "url": "https://www.youtube.com/watch?v=nBRk_6P3mCc",
-   "date": "2026-12-13 05:06",
-   "publishedAt": "2026-12-13T05:06:06+08:00",
-   "summary": "We bought NVIDIA's DGX Spark, the ASUS Ascent GX10 version, $5,999 for 128 GB of memory in a box the size of a book, and we ran it for fifteen days against our Mac Studio M5 Ultra and our RTX 5090 PC.",
+   "title": "Surface RTX Spark Dev Box vs NVIDIA DGX Spark: Which AI Dev Box Comes Out Ahead?",
+   "source": "YouTube · Origyn",
+   "url": "https://www.youtube.com/watch?v=-5ZDp8S_DU8",
+   "date": "2026-12-14 01:38",
+   "publishedAt": "2026-12-14T01:38:59+08:00",
+   "summary": "Trying to decide between the Surface RTX Spark Dev Box and NVIDIA DGX Spark? This comparison covers their performance, features, and price to see which one comes out ahead. Welcome to Origyn! We're yo",
    "models": [
-    "DGX Spark",
-    "Ascent GX10"
+    "DGX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "asus"
+    "microsoft"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/nBRk_6P3mCc/mqdefault.jpg",
-   "views": 4091,
-   "comments": 10,
-   "dupes": 39,
+   "image": "https://i.ytimg.com/vi/-5ZDp8S_DU8/mqdefault.jpg",
+   "views": 5525,
+   "comments": 43,
+   "dupes": 33,
    "also": [
-    "YouTube · PromptQuorum",
-    "YouTube · Easy Buy",
-    "YouTube · Billionaires Vision",
-    "YouTube · Panutat Tejasen",
-    "YouTube · WORTHTIER",
-    "YouTube · Suntiwong Sahairak"
+    "YouTube · Florian Schünemann",
+    "YouTube · Manimaran-tech",
+    "YouTube · A-Qube",
+    "YouTube · Code District",
+    "YouTube · HowToExplained",
+    "YouTube · Holtz's Garage"
    ],
    "lines": [],
-   "score": 88,
+   "score": 70,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "I Returned The $6,000 AI Computer. A Cheaper Mac Beat It.",
-     "summary": "We bought NVIDIA's DGX Spark, the ASUS Ascent GX10 version, $5,999 for 128 GB of memory in a box the size of a book, and we ran it for fifteen days against our Mac Studio M5 Ultra and our RTX 5090 PC."
+     "title": "Surface RTX Spark Dev Box vs NVIDIA DGX Spark: Which AI Dev Box Comes Out Ahead?",
+     "summary": "Trying to decide between the Surface RTX Spark Dev Box and NVIDIA DGX Spark? This comparison covers their performance, features, and price to see which one comes out ahead. Welcome to Origyn! We're yo"
+    }
+   }
+  },
+  {
+   "title": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41SDVtMVNGMldfZWxwSVVoZHNHSW5udVcxTk9yNUQxVFhzdnVGRXpJdkJZcDBLODFpV3R4SjlOM1A2QQ?oc=5",
+   "date": "2026-12-12 22:59",
+   "publishedAt": "2026-12-12T22:59:21+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 10,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test - Digg",
+     "summary": ""
     }
    }
   },
@@ -82,11 +112,11 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 18,
    "image": "",
    "views": 0,
    "comments": 0,
-   "dupes": 0,
+   "dupes": 1,
    "also": [],
    "lines": [],
    "score": null,
@@ -94,38 +124,6 @@
    "i18n": {
     "en": {
      "title": "NVIDIA DGX Spark: Specs, AI Capabilities, Business Applications, Limitations and Price in India - India Technology News",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
-   "source": "ASCII.jp",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5SDVQeEJjRGFpcnBPaU9CZ3U5UWp3ZDJ3dmN0dFcyWXlIa1hyeGJTcmw4MlhMbG1xOEQ4NEYySmdoOHpmcnl2TVp5YzlyMW1oZFVBWDhpbDU?oc=5",
-   "date": "2026-12-11 14:30",
-   "publishedAt": "2026-12-11T14:30:00+08:00",
-   "summary": "",
-   "models": [
-    "GB10",
-    "AI TOP ATOM"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "gigabyte"
-   ],
-   "press": false,
-   "heat": 25,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Sycom Begins Sales of \"GIGABYTE AI TOP ATOM\" Compact AI Supercomputer Powered by NVIDIA GB10 - ASCII.jp",
      "summary": ""
     }
    }
