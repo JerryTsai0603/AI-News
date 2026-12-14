@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-14T06:05:22.157072+08:00",
- "edition": "2026-12-14",
- "count": 3,
+ "fetchedAt": "2026-12-15T06:09:45.522082+08:00",
+ "edition": "2026-12-15",
+ "count": 1,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -23,108 +23,46 @@
   "dell": 0,
   "lenovo": 0,
   "gigabyte": 0,
-  "microsoft": 1,
-  "nvidia": 2
+  "microsoft": 0,
+  "nvidia": 1
  },
  "byLine": {},
  "items": [
   {
-   "title": "Surface RTX Spark Dev Box vs NVIDIA DGX Spark: Which AI Dev Box Comes Out Ahead?",
-   "source": "YouTube · Origyn",
-   "url": "https://www.youtube.com/watch?v=-5ZDp8S_DU8",
-   "date": "2026-12-14 01:38",
-   "publishedAt": "2026-12-14T01:38:59+08:00",
-   "summary": "Trying to decide between the Surface RTX Spark Dev Box and NVIDIA DGX Spark? This comparison covers their performance, features, and price to see which one comes out ahead. Welcome to Origyn! We're yo",
+   "title": "NVIDIA DGX SPARK | Tudo o que você precisa saber!",
+   "source": "YouTube · Grupo KZA",
+   "url": "https://www.youtube.com/watch?v=5f1QixG7tlc",
+   "date": "2026-12-15 06:00",
+   "publishedAt": "2026-12-15T06:00:35+08:00",
+   "summary": "Vale pagar quase R$ 55 mil no NVIDIA DGX Spark pra rodar inteligência artificial sem depender da nuvem? Em 2016, Jensen Huang levou um DGX-1 de carro até a OpenAI. Nove anos depois, apresentou um DGX ",
    "models": [
     "DGX Spark"
    ],
    "tag": "影片",
    "camps": [
-    "microsoft"
+    "nvidia"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/-5ZDp8S_DU8/mqdefault.jpg",
-   "views": 5525,
-   "comments": 43,
+   "image": "https://i.ytimg.com/vi/5f1QixG7tlc/mqdefault.jpg",
+   "views": 30842,
+   "comments": 96,
    "dupes": 33,
    "also": [
-    "YouTube · Florian Schünemann",
-    "YouTube · Manimaran-tech",
-    "YouTube · A-Qube",
-    "YouTube · Code District",
-    "YouTube · HowToExplained",
-    "YouTube · Holtz's Garage"
+    "YouTube · Tech do Bem",
+    "YouTube · Gaming Ai",
+    "YouTube · INFINITY Gaming",
+    "YouTube · Curioster",
+    "YouTube · AI with Thiru",
+    "YouTube · One IT"
    ],
    "lines": [],
-   "score": 70,
+   "score": 270,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Surface RTX Spark Dev Box vs NVIDIA DGX Spark: Which AI Dev Box Comes Out Ahead?",
-     "summary": "Trying to decide between the Surface RTX Spark Dev Box and NVIDIA DGX Spark? This comparison covers their performance, features, and price to see which one comes out ahead. Welcome to Origyn! We're yo"
-    }
-   }
-  },
-  {
-   "title": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test - Digg",
-   "source": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41SDVtMVNGMldfZWxwSVVoZHNHSW5udVcxTk9yNUQxVFhzdnVGRXpJdkJZcDBLODFpV3R4SjlOM1A2QQ?oc=5",
-   "date": "2026-12-12 22:59",
-   "publishedAt": "2026-12-12T22:59:21+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 10,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test - Digg",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA DGX Spark: Specs, AI Capabilities, Business Applications, Limitations and Price in India - India Technology News",
-   "source": "India Technology News",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONlY2NDRTNUpXUjlSY254dkw1bnpBU0dEVXhvMldEVXVaZ295NkRaSXF0SXMwa1ZYX2tmeVFSOWdnZmhBQjFxSlYzcFhFYkJxaTJyYkFhb3pBOVBHdUlrZGpKdWozTVdEN0RwZU5jUEJadVJVN2h6T0Nabm1DWFN4S2VTSWUwaHVLV1dzcHBXSWMxRU0ybVpBc0tJVzA2VFhRaEoycUhoWFM4WnQ3UkhuYWNORlJTUkNiWGRkM0MwYTE?oc=5",
-   "date": "2026-12-12 22:29",
-   "publishedAt": "2026-12-12T22:29:48+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "價格上市",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 18,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA DGX Spark: Specs, AI Capabilities, Business Applications, Limitations and Price in India - India Technology News",
-     "summary": ""
+     "title": "NVIDIA DGX SPARK | Tudo o que você precisa saber!",
+     "summary": "Vale pagar quase R$ 55 mil no NVIDIA DGX Spark pra rodar inteligência artificial sem depender da nuvem? Em 2016, Jensen Huang levou um DGX-1 de carro até a OpenAI. Nove anos depois, apresentou um DGX "
     }
    }
   }

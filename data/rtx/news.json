@@ -1,9 +1,9 @@
 {
  "channel": "rtx",
  "version": "v26",
- "fetchedAt": "2026-12-14T06:04:03.585133+08:00",
- "edition": "2026-12-14",
- "count": 10,
+ "fetchedAt": "2026-12-15T06:08:25.470216+08:00",
+ "edition": "2026-12-15",
+ "count": 13,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,69 +16,133 @@
   "it"
  ],
  "byGroup": {
-  "asus": 2,
+  "asus": 1,
   "acer": 0,
   "hp": 0,
-  "msi": 2,
-  "dell": 0,
-  "lenovo": 0,
-  "gigabyte": 1,
-  "microsoft": 1,
-  "nvidia": 1
+  "msi": 4,
+  "dell": 1,
+  "lenovo": 1,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 3
  },
  "byLine": {},
  "items": [
   {
-   "title": "Fine-Tuning a Small Language Model Locally on NVIDIA RTX Spark",
-   "source": "YouTube · Rob Kerr",
-   "url": "https://www.youtube.com/watch?v=t4E3u0z-4yQ",
-   "date": "2026-12-14 04:04",
-   "publishedAt": "2026-12-14T04:04:18+08:00",
-   "summary": "Can a 3.8B-parameter small language model learn a company's proprietary business rules—and is the result ready for real work or just a toy? In this video, I fine-tune Microsoft's Phi-4-mini with LoRA ",
+   "title": "PALIT RTX Spark N1X mini PC: reported specs and uses - NeoTeo",
+   "source": "NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXV0VzJQbXhlY0x5U0xvWmZoemdwX3FDZmF3dnNKcHdZRnRreGdieEktUzVtcTNqQk12WjlNZkxsRzVHRUJBMHllV0FqenlYUF9LMU1EcE5fT29FX0V4TjdaZDI2ZDlfbUdic2pQXzFoM1h6aFp6aGxsSDEwR3RMMjNUaVhEcWJ0WmJCY19B?oc=5",
+   "date": "2026-12-15 05:38",
+   "publishedAt": "2026-12-15T05:38:33+08:00",
+   "summary": "",
    "models": [
-    "RTX Spark"
+    "RTX Spark",
+    "N1X"
    ],
-   "tag": "影片",
+   "tag": "規格效能",
    "camps": [
-    "microsoft"
+    "other"
    ],
    "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/t4E3u0z-4yQ/mqdefault.jpg",
-   "views": 848818,
-   "comments": 51,
-   "dupes": 67,
-   "also": [
-    "YouTube · Epical-Q",
-    "YouTube · HardReset_info Español",
-    "YouTube · HardReset_kr",
-    "YouTube · HardReset_info Ukraine",
-    "YouTube · Mise à jour",
-    "YouTube · Cambotar | كمبوطر"
-   ],
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
    "lines": [],
-   "score": 13037,
+   "score": null,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Fine-Tuning a Small Language Model Locally on NVIDIA RTX Spark",
-     "summary": "Can a 3.8B-parameter small language model learn a company's proprietary business rules—and is the result ready for real work or just a toy? In this video, I fine-tune Microsoft's Phi-4-mini with LoRA "
+     "title": "PALIT RTX Spark N1X mini PC: reported specs and uses - NeoTeo",
+     "summary": ""
     }
    }
   },
   {
-   "title": "東海斥資近1,500萬布署NVIDIA全球最新AI主機打造全國首間RTX Spark地端AI教室攜華碩導入65台AI主機全校AI電腦達622台 - iThome",
-   "source": "iThome",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14V3NXa0l2VnNtQUFBcUFQNDB6ZmRvNU56YkhIU29RQVZCR2tpM3hYc1FMUmRsX3ZFVk01ZE9IeVJCMldCbTZOR1drWQ?oc=5",
-   "date": "2026-12-14 01:01",
-   "publishedAt": "2026-12-14T01:01:13+08:00",
+   "title": "Lenovo's Yoga Pro 9n Runs on NVIDIA's RTX Spark Super With 128GB of Unified Memory #Shorts",
+   "source": "YouTube · Pass The Scratch",
+   "url": "https://www.youtube.com/watch?v=TSRQYFBBqJ0",
+   "date": "2026-12-15 05:30",
+   "publishedAt": "2026-12-15T05:30:12+08:00",
+   "summary": "Lenovo says the Yoga Pro 9n runs on NVIDIA's RTX Spark Super chip with 128GB of unified memory. #Lenovo #YogaPro9n #NVIDIA #Laptop #PassTheScratch #Shorts",
+   "models": [
+    "RTX Spark",
+    "Yoga Pro 9n"
+   ],
+   "tag": "影片",
+   "camps": [
+    "lenovo"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/TSRQYFBBqJ0/mqdefault.jpg",
+   "views": 957768,
+   "comments": 21,
+   "dupes": 64,
+   "also": [
+    "YouTube · ずんだもテック【ラジオ】",
+    "YouTube · All AI Benchmark",
+    "YouTube · HardReset_Pro",
+    "YouTube · Phone Stats",
+    "YouTube · HardReset.Info",
+    "YouTube · AiWebio | آي ويبيو"
+   ],
+   "lines": [],
+   "score": 14413,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Lenovo's Yoga Pro 9n Runs on NVIDIA's RTX Spark Super With 128GB of Unified Memory #Shorts",
+     "summary": "Lenovo says the Yoga Pro 9n runs on NVIDIA's RTX Spark Super chip with 128GB of unified memory. #Lenovo #YogaPro9n #NVIDIA #Laptop #PassTheScratch #Shorts"
+    }
+   }
+  },
+  {
+   "title": "Asus GR1X Mini PC Cooling Beats Every RTX Spark Laptop - freeyork",
+   "source": "freeyork",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyVUF6QUQyeWtzMzJnQ3RpU2dFS0dUVnFwZ2EtTFJtdjZoUlE3R1lxdm4tQ2lNM0pPbVRtZU1VQTBQSFMzY0g3YTZ3elprOGtPWU9mdXFra1lnbzd1cTZ3?oc=5",
+   "date": "2026-12-15 03:02",
+   "publishedAt": "2026-12-15T03:02:26+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "規格效能",
+   "camps": [
+    "asus"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Asus GR1X Mini PC Cooling Beats Every RTX Spark Laptop - freeyork",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "PALIT expands beyond graphics cards with its first NVIDIA RTX Spark Mini PC - VideoCardz.com",
+   "source": "VideoCardz.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2c5YUJGeXREVEZ0YXYwNE1zYlBVcmNUVjhLYm9LYTh4VGtzS0pUSm1lc0VlR2RZQTd3Tk9aaVBSbHc3VEJXU1N4ZzZIQl95R2lQRXRfVF9JdUxBdVNacmpMR2RqblpHTGdkTzBGUnM3ZGZKU1JCd2p2c3Ryd3BTR3B1bHUyNEhIRDl2U3lmVG0ybUJEQmZVWVJJSWJWRndzcEtJdWFB?oc=5",
+   "date": "2026-12-15 01:50",
+   "publishedAt": "2026-12-15T01:50:53+08:00",
    "summary": "",
    "models": [
     "RTX Spark"
    ],
    "tag": "產品發表",
    "camps": [
-    "asus"
+    "nvidia"
    ],
    "press": false,
    "heat": 22,
@@ -89,20 +153,83 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "東海斥資近1,500萬布署NVIDIA全球最新AI主機打造全國首間RTX Spark地端AI教室攜華碩導入65台AI主機全校AI電腦達622台 - iThome",
+    "en": {
+     "title": "PALIT expands beyond graphics cards with its first NVIDIA RTX Spark Mini PC - VideoCardz.com",
      "summary": ""
     }
    }
   },
   {
-   "title": "MSI Opens Pre-Orders for Prestige N16 Flip AI+, Its First 2-in-1 Convertible With NVIDIA RTX Spark - Wisevoter",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PVmsxMTdraXhFZ1ItcWFobWZqSm45RDBITXlMQ0xRcXlLc192TEp1SDhFbTVTc3I4YUxTTmpFbTdKT3FyTktRZ3RZampTdzdmaTB6NmxCT0QxRHg3WTdRNVdZaTBhR1lUbmI3T04wR2ROampjSVhyTHlGRUVWdw?oc=5",
-   "date": "2026-12-14 01:00",
-   "publishedAt": "2026-12-14T01:00:00+08:00",
+   "title": "MSI Unveils Prestige N16 Flip AI+ With NVIDIA RTX Spark - WalasTech",
+   "source": "WalasTech",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFNMV0l4bFdzUjdRTmNNOFpQQk1LeWFOVi04WHA5SjZxY1c5ZUFiYnJ0VzNIbVBIYzVyLVIzcDM4S1hjT0pIZFh2cnNGYUZZd2NoZXNpQzVmR2h2UllGS2JHSU1vUzl6dS1MWXlWU0RwOVAtb3daTkVOOFdxblg0QWU2Q21GYzVoblNoMg?oc=5",
+   "date": "2026-12-14 19:25",
+   "publishedAt": "2026-12-14T19:25:42+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI Unveils Prestige N16 Flip AI+ With NVIDIA RTX Spark - WalasTech",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI Prestige N16 Flip AI+ 開箱實測，RTX Spark N1X 晶片 + 128GB 統一記憶體，解放地端百億大模型戰力 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTJDRVl6aHBoQmV5cFI2R3hNVDh6S2pEbkhWVGFrYmhleGpjQzZURVk1RnZwOFNwbHUxdGY2UTFkdmF3NzQ4dFhBMWpvX1Rudk5YYUVaVVdNMnB4N05IVU92aUdZTkpKTjE2d19Qdncyc2g4Y2xlMVh0X0J5aU9GdGJUZmx3SzFCSFl2RXgwUlg0dw?oc=5",
+   "date": "2026-12-14 16:00",
+   "publishedAt": "2026-12-14T16:00:00+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "MSI Prestige N16 Flip AI+ 開箱實測，RTX Spark N1X 晶片 + 128GB 統一記憶體，解放地端百億大模型戰力 - T客邦",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI Prestige N16 Flip AI+ with NVIDIA RTX Spark now available for pre-order - Speed",
+   "source": "Speed",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNEljUHl6QmttZmJvazFxX2xVai1Xdm04Qm5PVlBMc2lJNWlhWllmSC1UdERBc05BUVlsOTMxV2FtU050cEdqR2dXS1NvYUJpMl9sNGlSYUZXNV9uMFpmRXc4Ml9ZQ3JkelMtTVYxSHpCaGpIZWhvUnR3?oc=5",
+   "date": "2026-12-14 15:14",
+   "publishedAt": "2026-12-14T15:14:31+08:00",
    "summary": "",
    "models": [
     "RTX Spark"
@@ -112,7 +239,70 @@
     "msi"
    ],
    "press": false,
-   "heat": 30,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI Prestige N16 Flip AI+ with NVIDIA RTX Spark now available for pre-order - Speed",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "PALIT joins NVIDIA RTX Spark SFF family with new mini PC release - Tech Critter",
+   "source": "Tech Critter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vOC1EdXNjMmp1U2tVYU45bmsxRDFmUHZDUWVnUHlfa2k2dThYNDFqNEZMazNGUHZGQXQ2V2JMNzlZUmRIYzZOb2lUbW5xdHRjaFBhMGw1Q044Z0xyUUFWQm5rY0Q2Z0xaWkFyQmpQWWthRVZobnk5eW13?oc=5",
+   "date": "2026-12-14 13:57",
+   "publishedAt": "2026-12-14T13:57:10+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "PALIT joins NVIDIA RTX Spark SFF family with new mini PC release - Tech Critter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell unveils the XPS 16 Creator Edition, its first laptop with the NVIDIA RTX Spark N1X SoC - Foro3D",
+   "source": "Foro3D",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNk5vdnlyTno2NjUtNW94SHZjQWV0SE9pMUZfOEkxZ0Q5MVZZXzg3eVlYTWhSUkFMLTR4Z3hvdm5rc3hNbkU5dHVlb3hzeFRQOXJGVXlES2RLVzZMbjdBUVhFSnp1dXdMa0Y2TktMS2kyaTF4NE1jZ2swa1pKLVlob05OY203aGI4MzRCZi01YzA5U0tvTXZQNDMyMHNJVlRybVFGQXREWWxsckVCMUktSw?oc=5",
+   "date": "2026-12-14 05:22",
+   "publishedAt": "2026-12-14T05:22:48+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark",
+    "N1X"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 27,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -123,7 +313,69 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "MSI Opens Pre-Orders for Prestige N16 Flip AI+, Its First 2-in-1 Convertible With NVIDIA RTX Spark - Wisevoter",
+     "title": "Dell unveils the XPS 16 Creator Edition, its first laptop with the NVIDIA RTX Spark N1X SoC - Foro3D",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
+   "source": "آي-فون إسلام",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2pVaW9vbEM1dEkzYVNncFBJM0RzMkROYzIyYUJlSmp6NXM5Z1B0NTNpcGFueS1XUWE0LVJMRHU5ZURMZ2xKVzhEaFlGMDY3Q2RTb21xN3N1VkNCbDR1Z3RfWC11SkptdF9jMjdEb2ZpcFQ4VThmQzJhSVRWRExYaWxHbEJISjQ4Vnd3aDRVMGt3N2pZdHZRLXVLRWhVVlM4RGxQZnpkSGZia0c4US1pM0F1MVhoc29DbmxVYjJQTVJMMjVGNnRXbjIwQ1BjUjNROFVHMEo2S0VIZEpGQXc?oc=5",
+   "date": "2026-12-14 01:12",
+   "publishedAt": "2026-12-14T01:12:34+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 26,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI發表首款搭載NVIDIA RTX Spark筆電 性能特色一次看 - 三立新聞",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iZmJLaEpmMWpJQzJ1Rmg4My1VVGdHTWo1Y0JYZ1hPVFotM2ctamVYaGo1YndieXRYUG9vSHJXQlJnWEtZY0FucdIBTEFVX3lxTFBkMlEyU2RIMU9HUFUyMGptU2JkS202c2xEa1IzZGZYSFhYRElmNl9ndE5INWNzTVM3d0tFSTd1Y3JteWdkcER1MV9ReVY?oc=5",
+   "date": "2026-12-13 19:54",
+   "publishedAt": "2026-12-13T19:54:15+08:00",
+   "summary": "",
+   "models": [
+    "RTX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 10,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "MSI發表首款搭載NVIDIA RTX Spark筆電 性能特色一次看 - 三立新聞",
      "summary": ""
     }
    }
@@ -143,13 +395,14 @@
     "other"
    ],
    "press": false,
-   "heat": 29,
+   "heat": 34,
    "image": "",
    "views": 0,
    "comments": 0,
-   "dupes": 2,
+   "dupes": 3,
    "also": [
-    "經濟日報"
+    "經濟日報",
+    "UDN"
    ],
    "lines": [],
    "score": null,
@@ -157,68 +410,6 @@
    "i18n": {
     "zh-TW": {
      "title": "東海大學斥資近1,500萬 打造全國首間 RTX Spark 地端 AI 教室 - 聚財網",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "2357 華碩 - 東海大學斥資近1,500萬打造全國首間RTX Spark 地端AI 教室 - 股市爆料同學會 - CMoney",
-   "source": "CMoney",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Yd2J0UW9qZEFEYW5zejc0eTFZSElZaWZDdzFrQzFuWlF0NmJIV0FvXzZ0SWdJaDFfR05YcmJHWFZ3WUQxUjFORXRVQmVrb05oZXNhZmd3blY?oc=5",
-   "date": "2026-12-13 19:06",
-   "publishedAt": "2026-12-13T19:06:51+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "asus"
-   ],
-   "press": false,
-   "heat": 21,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "2357 華碩 - 東海大學斥資近1,500萬打造全國首間RTX Spark 地端AI 教室 - 股市爆料同學會 - CMoney",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
-   "source": "آي-فون إسلام",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2pVaW9vbEM1dEkzYVNncFBJM0RzMkROYzIyYUJlSmp6NXM5Z1B0NTNpcGFueS1XUWE0LVJMRHU5ZURMZ2xKVzhEaFlGMDY3Q2RTb21xN3N1VkNCbDR1Z3RfWC11SkptdF9jMjdEb2ZpcFQ4VThmQzJhSVRWRExYaWxHbEJISjQ4Vnd3aDRVMGt3N2pZdHZRLXVLRWhVVlM4RGxQZnpkSGZia0c4US1pM0F1MVhoc29DbmxVYjJQTVJMMjVGNnRXbjIwQ1BjUjNROFVHMEo2S0VIZEpGQXc?oc=5",
-   "date": "2026-12-13 16:35",
-   "publishedAt": "2026-12-13T16:35:34+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 29,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NVIDIA Does It: Launching RTX Spark—Is This the Moment to Threaten Apple Silicon on Windows PCs? - آي-فون إسلام",
      "summary": ""
     }
    }
@@ -238,7 +429,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 28,
+   "heat": 25,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -250,99 +441,6 @@
    "i18n": {
     "en": {
      "title": "MSI Prestige N16 Flip AI+ Pre-Orders Open With RTX Spark - https://jamonline.ph/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "東海大學啟用RTX Spark地端AI教室 全校AI電腦達622台 - 住展雜誌",
-   "source": "住展雜誌",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FTG1hX1RQNWlNZmd2UE5SblVpWnRHb0lhVUJzaVg0cmIzYmpTZ21NS2g5d2lXU2EyUXZRUG1iLUdoTF92SmZTOEwwYXJEaFhNRlVIRg?oc=5",
-   "date": "2026-12-12 17:32",
-   "publishedAt": "2026-12-12T17:32:49+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "東海大學啟用RTX Spark地端AI教室 全校AI電腦達622台 - 住展雜誌",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "技嘉深化地端 AI 布局，搭載 NVIDIA RTX SPARK™ 的 AI TOP AERO 正式上市 - 草根影響力新視野",
-   "source": "草根影響力新視野",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQWEFQMC1DeVNiTDFwQlBaUTVqMW1SUmxydnVZX2l4ekJXdVJERmpWdWhxenpQdkJweXk0TVJ5NUxJOEZ1cGJGSXAtOXE4d1JRRmFoUGprOVh5Wkd3YWFNMV9MbDNFblF4ZjZzY0Zva2J2ZVJtVHlKdlZYdE5lYy1sRWtHYWlxaEZlWmFQd1RCd3JZc3d3b2hSaGtUSU1jOEE5dHZkcWRBcEhoV1FhWUp5dHZZTEtka045YURtM0tBX3ROSUo1NXRnQnVzcGZRYWZBcmpvZ2dta3V5dE1sUzh6NHdTR2k3Slkwc3BaY0dubi1vaHBPSVNQWnUyZGFybF9UclpxbWllNkwtZlhpRlE5V2RwM2VyQVgwamZzdWNMN3M0Z0hWVHFWeEs4ckY1dw?oc=5",
-   "date": "2026-12-12 12:32",
-   "publishedAt": "2026-12-12T12:32:01+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "價格上市",
-   "camps": [
-    "gigabyte"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "技嘉深化地端 AI 布局，搭載 NVIDIA RTX SPARK™ 的 AI TOP AERO 正式上市 - 草根影響力新視野",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "東海大學砸近1500萬助學生「養龍蝦」 全台首間RTX Spark教室啟用 - Yahoo新聞",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONlFrbk1kWlRDLWtTLXBMVnk3cE11TTJ0MDdETk43dk9VV3JjSlhCLWtIek5sTGgzTUNOdWRlN2phM2dLLTFsX2ZRMFM4RHF1UlJkRzN5NkZERmZXVFc4OHFSVTFyMHBxcHMtZ0p2QllHVkdHbjVuSE9zdHhSTGJpbXFmZ2dtTU92ZkwyNVN2U1lITVlldlJaMDl4dFpyV1dMR0J5V25VTENNcEgzYnFNLWJvX0ZkLWk2R19OczNseXhjdkFjT2xlQW5iTWZfVzB2UXpQYTBjQ3F2clRpeENnTFpHeXlDcjU1OUtJYXpyR3RTV3F2YURVTzdQU1pTTXBrQ184VDhvUlJuSG82MU5pOFlQbDdFMlljR2NOMTFoVFAwZDBKcWR2Ul9UNGRNRTVHUHp1SzVWNmM2a0lRVXZtand1OHB5azFSNDFRZy04XzlFdmpjblRoeFhQV29CXzU0RzlV?oc=5",
-   "date": "2026-12-12 10:34",
-   "publishedAt": "2026-12-12T10:34:27+08:00",
-   "summary": "",
-   "models": [
-    "RTX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "東海大學砸近1500萬助學生「養龍蝦」 全台首間RTX Spark教室啟用 - Yahoo新聞",
      "summary": ""
     }
    }
