@@ -1,0 +1,1834 @@
+{
+ "channel": "models",
+ "version": "v26",
+ "fetchedAt": "2026-12-16T06:11:15.617785+08:00",
+ "edition": "2026-12-16",
+ "count": 60,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "openai": 16,
+  "anthropic": 6,
+  "google": 18,
+  "meta": 2,
+  "cn": 9,
+  "other": 15
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": "2026-12-16 06:11",
+   "publishedAt": "2026-12-16T06:11:15.741133+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 39,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "date": "2026-12-16 06:11",
+   "publishedAt": "2026-12-16T06:11:15.741133+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "other"
+   ],
+   "press": true,
+   "heat": 39,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/singapore-office-opening",
+   "date": "2026-12-16 06:11",
+   "publishedAt": "2026-12-16T06:11:15.741133+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 39,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 3,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026",
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "date": "2026-12-16 06:11",
+   "publishedAt": "2026-12-16T06:11:15.741133+08:00",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "other"
+   ],
+   "press": true,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "OpenAI Blog"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026",
+     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    }
+   }
+  },
+  {
+   "title": "EP253 | OpenAI Skydive 讓 Mac 邊聽你講邊動手、DeepSeek 免費開源會操作電腦的模型、Gemini agent 開始主動來找你",
+   "source": "YouTube · David YC Tseng",
+   "url": "https://www.youtube.com/watch?v=xu2-lUzJ1aI",
+   "date": "2026-12-16 06:09",
+   "publishedAt": "2026-12-16T06:09:45+08:00",
+   "summary": "哈囉大家好，我是科技大衛曾！歡迎收聽 AI 新聞早知道第 253 集 今天的 AI 大事快報： 🖥️ OpenAI 推出 Skydive：Mac 上用語音或打字即時操作電腦，反應速度據稱快 17 到 26 倍，關鍵不是模型變聰明，而是互動架構改變 🔓 DeepSeek-V4.1-Flash-1214 開源釋出：MIT 授權、權重完全公開，支援平行 tool calling 與桌面操控，OSWorl",
+   "models": [
+    "Gemini",
+    "DeepSeek"
+   ],
+   "tag": "影片",
+   "camps": [
+    "openai",
+    "google",
+    "cn"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/xu2-lUzJ1aI/mqdefault.jpg",
+   "views": 1617427,
+   "comments": 14,
+   "dupes": 81,
+   "also": [
+    "YouTube · 10s_news",
+    "YouTube · AGI未来観測室",
+    "YouTube · Mehr Dahinter",
+    "YouTube · 하루담 브리핑",
+    "YouTube · itz_Yunarii ",
+    "YouTube · Bloxforge"
+   ],
+   "lines": [],
+   "score": 26451,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "EP253 | OpenAI Skydive 讓 Mac 邊聽你講邊動手、DeepSeek 免費開源會操作電腦的模型、Gemini agent 開始主動來找你",
+     "summary": "哈囉大家好，我是科技大衛曾！歡迎收聽 AI 新聞早知道第 253 集 今天的 AI 大事快報： 🖥️ OpenAI 推出 Skydive：Mac 上用語音或打字即時操作電腦，反應速度據稱快 17 到 26 倍，關鍵不是模型變聰明，而是互動架構改變 🔓 DeepSeek-V4.1-Flash-1214 開源釋出：MIT 授權、權重完全公開，支援平行 tool calling 與桌面操控，OSWorl"
+    }
+   }
+  },
+  {
+   "title": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost - The Defiant",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU05SVGRkRU5OckdfOHh2UlZ4VTlpME1peGp3LTVqb2hsTmtjV1N0NzhaOWxhbFlKd1p0bnV1LTlNSjdHZlRFSHNuQ2QyQ3llRW1iWHFpNnZEYnhna0RBVlRySFJ3X3B3dGFUSWNnT2dIQ2MxTDEzQVZRRExSQXlZWWF3U2VVZEN2c3Jua2VmamNyZTlmUWN2Rg?oc=5",
+   "date": "2026-12-16 06:09",
+   "publishedAt": "2026-12-16T06:09:25+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost - The Defiant",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
+   "source": "StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUk1d0JrRkE1cUNwZGMzUWFIU0tNbEdwX29uOHFPblFyMkNCcndJVEg2WHZocDBGcmVmT3l2WVlFcGJrQW1TSFZ2RkJ5U19JaFlQMEJKUEFIcE55UjhlOWp3b1ZIMzc1SjdHT3B2NmhKWm9IdGg0QWhod0ozZ1Jzc3dDcnp4azdjVjAzM1RLZlROUUZTdDV6RGRZLXRmZTJkVzBXdzhjeUVQZjJtV250N241cExPMUVhVFlrb09wbzhlZWc4Uy1tdFhDOXZrQQ?oc=5",
+   "date": "2026-12-16 06:07",
+   "publishedAt": "2026-12-16T06:07:30+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 發表 Skydive Mac 版 ChatGPT 邊操作、邊聽你改指令 - 網路資訊雜誌",
+   "source": "網路資訊雜誌",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5RzZmQzdZMnhRTGwtdmJVOU9pY1ZmeHp4UWJhaTdCZFpNbUx2OWU5OVg4WTFkSlFDQTlJZUVxeU9oOWpwb1RWWEJ0VmhKSzJESEZpQnJWZGpPRW5KUW5fYnJLWU1iLWdSZFlncWo3QQ?oc=5",
+   "date": "2026-12-16 06:05",
+   "publishedAt": "2026-12-16T06:05:58+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 發表 Skydive Mac 版 ChatGPT 邊操作、邊聽你改指令 - 網路資訊雜誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google 宣布 Gemini 4 加速科學研究 - Techritual",
+   "source": "Techritual",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SdHl5aXA1bTV5SEtJRWstMm9YenRvMnNJMjlEV3Y5b0NvRExpNXIzem9pOVBLQWJfamtUQUZ1eGVWNURSc0RaT0lLdnZWTHR0anhNZ1NHMzg?oc=5",
+   "date": "2026-12-16 06:02",
+   "publishedAt": "2026-12-16T06:02:23+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "研究",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google 宣布 Gemini 4 加速科學研究 - Techritual",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google 公布 Gemini Decision 2 決策模型 - Techritual",
+   "source": "Techritual",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LSXlCbWRob3kzWms2LXhEajVJREJxYlhBdGtkeklLQzZYRjNqLVpRV1FzNWMwdHphb0JLbmsya3lkcUFxc0hOZE4tTnh0NktCbnRTZFMtdG4?oc=5",
+   "date": "2026-12-16 06:02",
+   "publishedAt": "2026-12-16T06:02:01+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google 公布 Gemini Decision 2 決策模型 - Techritual",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic 公布嵌入式評估原則以加強 AI 風險管理 - Techritual",
+   "source": "Techritual",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBySzc3RnFYQWQxcHNtSUZmczFVcXFLaWhqVEVXVDRGU0FvWXdoV2pXVkZPcHpTc1pZR1NiWC13NlNMVDQ3VlRaUXB0R2RUQXZaRnZpbEhlb2k?oc=5",
+   "date": "2026-12-16 06:01",
+   "publishedAt": "2026-12-16T06:01:34+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic 公布嵌入式評估原則以加強 AI 風險管理 - Techritual",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google 發表 Gemini Decision 2 決策模型基準 79 分並列第一 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zbWpZWlcydG9SX3V2NkFhSU84Ym0zRXNyRWFpR2dEdklBSXV4akRsYTJsZ19YRF9DWnJYTVAwWXNtTFVpUDFpR0hkdENybHQ0LWFta1RSMUVVUVdSZndWQ0k1ZlE4S0g4SVcwTjRRRU9vVXgx?oc=5",
+   "date": "2026-12-16 05:59",
+   "publishedAt": "2026-12-16T05:59:10+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "研究",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google 發表 Gemini Decision 2 決策模型基準 79 分並列第一 - 流動日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "ChatGPT Skydive是什麼？哪裡好用？ - 天下雜誌",
+   "source": "天下雜誌",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2VzlpUDRWQld0bXJaZzFQRV9PM0VnQVZXRVEzcjc2alJlaDNMZ0x4c1drcGdfcF96QzZSZ0N0OTBfRmNxQU9peEZMQTI3Zw?oc=5",
+   "date": "2026-12-16 05:55",
+   "publishedAt": "2026-12-16T05:55:29+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "ChatGPT Skydive是什麼？哪裡好用？ - 天下雜誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini’s computer use is now free on Mac",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "date": "2026-12-16 05:45",
+   "publishedAt": "2026-12-16T05:45:14+08:00",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Gemini’s computer use is now free on Mac",
+     "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f"
+    }
+   }
+  },
+  {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "date": "2026-12-16 05:34",
+   "publishedAt": "2026-12-16T05:34:10+08:00",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    }
+   }
+  },
+  {
+   "title": "Lyria 4: What Google's New Music Model Does, What It Costs and How to Use It - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rYTBlZ2p4enVkM0QyZTVVbHRhczliQXJCUkIycWJUSDNpNGZTNlZUY2RUN2FsNElMbnVlekFuYVY0dw?oc=5",
+   "date": "2026-12-16 05:32",
+   "publishedAt": "2026-12-16T05:32:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Lyria 4: What Google's New Music Model Does, What It Costs and How to Use It - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Voice Releases Could Advance AI Agent Adoption Despite High Costs - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORTEyXy05aVljMzVRRzZhdjdWM2Z6RWNFdjBDZ0Nkd3BUR1RMVTVLVUM0OUdaXzdOM253eDdFY1VzOGpTeUxEM2FBOWZiX2dnVlpNcVBkWWRsazA?oc=5",
+   "date": "2026-12-16 05:30",
+   "publishedAt": "2026-12-16T05:30:45+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Voice Releases Could Advance AI Agent Adoption Despite High Costs - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "My GPU had room for nearly twice the context llama.cpp was giving my local LLM, and one change unlocked it - XDA",
+   "source": "XDA",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDZmT3UwaVpKTTNhXzFUam9TV2hOem9yRDByMkhVVFhXUlFGLVpzbUtMTGtaYi1POWR4cXBOdW9fc3NKMmQ4cHo0T0FQRUREWnM1ZG1URmhxWnYtNElYVHd3Tld1YWdPN2s4czluSHQ2dlkxVkFvbW1rS1hpejdqQkVYcGdDemE1bHp0SFdSREI4TlhFU2ZGUzlmY0FLMnc1Q1htdTFLQQ?oc=5",
+   "date": "2026-12-16 05:30",
+   "publishedAt": "2026-12-16T05:30:20+08:00",
+   "summary": "",
+   "models": [
+    "Llama"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "meta"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "My GPU had room for nearly twice the context llama.cpp was giving my local LLM, and one change unlocked it - XDA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek Flash Scores Higher but Costs More per Benchmark Task - The Defiant",
+   "source": "The Defiant",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTdOTVByeEdXQ1lDVHRhdEZNU0p0Mjlic2dqNl84WjU0VEFqSkE0S1d0dlU5WWtNVDZfdHJKVXVMUXJteGlLRlBCZmNPZzJXNzUtdUdXS2RaaFdPOFBpR0lXdzJUaEhhNFQ2TEdLRW5ZcU9tclNCeXNBN1E0Y3djUVF3MnlvM0JTTllUUlp6VU1WREs2UjdMT1BSNzU?oc=5",
+   "date": "2026-12-16 05:29",
+   "publishedAt": "2026-12-16T05:29:23+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "研究",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek Flash Scores Higher but Costs More per Benchmark Task - The Defiant",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Moves Claude Science Into Its Main Platform for Paid Users - www.tokenpost.com",
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JOTNsV0d6QXBYMFNBQzQtemNVcERVTGJRS3hhVTI5d09WVU5iZWg4NzY0b2R6Rmd4SXBucXp4UXJCVUg0SmFieWdfMGVKNjR4bGtsLXhQZm5paTA?oc=5",
+   "date": "2026-12-16 05:19",
+   "publishedAt": "2026-12-16T05:19:03+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Moves Claude Science Into Its Main Platform for Paid Users - www.tokenpost.com",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat",
+   "source": "VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
+   "date": "2026-12-16 05:14",
+   "publishedAt": "2026-12-16T05:14:13+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "date": "2026-12-16 05:09",
+   "publishedAt": "2026-12-16T05:09:49+08:00",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie"
+    }
+   }
+  },
+  {
+   "title": "META 臉書- 【即時新聞】OpenAI(OPAI.PVT)搶攻AI代理商機，全新語音應用快10倍，為明年IPO鋪路 - 股市爆料同學會 - CMoney",
+   "source": "CMoney",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yNXRxNnRzQWRhNjFrSl94ZDhnTzYzOGExejJhVjhzUy1iZ3RUZFJDdl90SFJzVVF1Y0NYVERSRm5KT0xKd2c2WDdnYThJaFJJaVpLeHlZQ0g?oc=5",
+   "date": "2026-12-16 04:56",
+   "publishedAt": "2026-12-16T04:56:44+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai",
+    "meta"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "META 臉書- 【即時新聞】OpenAI(OPAI.PVT)搶攻AI代理商機，全新語音應用快10倍，為明年IPO鋪路 - 股市爆料同學會 - CMoney",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【即時新聞】OpenAI(OPAI.PVT)搶攻AI代理商機，全新語音應用快10倍，為明年IPO鋪路 - CMoney投資網誌",
+   "source": "CMoney投資網誌",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTR0S0JUekFsbDgxbWFCWjJ1cEQ4SDN4MGc2cjhJNjdlNXdPNGJDTFFlRlJnN2RHbzZkZnkxM29JYUJydlR1eVNIbFJsRGRpTjZMcUF3Y2psUUZ3UEtiUnc0bkx5VlYxT1ZnUHAwVWhVZEg1LXotUG1kbzk0TGNYajBQbDVUQUxrZndwTHoxekU?oc=5",
+   "date": "2026-12-16 04:56",
+   "publishedAt": "2026-12-16T04:56:39+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【即時新聞】OpenAI(OPAI.PVT)搶攻AI代理商機，全新語音應用快10倍，為明年IPO鋪路 - CMoney投資網誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "透過 Skydive OpenAI 已經展示其 iPhone 殺手將如何運作 - Business Insider Taiwan",
+   "source": "Business Insider Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JWjcwV01xUXpqN3RnNWhJdk0xSEpTdXVrNzNvVVVHWUFtd3VkeXc5cElySHFxQmZXTnRtZ1dPWEZ0NzItNGhUQVRyemlraU4wYUk2YlFjYw?oc=5",
+   "date": "2026-12-16 04:50",
+   "publishedAt": "2026-12-16T04:50:59+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "透過 Skydive OpenAI 已經展示其 iPhone 殺手將如何運作 - Business Insider Taiwan",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "date": "2026-12-16 04:49",
+   "publishedAt": "2026-12-16T04:49:47+08:00",
+   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "A new kind of cyberattack is targeting coding agents",
+     "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
+    }
+   }
+  },
+  {
+   "title": "France guarantees half of Mistral’s €229 million computing-facility loan - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkdJZExpaXpxRXVJRW96Q3lINVRMMFhIc1dJSEVBc05vMDdXSHdOSnVNZHdpVXBxelUtVjRPWkYzSVBMcHRoSTctMXNJbkFmdDJBQURENzNpUVZPZ0J3NWl0VWZPTmdkbWxETzNULWV1ZlBORlFqMGgwZEktZjR2UmF5ZkUzUFVnQjZMUm1fUDFLbC1mR2otSE82NVVvaVJ4eWFuenM4TnQ?oc=5",
+   "date": "2026-12-16 04:44",
+   "publishedAt": "2026-12-16T04:44:20+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "France guarantees half of Mistral’s €229 million computing-facility loan - Superpower Daily",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google's Gemini agents lift AlphaFold 3 scores and speed science software - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNendUcC00MVpRcUE4MjdSTnpNUGY1NHBKZkVvMTZZNU5lVHpjT19Tc0NubkphTENPWndkWVVqY0Q2NHNETkNzQnVqMG1VdFREUko1a1phUVJUVzNWdHNfNk9jVEtKR09XUTRUYkY3UXRMN1RaYUg5NnBOSzI0TGc1RW1XRWtON1JTbmF1VjM2YzZoeTFxcmpISg?oc=5",
+   "date": "2026-12-16 04:44",
+   "publishedAt": "2026-12-16T04:44:05+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google's Gemini agents lift AlphaFold 3 scores and speed science software - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek’s V4.1-Flash ranks third among open models on Arena’s agent leaderboard - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PN1FuMVVVb0ttZXZ6TFV0Zk0tbG9NMHFDamNYeGFtZVhYLUE2OFNCTW1DbEhiWnllSEhuQ3hMREUwdlR5ZG5Kb24xbE9ROHJtYjRvakRaMmJwdktXaFd0dnR2SXA5SVpzbEVDU0k5eDlVWWM?oc=5",
+   "date": "2026-12-16 04:41",
+   "publishedAt": "2026-12-16T04:41:46+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek’s V4.1-Flash ranks third among open models on Arena’s agent leaderboard - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "A Mutation-Trained Model Maps Interaction Sites Across Protein Sequences - Bioengineer.org",
+   "source": "Bioengineer.org",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzZHQ3I2R0l0WThpcFlZaXlCOUZVMFdNdVVySEpkRlhSZTBGNFNqakdtMHNJNkx2YzRhOFU5M3VmU2J0RjhKUHA4RkpIWDhZeVAwVUpQT19WUXpsei0zWXAtR0tSNHNQU2ZGbGZ1QzFzQWhBZ0lvQ21GSWlPZXVfczJtN2Nvb29TNHRQRFd2dUZ1NktqRWh3c2xWRTRvUQ?oc=5",
+   "date": "2026-12-16 04:32",
+   "publishedAt": "2026-12-16T04:32:03+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "A Mutation-Trained Model Maps Interaction Sites Across Protein Sequences - Bioengineer.org",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "date": "2026-12-16 04:28",
+   "publishedAt": "2026-12-16T04:28:45+08:00",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Will a cuter robot get physical AI into homes faster?",
+     "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+    }
+   }
+  },
+  {
+   "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5",
+   "date": "2026-12-16 04:24",
+   "publishedAt": "2026-12-16T04:24:05+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI - Fortune",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
+   "date": "2026-12-16 04:17",
+   "publishedAt": "2026-12-16T04:17:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI - Fortune",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "99%對沖基金使用生成式AI - 東方日報",
+   "source": "東方日報",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRFBnanFyd0JVaHllU0tJd19FMUkyaVVQb2R2dUhNc0VEX3I4YVg4bTlzSUxHVE93LXJtYUMyVnlfak1vNUhZcGVxUmt1X2NHdjc1WC1PWmVhdUxWaVJ3Qi02elY0ZDB2ZXpzOXhjX2xVUGtzYXpyUHh5SUdNcXZWeU5hakpfbGwzVm9USG0zOHlIc1F1cW5fZGQ1UzlXRjd1bUNwQ2h1NW1MS1IzbW1paVptZkt5Z1lOc0FtRlRxcWFyeHRZbEM5WlBpcnFnUHp2QlJteENlemVDeEx6QXBWSFpYRUpUcmV3bWVid0xTeDU4SnBWT1lJUWUzWll5QQ?oc=5",
+   "date": "2026-12-16 03:58",
+   "publishedAt": "2026-12-16T03:58:46+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "99%對沖基金使用生成式AI - 東方日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind’s Lyria 4 Edits AI Songs Section by Section - SQ Magazine",
+   "source": "SQ Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMHZpeEVQOGpTcWFZV2lTZ19VelRtWTdJbExNMHhraUJTMjBvcldtR0Z2aTNiSDRhWk1SSDV5TzY1MXk3VXMwVUh3WC1lcEZsUVI4YUtrV1RRaERPbDl2MjVjekVCYVU?oc=5",
+   "date": "2026-12-16 03:56",
+   "publishedAt": "2026-12-16T03:56:43+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google DeepMind’s Lyria 4 Edits AI Songs Section by Section - SQ Magazine",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI agents are running into a busywork problem",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "date": "2026-12-16 03:48",
+   "publishedAt": "2026-12-16T03:48:51+08:00",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI agents are running into a busywork problem",
+     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    }
+   }
+  },
+  {
+   "title": "🔥GPT「毀掉年輕人計劃」刷屏，但別被AI忽悠了！ - PANews",
+   "source": "PANews",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN1Q4bC1XQXhRUEdWYnkxMFdkTDN0b1JPMjlRTHMwMW1YSmRFLW9LMVRzN1lPU3psd2IwUlRERnNXY1NSVEVFdXN3andNbzctejNSUmJQbF9Tek0wYWhaVUFnblV5Tm5oamtDakRodl8taE9hajVYV2RLeEhFTVJHUk9hTEJkQQ?oc=5",
+   "date": "2026-12-16 03:46",
+   "publishedAt": "2026-12-16T03:46:27+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "🔥GPT「毀掉年輕人計劃」刷屏，但別被AI忽悠了！ - PANews",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI高層倡設新聯邦機構監管人工智能 - Singtaousa",
+   "source": "Singtaousa",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3VfZndCSkhSTnBtWXVqbEE0TDNRLVViQ1U0US11WTI0ZUc3emVKU2xueHk5bFQ4QURncXdLQWpRQVp6OUotVllyLWJleGNUOUNKR0Rra3RFNkZKME1maGo3Z2V6VnZrUFo4VzJXUmxLRVQ3cVdHYjBvTEY3enY5NjlHSktYS1FRTEY0MGQyUnlKTVFXODRiNlJKdW1Rdw?oc=5",
+   "date": "2026-12-16 03:35",
+   "publishedAt": "2026-12-16T03:35:39+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "政策",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI高層倡設新聯邦機構監管人工智能 - Singtaousa",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "企業導入生成式AI敲警鐘 付費訂閱不等於資料絕對安全 - Yahoo股市",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQOHVDem5xMG92MjN4MDNBRkhwQ25mdVZhSTJBXzFDQWN2VjBTNHVXUjF3N2g3OEtkVURsTjRWeE81dnV3el9oYUl2UmREcEVheEJyVnEzMnVDaDZmVDRTbk9jR0lBblk4Zm9lOTA3ckdrVTVXUnFkbENndjFmdUJPYjVvX3ZabnQ3R3ptVHpYeHZ4ekI0c2g1R2R6QnJpdVl4SmxjUy1JbzVvcnhLWm9uTmRBd3AzVzVhbU5sS1kxUWd1a3N4NFFEdnNfSzNMZENWdDVNN2xqVnBEZlhWdlcwdThBOC1udDRUNDI5UkFjNDQtcnplS092dC1ISVVOZlNTRGdXZUpMeUhBMl9FdnNNcklzSUVVZHp5QjVTSWRsbFhua2NVWFR3Z2R6MV9QclRZQnZ4bk1sMDdJWTVaTkE5Y0JDMVE4S2RhY21wdkZ1Y3NINTNpYVluemUxOXBlUmswZ3cwZUU4a1libEhHdUJoWXhDTQ?oc=5",
+   "date": "2026-12-16 03:21",
+   "publishedAt": "2026-12-16T03:21:21+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "企業導入生成式AI敲警鐘 付費訂閱不等於資料絕對安全 - Yahoo股市",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM on low-data classification - news.lavx.hu",
+   "source": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1hHS0Q1Ui1TeVJTSnQ4bWt4UDQtM3JRekRFNjJSRGtSSE9udEU5LXFyQ1RjdlFtRUxjWEM1VzdTQlZsa1pTRkJXOEg3YTlreGg5ajRNOFU3Y1hJaWZrb1hqYkxab25ZNnVKVmJZaW80LS1ZbVd4TFlhODJtUVFCbHhTeEE4ZnpzWkh1RjUweTNjckJxMXcta2ZNUHRtbUlvSGdZVWtuZw?oc=5",
+   "date": "2026-12-16 03:15",
+   "publishedAt": "2026-12-16T03:15:58+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM on low-data classification - news.lavx.hu",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI says GPT-6 Cyber adapted an NGINX exploit that a fixed one missed - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmllX0puUkhpSC1Ocy1zRlpnN1pMaGdyeTJxSkNsNXF5ZVFjS294dThHZEtGeVBTZl9YalB2Ykc1TnlWRXk3THIydlNRNkxLWmVyZUI1el9RcGtsOGROa0NzcDJjMmF1MXo5REc0S2F5MFdmMXpmU0Fad1ZjXzlReUZaZWM2VFo4a2l5dWZNZ2hnVF9uVktxWXBjLWphb18t?oc=5",
+   "date": "2026-12-16 03:07",
+   "publishedAt": "2026-12-16T03:07:30+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI says GPT-6 Cyber adapted an NGINX exploit that a fixed one missed - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "date": "2026-12-16 03:00",
+   "publishedAt": "2026-12-16T03:00:00+08:00",
+   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI is getting smarter — and better at hiding what it’s up to",
+     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024"
+    }
+   }
+  },
+  {
+   "title": "【即時新聞】Anthropic(ANT)獲華爾街齊聲喊買，AI顛覆力帶動股價飆漲逾6%創新高 - CMoney投資網誌",
+   "source": "CMoney投資網誌",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa01sZWxxT21acll2ci1kRlVrYzBVdjV0RVFOcWZqTDNwTHVBUWNXQWMzQzNfYmE2R2lYNW1pQXVXVzJ5WDhnSC1wN0dHTjhWRmMwc0xHcnZVUjRRNTNQaVRSSmtQS0hiM254dDd5bHU1djhNeklfOGRQRy1TOWY0RUtYbTQ4dUZWODVjQzA1VzA?oc=5",
+   "date": "2026-12-16 02:57",
+   "publishedAt": "2026-12-16T02:57:34+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【即時新聞】Anthropic(ANT)獲華爾街齊聲喊買，AI顛覆力帶動股價飆漲逾6%創新高 - CMoney投資網誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Deepseek V4.1 Flash 1214 tops Blackbox Arena hacking tests - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2RZZzd4RkdEOHRLVlpadWVwTEVYU3VyNlprNDhob1JvQUVPdnQ0Ti1lTjVYWVVWOF9RMXEtcFFRbzF6WkxDcFh4Sl9ybDR0RGN6S0ptQnppSTlydl9pbVBwRW9tUjNXNHdFOGZoWDhKY0xEVTNHVWduWWVPTFNNR1B1YU12MVhtOEpkWER3?oc=5",
+   "date": "2026-12-16 02:55",
+   "publishedAt": "2026-12-16T02:55:50+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Deepseek V4.1 Flash 1214 tops Blackbox Arena hacking tests - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google Rolls Out Lyria 4 Music AI With Song-Level Editing, Five-Minute Tracks - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OSXd0SzJrWmtjdE5WMnJTU0VMVDZ3eG1wR1hwTE40ZmZUWDdFaFhJd2VDeE5VNXNXR1RwQWJOS1MySFNQNndZdnlBMXN5cEhvX3VKYTYwdnJBOEI1WUJWTnBYUDR0Y3pqRFZIOEYzYk01aEphS0E?oc=5",
+   "date": "2026-12-16 02:55",
+   "publishedAt": "2026-12-16T02:55:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google Rolls Out Lyria 4 Music AI With Song-Level Editing, Five-Minute Tracks - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構 - 世界新聞網",
+   "source": "世界新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SQkdsYk4zNHBZbWhqV3hkRFdIbjVmUWpwZXcyd2c5STBXUTktYW5BbVY4a0RGR3RFaUxkalZ1V1hnam5aLXRmbE9qVVN2RzlERm5lU0pYTjRzZkdZZFY0RGpYbkdDQjjSAWdBVV95cUxNUkJHbGJOMzRwWW1oald4ZERXSG41ZlFqcGV3MndnOUkwV1E5LWFuQW1WOGtERkd0RWlMZGpWdVdYZ2puWi10ZmxPalVTdkc5REZuZVNKWE40c2ZHWWRWNERqWG5HQ0I4?oc=5",
+   "date": "2026-12-16 02:52",
+   "publishedAt": "2026-12-16T02:52:09+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 30,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [
+    "自由時報",
+    "聚財網"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構 - 世界新聞網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind 推出音樂模型 Lyria 4！先畫曲式再生成、最長約 5 分鐘 - 動區動趨",
+   "source": "動區動趨",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tby1iMnRSRDRHMk8ySkxvOGt5QWZPeGYwdkhqVUxJYlRlU1FaS2RCVkFYQ3o4WE5Ia2dISDAxaFBZazZkVDA3d3VsUDA2ZUJiWldVOFF2aUF5WVJpdWNXOGhjSU1JLTRuSW90MVJZYWlJRU12cTJnVktoRQ?oc=5",
+   "date": "2026-12-16 02:47",
+   "publishedAt": "2026-12-16T02:47:30+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Google DeepMind 推出音樂模型 Lyria 4！先畫曲式再生成、最長約 5 分鐘 - 動區動趨",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Deepseek's newest model beat rivals on hacking performance and price - The Decoder",
+   "source": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUxHQzcxMkRRNkxmSmp4ajZEdHdQVC1VLXZhSlRkbkxGd2Q1M0RFRUNYcUE5bUpsRENhT25CaDJyU3FvelMxQzhtaWd2bS1hNUs4Nml6M0t2VE9FVmFLZERjRHc1SDA2NV8zR1hNUWpQaHNLLVJnc2ZBTWR2cnl6RDRta3M2aTEzNGZSTmFLajk0WFhkRWlJ?oc=5",
+   "date": "2026-12-16 02:47",
+   "publishedAt": "2026-12-16T02:47:30+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Deepseek's newest model beat rivals on hacking performance and price - The Decoder",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Muse AI now has a Windows app",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "date": "2026-12-16 02:46",
+   "publishedAt": "2026-12-16T02:46:25+08:00",
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Muse AI now has a Windows app",
+     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official"
+    }
+   }
+  },
+  {
+   "title": "OpenAI 擴充算力 要蓋德州資料中心 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jX1ktNC1PZmZpbV9hV3VkY2x3NmFtbVZLX0psZFZEazBhclRTR0FSdDhBa0tJQ2hOUC1QbWg1cHp4UFFmUHR5aWhicEk?oc=5",
+   "date": "2026-12-16 02:43",
+   "publishedAt": "2026-12-16T02:43:27+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 擴充算力 要蓋德州資料中心 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes - OfficeChai",
+   "source": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS3B0SE5yd0VyVEp0YTRSRHFzeTNJR2tSYzluUE5pQ0I2b2JGb0FwZThVNjJmdmdyczZzZVRwTm44RnRZU19pNmM3WHJYb0JoWktPYkRMQ0g5WnVrVWVoTndzVFVYYUpVVU9PRThLV3BqQnVRaUlFR0Z4M0hWVVFMVEhqX0QxM0lobFFRNmlsQzFuOEdwT2UtVVh4RXRDTzZkX2RjcDNoaDgtSzJYRVhmTDdtU003aDc0RDhtQnJ0d2V3WmxVTnBOYllOcGpNUVkxbWFUVjJTUHRLX1hiNHJpQ0xGeUl5OUZOcEtKTndHMDd6UlVHNS1QdDdIMkFxSER4c2xJXw?oc=5",
+   "date": "2026-12-16 02:40",
+   "publishedAt": "2026-12-16T02:40:45+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes - OfficeChai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Lyria 4 發表 Google AI 音樂生成可改段落、換樂器及上載錄音 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWW1DdzBYTEk3YXZlVEZ0bV9pSHUwSkhibFR3SWsxal9RUXkwN3ZsOXRYMjBJMENPMkZqeUkxYVotYkc5X204TVJmVVlpRXR3QUhvM2ticHc5Z0tMazRzZ2taM2R3T3VNQjNCMURyUnVnTU0?oc=5",
+   "date": "2026-12-16 02:35",
+   "publishedAt": "2026-12-16T02:35:44+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Lyria 4 發表 Google AI 音樂生成可改段落、換樂器及上載錄音 - 流動日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic、OpenAI、Meta 揭露俄羅斯 AI 招募詐騙，鎖定外籍男性送往烏克蘭前線 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VR3dNWThUeUFsOXJaNTZjVmV6WFJiaXJiRU00UXpDRXE3aldrTDR3TmM2cldhcFA3MzBfMklTbTBMX0xrRnU4ZmFLYmVlVE1XX3BDQW9TdHZrbU5UQmlGZEVYdFNOZFZhb18xSEtoeEVFME9zejhoTmNB?oc=5",
+   "date": "2026-12-16 02:35",
+   "publishedAt": "2026-12-16T02:35:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic、OpenAI、Meta 揭露俄羅斯 AI 招募詐騙，鎖定外籍男性送往烏克蘭前線 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google's Lyria 4 music AI plans songs first, then lets users edit stems - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRmJPa0FyMUdlekJDTm4tS0thYXJJaVZxY3NtbmpqdlpNSEJjdFNaZ2hfUG5zTDJLb08tSUhYaE5ZSGhpVHlRdXFPdjZJT2IxQVhEVlF0ek5uZVdZemRndGlmYkNmQlduTlpDM2RJNzRNOFFUYzFhWnpOOGJaOE9YUWt3dUpEcHNxenBacWR6allMVzRl?oc=5",
+   "date": "2026-12-16 02:33",
+   "publishedAt": "2026-12-16T02:33:45+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google's Lyria 4 music AI plans songs first, then lets users edit stems - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Builder says unlocked Nvidia mining GPUs ran DeepSeek V4.1 at 516 tokens/s - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVVQRllSVkxRaWU3NXNWX1c3NnhnNDFEaDhxR3MxZUMtaEY2VnpMNUhFZTR1OFBRSVFpWFlaVjZINDluV3dVTWNnS3BuN1VmUDdTUUFNc0FGVUc2N3c3TWk0NnZBeFhxQ1J1QmNRUU5EM1FlMTA4WjREZXIyb0FncjJ4dTN4bWQ1a2l6TXlNbVhzSmFBb01XVw?oc=5",
+   "date": "2026-12-16 02:33",
+   "publishedAt": "2026-12-16T02:33:45+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Builder says unlocked Nvidia mining GPUs ran DeepSeek V4.1 at 516 tokens/s - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google Ships Lyria 4 Music Model With Timestamped Song Outlines and Section-Level Editing - AI Weekly",
+   "source": "AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGd1SFhsU2pHU1phR25JRzZGcVdpa1dtSExTX1lHNlUwS0lxRDZRQ01SR3hnNGJpaGdrNG0zNlhhU0NOSGtlUGhDVlFqTlh4R2J2RHhiT1lPbENTTzJ4bFVNU1lITzNCelg2RDBKNVhfa3k1OWtfNW9LcV9rYW9kRjlKanFNNkNYN0UtRFNrdnZfOVBBQXlwbU9wZUpXbXl3SlFXWQ?oc=5",
+   "date": "2026-12-16 02:27",
+   "publishedAt": "2026-12-16T02:27:54+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google Ships Lyria 4 Music Model With Timestamped Song Outlines and Section-Level Editing - AI Weekly",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Goodfire Raises $200M at $2.1B to Reverse-Engineer Qwen - AI Weekly",
+   "source": "AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTRCaHhEMU9hT2RHMERkSEc4MTEtYUxpRXZfTmZsVHg1Smt1LUVCdGVQQ0U3Tlh1ZTBrajNUZ3BNcndmZGhFTERXcnNhMk44SGFiQmZTOHFfOTZhSjBXUG13VE5iazEtNjdWOHdiZWlrMDVMY25YS1NFUFNrQmJJcHJxOWtBdw?oc=5",
+   "date": "2026-12-16 02:27",
+   "publishedAt": "2026-12-16T02:27:54+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Goodfire Raises $200M at $2.1B to Reverse-Engineer Qwen - AI Weekly",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 有多嚇人？看瞳孔讀字、聽聲算牌、拆解120毫秒微表情！ - PANews",
+   "source": "PANews",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZWNUdDNYSkVzQXJlV0RpLVhMdFQxZ1c4MXZRdEppUXZINEllcUxoX1A2dzRyUjZlMGQtUGxkYXE0anl2YXNvbXNZN0didGtPOHl1dFNURzJQOFlQM2VWZzY0T1VES0NTdWFsSlJXWFp1Smx4Yi10aUVZNXJZNDhQOFpRelhnZw?oc=5",
+   "date": "2026-12-16 02:26",
+   "publishedAt": "2026-12-16T02:26:38+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 有多嚇人？看瞳孔讀字、聽聲算牌、拆解120毫秒微表情！ - PANews",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 Benchmarks and Cost - Vals AI",
+   "source": "Vals AI",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbnlRUjV2QUlCdU4yYjR5ZTJQMWRPd09fM1VoeXpfYzNpd181RlowYlp2NWIwUk5JWEJlcUUtbkZDVHZ1RFlycEhhbFlqTFUyUmduLTlwdFVLMVd1emZOd0FVRkl2cHVYZG43Vw?oc=5",
+   "date": "2026-12-16 02:24",
+   "publishedAt": "2026-12-16T02:24:48+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "研究",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek V4.1 Flash 1214 Benchmarks and Cost - Vals AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkZkY09ONWQ5Ml9EV2FFSmtUcHFheWhRWTlHRW9Yc18zS3ZKQ0ptRERpWnFBazBPMjV0MG8zYjVMdnNmQU42eEQzZXU1VjlQbFZuOC11d0daZFNaZVp4ZnFaMUVpOC1vMDJkNzJ6OTdvY1FKNTU1Y2FfMy0yR3FBVjNSS1ptUF9CWU1jZg?oc=5",
+   "date": "2026-12-16 02:18",
+   "publishedAt": "2026-12-16T02:18:05+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing - Unite.AI",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

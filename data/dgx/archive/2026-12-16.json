@@ -1,0 +1,70 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-16T06:14:02.594274+08:00",
+ "edition": "2026-12-16",
+ "count": 1,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 1
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "I Run DeepSeek at Home on Two DGX Sparks #Shorts",
+   "source": "YouTube · Pranav Patel",
+   "url": "https://www.youtube.com/watch?v=ukTYgJzahvI",
+   "date": "2026-12-16 05:06",
+   "publishedAt": "2026-12-16T05:06:37+08:00",
+   "summary": "Splitting a 372 GB open-weights DeepSeek model across two NVIDIA DGX Sparks over a 200 Gb/s link. Runs my agents, my newsroom, and my code with zero cloud API bills. Voice: Built with Fish Audio #NVID",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/ukTYgJzahvI/mqdefault.jpg",
+   "views": 49041,
+   "comments": 120,
+   "dupes": 40,
+   "also": [
+    "YouTube · Tech do Bem",
+    "YouTube · Miguel del Amor | IA Local",
+    "YouTube · Curioster",
+    "YouTube · RandomTechAce",
+    "YouTube · Zektav_ai",
+    "YouTube · Best Luxury Deals"
+   ],
+   "lines": [],
+   "score": 373,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "I Run DeepSeek at Home on Two DGX Sparks #Shorts",
+     "summary": "Splitting a 372 GB open-weights DeepSeek model across two NVIDIA DGX Sparks over a 200 Gb/s link. Runs my agents, my newsroom, and my code with zero cloud API bills. Voice: Built with Fish Audio #NVID"
+    }
+   }
+  }
+ ]
+}
