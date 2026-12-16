@@ -1,0 +1,132 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-17T06:18:20.444336+08:00",
+ "edition": "2026-12-17",
+ "count": 3,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 3
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Why Your DGX Spark Is Slow (It's the Recipe) #Shorts",
+   "source": "YouTube · Pranav Patel",
+   "url": "https://www.youtube.com/watch?v=Nb7rtPYW1UY",
+   "date": "2026-12-17 05:14",
+   "publishedAt": "2026-12-17T05:14:48+08:00",
+   "summary": "Same two DGX Sparks, same model, up to 3.5x faster depending on the serving engine and settings. Before buying more GPUs, change the recipe (103 tok/s number reported via @sudoingX). Voice: Built with",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/Nb7rtPYW1UY/mqdefault.jpg",
+   "views": 56257,
+   "comments": 197,
+   "dupes": 32,
+   "also": [
+    "YouTube · Model Mechanics",
+    "YouTube · DELTA Computer Products GmbH",
+    "YouTube · Suntiwong Sahairak",
+    "YouTube · Robert Briantine ",
+    "YouTube · Best Smart Tech",
+    "YouTube · 湯包實驗室"
+   ],
+   "lines": [],
+   "score": 415,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Why Your DGX Spark Is Slow (It's the Recipe) #Shorts",
+     "summary": "Same two DGX Sparks, same model, up to 3.5x faster depending on the serving engine and settings. Before buying more GPUs, change the recipe (103 tok/s number reported via @sudoingX). Voice: Built with"
+    }
+   }
+  },
+  {
+   "title": "實測 NVIDIA Sync 0.162 新版叢集精靈，可擴大到 8 台 DGX Spark，4 台可直接接成環狀 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RMzZJeWJMN3JWN0otbnhCZnQ3ZVFZMFlfTHM0TEIxOHpPcFFNQ0JGd19EbURzWnYyLUphczM3VzdqMm5xaGlncWFEdWdBTlREWEtpa0Vqd1AtYlJ1UmJJdlNKUmt0bEJFWFNZYWlNR29oeWNmWFdVck00cjl5dw?oc=5",
+   "date": "2026-12-16 18:30",
+   "publishedAt": "2026-12-16T18:30:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "實測 NVIDIA Sync 0.162 新版叢集精靈，可擴大到 8 台 DGX Spark，4 台可直接接成環狀 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 雙 DGX Spark 實測：能力與1017 打平，擋得住工具結果裡的假指令 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54enMwQjRtWkRhYThhR3J5ekdmbTd0WlRYLWs1VlZZdnRfMHNOWko3aXlwNE9PNDB2M0VSeEF6d2k4cFdYVkg1SVpINjdTc0YyU1pNamVWN2ZpeUVqVlVLMnFCUzVhYlI4Vl9GR2JESnhuMlNFZUQw?oc=5",
+   "date": "2026-12-16 08:50",
+   "publishedAt": "2026-12-16T08:50:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "DeepSeek V4.1 Flash 1214 雙 DGX Spark 實測：能力與1017 打平，擋得住工具結果裡的假指令 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
