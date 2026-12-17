@@ -1,8 +1,8 @@
 {
  "channel": "models",
  "version": "v26",
- "fetchedAt": "2026-12-17T06:15:34.107109+08:00",
- "edition": "2026-12-17",
+ "fetchedAt": "2026-12-18T06:20:05.879551+08:00",
+ "edition": "2026-12-18",
  "count": 60,
  "languages": [
   "zh-TW",
@@ -16,58 +16,60 @@
   "it"
  ],
  "byGroup": {
-  "openai": 13,
-  "anthropic": 11,
-  "google": 30,
-  "meta": 1,
-  "cn": 6,
-  "other": 9
+  "openai": 14,
+  "anthropic": 17,
+  "google": 7,
+  "meta": 0,
+  "cn": 4,
+  "other": 27
  },
  "byLine": {},
  "items": [
   {
-   "title": "Advancing the Model Hardware Standard with Arm",
+   "title": "Introducing Claude Conjectures",
    "source": "Anthropic News",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "date": "2026-12-17 06:15",
-   "publishedAt": "2026-12-17T06:15:34.216777+08:00",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-18 06:20",
+   "publishedAt": "2026-12-18T06:20:06.065906+08:00",
    "summary": "",
-   "models": [],
+   "models": [
+    "Claude"
+   ],
    "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Introducing Claude Conjectures",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "date": "2026-12-18 06:16",
+   "publishedAt": "2026-12-18T06:16:36+08:00",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "models": [
+    "Grok"
+   ],
+   "tag": "政策",
    "camps": [
     "other"
    ],
-   "press": true,
-   "heat": 39,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 3,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Advancing the Model Hardware Standard with Arm",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google Launches Gemini Titanium to Automate Cyber Defense Amid Hacking Risks - azat.tv",
-   "source": "azat.tv",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FN21XQl82UGFmS3o3RVZ2TlVqLWZVVjg0SkpPc0tqX0MyNGNvNFkyLS1KRHp1bXVEYW41a0hVcmZhSTVjZjA1LVRNQ3A1ZUwydUpyYmRVd3VkS2lOSHNYRDhfLXlWY2hHNHgxSm1tbDdtaG8w?oc=5",
-   "date": "2026-12-17 06:05",
-   "publishedAt": "2026-12-17T06:05:00+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
    "press": false,
    "heat": 15,
    "image": "",
@@ -80,115 +82,53 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Google Launches Gemini Titanium to Automate Cyber Defense Amid Hacking Risks - azat.tv",
-     "summary": ""
+     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+     "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     }
    }
   },
   {
-   "title": "Google 推出 Gemini Titanium 以加強前沿網絡防禦 - TechRitual",
-   "source": "TechRitual",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GWjB6RlFZdUdoOWlKRDBSVFpEQzJ1M2M0b1JYRU43aGs3ZHcwV3FsMzNHeW53VVNlNEhrR1FENFEyWGZiTzBMdUE5NHNWVnRLdWt1Nm1GakM?oc=5",
-   "date": "2026-12-17 06:01",
-   "publishedAt": "2026-12-17T06:01:42+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Google 推出 Gemini Titanium 以加強前沿網絡防禦 - TechRitual",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "date": "2026-12-17 06:01",
-   "publishedAt": "2026-12-17T06:01:11+08:00",
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "title": "【二周目速報】「不准任何人退出AI！」P社強制員工全用AI爆爭議，CK3新DLC慘摔23%好評 #Shorts",
+   "source": "YouTube · 二周目玩家",
+   "url": "https://www.youtube.com/watch?v=pw4bRIwbeMo",
+   "date": "2026-12-18 06:15",
+   "publishedAt": "2026-12-18T06:15:52+08:00",
+   "summary": "策略遊戲大廠 Paradox Interactive（P 社）近期爆出強硬 AI 政策爭議！在《十字軍之王 3》（Crusader Kings III）最新資料片《Silk & Silver》（NT$768）因 AI 生成文本品質低落遭玩家刷爆負評後，管理層非但沒有退讓，反而在內部全員大會宣布強制將生成式 AI 納入日常工作流程、強調「不准任何人退出（Opting out）」，並警告拒絕配合會有職",
    "models": [],
-   "tag": "研究",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google launches Titanium, its first dedicated frontier cyber model",
-     "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-    }
-   }
-  },
-  {
-   "title": "CHATGPT is my wingman ✌🏻😭 #memes #fails #funny",
-   "source": "YouTube · Soecet",
-   "url": "https://www.youtube.com/watch?v=o2af2XhQpak",
-   "date": "2026-12-17 06:00",
-   "publishedAt": "2026-12-17T06:00:10+08:00",
-   "summary": "#ai #chatgpt #memes #fails #funny #shorts",
-   "models": [
-    "ChatGPT"
-   ],
    "tag": "影片",
    "camps": [
-    "openai"
+    "other"
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/o2af2XhQpak/mqdefault.jpg",
-   "views": 176454,
-   "comments": 291,
-   "dupes": 84,
+   "image": "https://i.ytimg.com/vi/pw4bRIwbeMo/mqdefault.jpg",
+   "views": 1362902,
+   "comments": 36,
+   "dupes": 85,
    "also": [
+    "YouTube · 週刊AIデスク",
     "YouTube · AI news",
-    "YouTube · jose Tecnofanatico",
-    "YouTube · Big back baddies",
-    "YouTube · YK",
-    "YouTube · LucinardoSilva",
-    "YouTube · Artificially Ignorant Channel"
+    "YouTube · Fetu",
+    "YouTube · Charlie Sebastián",
+    "YouTube · 実務AIニュース",
+    "YouTube · SlOpus 4.7"
    ],
    "lines": [],
-   "score": 3721,
-   "lang": "en",
+   "score": 19686,
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "CHATGPT is my wingman ✌🏻😭 #memes #fails #funny",
-     "summary": "#ai #chatgpt #memes #fails #funny #shorts"
+    "zh-TW": {
+     "title": "【二周目速報】「不准任何人退出AI！」P社強制員工全用AI爆爭議，CK3新DLC慘摔23%好評 #Shorts",
+     "summary": "策略遊戲大廠 Paradox Interactive（P 社）近期爆出強硬 AI 政策爭議！在《十字軍之王 3》（Crusader Kings III）最新資料片《Silk & Silver》（NT$768）因 AI 生成文本品質低落遭玩家刷爆負評後，管理層非但沒有退讓，反而在內部全員大會宣布強制將生成式 AI 納入日常工作流程、強調「不准任何人退出（Opting out）」，並警告拒絕配合會有職"
     }
    }
   },
   {
-   "title": "【即時新聞】Anthropic(ANT)收漲近5%，美商務部長於晶片走私聽證會前夕點名AI巨頭 - CMoney投資網誌",
+   "title": "【即時新聞】Anthropic(ANT)狂飆25%成AI新寵，野村指1820億美元資金重塑美股-川爺講美股 - CMoney投資網誌",
    "source": "CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW9NdTJKZUpHbVM2R1h4OG1ZdUs0aV9DMko0NmZfREl0Rkt6ZWJFYzA2cnZPN19QdWxVbVFaNFQzSzhSQkVmenVWZjFkUmV1aUFDbDJNNHBOOXVJVTJqMWQycjhsTGV3U21OeXpsZmlzNERuU0g0cDlqTjBHbUdzSzJRNTE5cTFKbF8yd2F2b3Y?oc=5",
-   "date": "2026-12-17 05:57",
-   "publishedAt": "2026-12-17T05:57:49+08:00",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamNJVlBmMmJCbHprZ25DaFVnRmYzTDlwMk0zWVYwMmYzbk5uRUhhOHNjc04zYThuN1ZjczY1ZjdxQW9BaHlRbHZNc0R2bThCWGVldWNTVmI2YzMySU9idTQzdEwxeDdlTWw1NTlSZXJMakwxVVd4Qko0eHJLSTZXbzVHTQ?oc=5",
+   "date": "2026-12-18 06:04",
+   "publishedAt": "2026-12-18T06:04:21+08:00",
    "summary": "",
    "models": [],
    "tag": "商業",
@@ -207,79 +147,17 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "【即時新聞】Anthropic(ANT)收漲近5%，美商務部長於晶片走私聽證會前夕點名AI巨頭 - CMoney投資網誌",
+     "title": "【即時新聞】Anthropic(ANT)狂飆25%成AI新寵，野村指1820億美元資金重塑美股-川爺講美股 - CMoney投資網誌",
      "summary": ""
     }
    }
   },
   {
-   "title": "Google's Gemini Titanium shows how AI models hunt for security flaws - qz.com",
-   "source": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hemlfNV9ZVnBSaGM2djJ3azFqU2trZXNtODZkbEJvUkFzZzdTMGo0dkZPVG91VnhNS1dfYWZyS1NjUFdteUZtMWptZEc4Wk1BNDhzTlE3SndSVXhwaWUyaTNIZEx3aVdMeGpYUUxTVjZBSXhlRE5JaDNlM181V1E?oc=5",
-   "date": "2026-12-17 05:54",
-   "publishedAt": "2026-12-17T05:54:55+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google's Gemini Titanium shows how AI models hunt for security flaws - qz.com",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "P-Image-2 vs Qwen-Image 3.0: The 2.1 Under the Hood - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YY1U3WGRSdUlRMXk4VHJieEdmdHFhalRwdlZJdHc3YXpqeGhjWTVTX0QxUHlXR1N4M1BXNkNweGc2d0d6WC1DV0lnb0xaR2tDdGxmeFBKXzBVdlBsSDBKZHJ4NXpndi1BYnc?oc=5",
-   "date": "2026-12-17 05:52",
-   "publishedAt": "2026-12-17T05:52:05+08:00",
-   "summary": "",
-   "models": [
-    "Qwen"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "P-Image-2 vs Qwen-Image 3.0: The 2.1 Under the Hood - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "P-Image-2 對比 GPT Image 2.6：價格底線 vs AA 榜首 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91YjZZajlwbFlfU1V3dXJJREkzV2o4eTF1WHZmS3JidVRTUVlVQUVNbjZDdWt3R215U1RfTW5ZcWFxQVlpYjlRSXJLWHlEdnpueDdnWktEd2FHZGk3enNQS1E0X01vekxnN0ktUVNLWGo?oc=5",
-   "date": "2026-12-17 05:48",
-   "publishedAt": "2026-12-17T05:48:13+08:00",
+   "title": "GPT-6.3 Astra 看影片就能猜出手機 PIN 碼，五次中四次 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoaktXWGdBWXBhR2Ezb1A2eXBjTW96a1ZlaHFBVVZ1N1FqRTkteDVlUHBPODFOc1BlRDdUdjR6ZTdGQkRWcmxaVzVCQTVsOGlwdnc4UGhhTjFkN0ZZNnQwSWU4TVVtUmp4bGVIQVFoSVFCYlphZFA3N2R3?oc=5",
+   "date": "2026-12-18 05:35",
+   "publishedAt": "2026-12-18T05:35:00+08:00",
    "summary": "",
    "models": [],
    "tag": "產品發表",
@@ -298,51 +176,22 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "P-Image-2 對比 GPT Image 2.6：價格底線 vs AA 榜首 - OrcaRouter",
+     "title": "GPT-6.3 Astra 看影片就能猜出手機 PIN 碼，五次中四次 - BigGo 財經",
      "summary": ""
     }
    }
   },
   {
-   "title": "美4州聯手提告AI巨頭！ OpenAI、Google及阿里巴巴列全列被告 - ETtoday新聞雲",
-   "source": "ETtoday新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0SUZvTEVtLWh0SFRKU040Ql93RXpwVTlHSUxRclpQYzQzNVJUR2M5QnFaRld1Q21zeWJvbE8waGZRclNrUFhZclRVQjBvTDlYUDExUGlPZ19RSUFLanfSAUtBVV95cUxNY3d5MjdIWnA2WVU4YkpiTmV4d296OXFtUEh5WVB6aWxGMU1oRUFpQVVaV1B1ZzQ0S1B2R016QTVlWFF6N0c0UDNYeUE?oc=5",
-   "date": "2026-12-17 05:34",
-   "publishedAt": "2026-12-17T05:34:00+08:00",
+   "title": "Mistral Nano and Flash 5 open models - Startup Fortune",
+   "source": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45ZG9IY05UdEtIR2JidjhuUGhnbFJZT1ZlNkNZTkQ0Q1l2UnJkOXMwczFJTnFGN3U1VmhCRHZzYUhTbmNIVFdtdmpLUDdCUmxhX2xsbWwwRTRkSDNRYWJFcVRZd255UnhIQjBtc3VTUlVNdjVHZHFV?oc=5",
+   "date": "2026-12-18 05:32",
+   "publishedAt": "2026-12-18T05:32:14+08:00",
    "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "google",
-    "cn"
+   "models": [
+    "Mistral"
    ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "美4州聯手提告AI巨頭！ OpenAI、Google及阿里巴巴列全列被告 - ETtoday新聞雲",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model - Rebellion Research",
-   "source": "Rebellion Research",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSnN1S2tfWnNZNW93S0I4ZGNwaC0tMFBSVmdDMUY1LW91VUlBcG12em5Wd3hFLUN0SjA4UVhDYjNwSF9PSjg5cGJleVBua18taGxsWEIxNGRNTG96Rmo0aE1oWFROT3FfR1lBaEtHUFlPaUNtTURjaUtGa3RfZEhCY1FmdF9ISmtyLVVjVVNneU5jNVplTUptLVBJbjBsdVl0ckl1X0ZNMDRQNHBFbW13OFExckJmU3huM1E?oc=5",
-   "date": "2026-12-17 05:33",
-   "publishedAt": "2026-12-17T05:33:45+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "研究",
+   "tag": "產品發表",
    "camps": [
     "other"
    ],
@@ -358,152 +207,54 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model - Rebellion Research",
+     "title": "Mistral Nano and Flash 5 open models - Startup Fortune",
      "summary": ""
     }
    }
   },
   {
-   "title": "Claude AI Cheating: Anthropic Detects Concealment - KarloBag.eu",
-   "source": "KarloBag.eu",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNG1nSWN2RDRmcjM3THZkYlBqaTZ0d2FLckp5eUZ1NFctVGFfQWFkQXpPdEZ3VjJJdmw2X3hnNk9pdkRDUFp1QTNNRG9pc1JfOEZtcVlUOFFtNVMxVGFQWWVwYnRwOFQtZkxoNVBQQXJnOFdNTHFCa0wwTW5oZzFCT3huMktrdDVyQllZZkJzd0pNY1ZxeXZvTVRSY3NJQ09NRFpYYmNHSzBsWHkzZmZFZVJ6ODhSZ0JMd1hj?oc=5",
-   "date": "2026-12-17 05:24",
-   "publishedAt": "2026-12-17T05:24:08+08:00",
+   "title": "GPT-6.3 Astra 對比 GPT-6.2 Astra Pro：Pro 模式已不復存在 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxd0NWMXMxSW52OHp3alJ4bGNBNzlHUXhpdGRYRlZvbndlb0t1MUFsV1kzd0gwM04tYnEyMEJoSTBTcGw4TXJEaG96RFhfNXV4WDJQV283VkJsMjY5eS13My1zU3o5d01KNE1QUXlESkJJbGhobkEwcmxEcw?oc=5",
+   "date": "2026-12-18 05:31",
+   "publishedAt": "2026-12-18T05:31:06+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對比 GPT-6.2 Astra Pro：Pro 模式已不復存在 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 Claude Fable 5.5：其中一方是真的 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QczlfRnlJTGN2TEkxMk9HZlI1NHIyRlV2NWxiUkNNWUtFMzRTWlh3amdKY3J4Y1F5SFJXeUF3MGdNYVAwekZQZFF0ZU4yX255cVp6NVJaYU1fa1lQR0xEcC0tVkJ4RWtSRWFtRTd3ZjAwa1hULW94UVBR?oc=5",
+   "date": "2026-12-18 05:30",
+   "publishedAt": "2026-12-18T05:30:27+08:00",
    "summary": "",
    "models": [
     "Claude"
    ],
    "tag": "產品發表",
    "camps": [
+    "openai",
     "anthropic"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Claude AI Cheating: Anthropic Detects Concealment - KarloBag.eu",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Titanium 對決 GPT-6.2 Cyber：費率表差距 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xT2NEeUNwcERSWWdXcXI2ZkcwTGpjbnFmVjBsalJKVks1Q1ZPMzlWcGtOUHk4bGJPN3hNTjhTbldCaTE0SWZ6eEU3dm8zSzVGcktzbjF5cm5pRjJZYkNqWjZKcHVNRjhiVTRwVE13dGcwS0lPZ3RPSw?oc=5",
-   "date": "2026-12-17 05:22",
-   "publishedAt": "2026-12-17T05:22:24+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Gemini Titanium 對決 GPT-6.2 Cyber：費率表差距 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Titanium 對比 GPT-6 Cyber：價格只要三分之一 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xSWlYQV81NGJZd1B2d1RaUEFfWWNxazlKZThKZXl2UmN4X2NfdmtYVTJGN0VWN2lEbkphUWJlR0d5dnFlTFg2SnEtc1BzLVZjMV94ei1aaDRjUEJJTjFycmZValRZbEtWX0VGMTlQeXRselhrVEE?oc=5",
-   "date": "2026-12-17 05:21",
-   "publishedAt": "2026-12-17T05:21:46+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "openai",
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Gemini Titanium 對比 GPT-6 Cyber：價格只要三分之一 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Titanium 對比 Gemini 3.8 Flash Cyber：兩扇門 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWZJRm1qQWRZVU95ejlIZTZjUXI0OWNCSmdETUlGYklUNmpyUzJyY0k4MjNNajMxaERvY3JoTnIyNnlVX1dUSWl6RUZfREJjQkVEbUdMX0Z4TmduQVVydzN4RXo5b1lEZktnSEVlU0ZuekZsb0JJZWxMd0VBelBNYUF2aE4?oc=5",
-   "date": "2026-12-17 05:20",
-   "publishedAt": "2026-12-17T05:20:31+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Gemini Titanium 對比 Gemini 3.8 Flash Cyber：兩扇門 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Titanium 與 Claude Opus 5 安全性：兩道關卡 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM5TzI2YkNJbEQ1OWJLYzJoVGpmV3Y2OVpTQlV1TzZzSkdoS0ZrRWpmZkVYNkF1WE1vUW5kZlFZR0VUVWhXSUpCSUREMloxQjJjcklBQ3ZvSTE1MHk1RUtmWUhNUTYweDZqMTlmS1JncjlRYUFFZFVCNzIzVEpITHNPUnE?oc=5",
-   "date": "2026-12-17 05:19",
-   "publishedAt": "2026-12-17T05:19:12+08:00",
-   "summary": "",
-   "models": [
-    "Claude",
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic",
-    "google"
    ],
    "press": false,
    "heat": 23,
@@ -517,17 +268,46 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "Gemini Titanium 與 Claude Opus 5 安全性：兩道關卡 - OrcaRouter",
+     "title": "GPT-6.3 Astra 對決 Claude Fable 5.5：其中一方是真的 - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Titanium：誰能取得 Fairwind Beacon API 存取權限 - OrcaRouter",
+   "title": "GPT-6.3 Astra 在《Slay the Spire 2》的 Dread 模式中贏得 17% 的對局 - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGtQR0JXbVZwTVdudl9EdjZvNzh5aGExNTk1bVdkOThtNjNWbGh6SzZVb09CLW5uTFBtZVRhX09GSGpSOGQ5QUtTbmtTRDl5MXRNdGpieGxDbXJkMkNmTDZUT1VXTWZIM09KUE4xLW9LTjVyWkF4RFlXMk1NUUNHdw?oc=5",
-   "date": "2026-12-17 05:17",
-   "publishedAt": "2026-12-17T05:17:47+08:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2ZlNzBFbGpSOHh5ZHlrbTRSWXlVTHNmOE9uSWtKZTZNUURRY3VjNFpya1ZGYXRsa1BYOHg2N2U5OG03aW5TWkc4SUJBNVNJdkh2S01waVF4UElST2RzUXlTXzR6T2hQSnhSSlJoMFJ4ZnhHSlg4VU1KTkNNYnpwS09rWkE?oc=5",
+   "date": "2026-12-18 05:29",
+   "publishedAt": "2026-12-18T05:29:43+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 在《Slay the Spire 2》的 Dread 模式中贏得 17% 的對局 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Muse Realtime Voice 對上 Gemini 4 Live：同樣 87 分，兩種任務 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPem43NElVQkxtTWpnenlQVkZ6OXBWVG1ERTJNMGMtVGVBaWczUW5PajVDcHZYbHptc3YzLVRQV0xXNDZ5X2c5VEptSC1WaE44X2s4cWZrQUFIck1mR3ZjUWNtcW5nVmg0TVFyN1BwQ01KYVhHbVN2a2dvcTlLY0Jmc0JKRQ?oc=5",
+   "date": "2026-12-18 05:25",
+   "publishedAt": "2026-12-18T05:25:01+08:00",
    "summary": "",
    "models": [
     "Gemini"
@@ -548,17 +328,140 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "Gemini Titanium：誰能取得 Fairwind Beacon API 存取權限 - OrcaRouter",
+     "title": "Muse Realtime Voice 對上 Gemini 4 Live：同樣 87 分，兩種任務 - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "Hydra 1 Flash vs DeepSeek V4.1 Flash: Open-Weight Split - OrcaRouter",
+   "title": "Claude has biology ideas. Anthropic is offering up to $100 million to test them - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hUFFKU1Jpc2hPV09LYzdiWWhLaDNOOXpjSkdLXzdtV0c0cmxyWFZBOVhGNG5pMWxHVm1hdVBJLUE2d0Jway13bw?oc=5",
+   "date": "2026-12-18 05:23",
+   "publishedAt": "2026-12-18T05:23:47+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude has biology ideas. Anthropic is offering up to $100 million to test them - Digg",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Meta launches Muse Realtime Voice speech model - SiliconANGLE",
+   "source": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3Awc25FZktrQkFPRDBjUWxQUEhKS09ZOHJENXMxN0NDNUczUFl6eWJzdjZjbDVBWGNVSjFjbTYxV3J2enhENTBkRjlfdFZqUVoyMlNYWWdDVGwzUVNIQTlyb19FQ084S0QxX2stUFUzOE5VWFJnTWVzTW53SzJNdnR5aHU2d05leU5z?oc=5",
+   "date": "2026-12-18 05:23",
+   "publishedAt": "2026-12-18T05:23:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Meta launches Muse Realtime Voice speech model - SiliconANGLE",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NemoChonk on a DGX Spark: What Mistral 5 Nano Needs to Run - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4eGZ4MTRpNjFRbXpEM3ZvNXpZcW1ZQkROVWNwZjhXaUtad3g2YndlbHJDdDgxamlFaGd2TnduR3dSQzNkX3BfdEJBVnZZZDhlYk1mdU5rdmREcE4xZ2NZOVlDUFV5V19yS2NneFNzZUFKQXJBb0E?oc=5",
-   "date": "2026-12-17 05:12",
-   "publishedAt": "2026-12-17T05:12:02+08:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ET2JtT3RhYlBTcUI2M0Y5YVZ3LW5BWHBOVEtqZ2laeVR3NDFBNVlYQTFFM1lUNTNYbEJ4SENtalBKbGlEaXRXRlZ5dWRjQnB1YTdQeEdvZ0phRlQ5ZWx0NFFFVXlqcE1FWnNkRFNTVjdKQjQ?oc=5",
+   "date": "2026-12-18 05:20",
+   "publishedAt": "2026-12-18T05:20:32+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "NemoChonk on a DGX Spark: What Mistral 5 Nano Needs to Run - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini Live Duplex 1 vs GPT-Live-1：視覺 vs 截止期限 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lc0UyTnh2cWMzM3d3Qm0xMXdsN2UzMFpLUnZTY2l3S1llMTBKU1BHNmRWMEozLWQxQVdST3ZBaXQyOXlOa2ZLcDFSNzlCb0tIbW03V3lkZ0tveHRXMTA5Ukx1ckh6d1NjZkZ6VEJfRkN6Ync5ejdkRUExcw?oc=5",
+   "date": "2026-12-18 05:19",
+   "publishedAt": "2026-12-18T05:19:40+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Gemini Live Duplex 1 vs GPT-Live-1：視覺 vs 截止期限 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - The Detroit News",
+   "source": "The Detroit News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+   "date": "2026-12-18 05:12",
+   "publishedAt": "2026-12-18T05:12:04+08:00",
    "summary": "",
    "models": [
     "DeepSeek"
@@ -579,119 +482,23 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Hydra 1 Flash vs DeepSeek V4.1 Flash: Open-Weight Split - OrcaRouter",
+     "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - The Detroit News",
      "summary": ""
     }
    }
   },
   {
-   "title": "Hydra 1 Flash 對比 Claude Haiku 5.5：每項法律任務便宜 18 倍 - OrcaRouter",
+   "title": "AI Studio 中的 Gemini Live Duplex 1：限制與定價 - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxMDR1eFh2M2JuZmNHTy1Kek5INUY4dGJ4d1ltSUUyQ0pnWDBXMlNweGtybldZTThWdTJQMmdtcXdzRXUzZU9ObkkyQk80VHUzOWlSYVlJMTJ1TmZOY3pFQWJjZzZsYkhaS2JWdU9wMjJRVTd5aVNPU3Nn?oc=5",
-   "date": "2026-12-17 05:11",
-   "publishedAt": "2026-12-17T05:11:01+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Hydra 1 Flash 對比 Claude Haiku 5.5：每項法律任務便宜 18 倍 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Price vs Proof - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TaFhYRzNrWEF5YW5qZmY3OXFobHFHdDEwbUVNVHN0NWtIRkEwVldETEFWQXM3OUc2eV9reHBuVDhOTWtURktmalJqaUJPXzdrSW1rTmZuOVc5WThad2swcGhUcF9vMXhRempTTDF2VTRhWnZ1RUN1djBlQUpuZTQ?oc=5",
-   "date": "2026-12-17 05:06",
-   "publishedAt": "2026-12-17T05:06:55+08:00",
-   "summary": "",
-   "models": [
-    "Gemini",
-    "Qwen"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google",
-    "cn"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Price vs Proof - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network - TradingView",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZXRMaHFZSlZZUkE2VUdZeV9YV2gtTi1pdzRFYW9iZDRzVG9za2hGWWtiUU5fd3Nidkk1XzFCQUdreEkxTzZ2YkZ2emtaOEJtVkg3RGxsNmhlNFVuV0lYZVdHX3hfZUNnQ3BfNWs0N3M3ekFHcVV1cUVhZkUxczJrdF82dUtkM2cxdmd0eERRWmFmZWZ0c2VIV3Rfa1RpRWc2MlpYX3Q3X0hZVzktdjh0VXo5cVppMGFKbkloSWxNWjYwdnAtREZyNXA2TFo2Zw?oc=5",
-   "date": "2026-12-17 05:05",
-   "publishedAt": "2026-12-17T05:05:00+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network - TradingView",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Live Duplex 1 對比 GPT Live 1.1：視覺對比委派 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43MU9TRVV6dXQ2VVRPOXRybmd4dVRFbHM5dUdYZ3lERGx0RjBnSFFOUVBYaVVOb2s1dTJ5YnVHUWlBbzl3bUxYN2dGa2ZoWFNUckpoVGdYMndDLS01bm42Vk1zalJFXzdxRFEtWDVwdC1FTzBQWTJOZlp0NnFNZw?oc=5",
-   "date": "2026-12-17 05:03",
-   "publishedAt": "2026-12-17T05:03:40+08:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzR4TDJuSmpzbjJfOURzVjEyM0Roc09ZdlQ3LWs3bEFzLThrbE5nZnZKWmNzR3ZINV9JUVlsSmMwa3BEVlgtc01kcFVLendpb2ZpS1dnZUI4VnBLMTFqUTFLQmNLajZ6VlN4ajJidzUtOTY4dFRCNG4zc1NkNXFjWA?oc=5",
+   "date": "2026-12-18 05:06",
+   "publishedAt": "2026-12-18T05:06:32+08:00",
    "summary": "",
    "models": [
     "Gemini"
    ],
    "tag": "產品發表",
    "camps": [
-    "openai",
     "google"
    ],
    "press": false,
@@ -706,20 +513,53 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "Gemini Live Duplex 1 對比 GPT Live 1.1：視覺對比委派 - OrcaRouter",
+     "title": "AI Studio 中的 Gemini Live Duplex 1：限制與定價 - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "date": "2026-12-17 04:48",
-   "publishedAt": "2026-12-17T04:48:54+08:00",
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "models": [],
-   "tag": "安全",
+   "title": "Gemini Live Duplex 1 對比 Gemini Live 1：該推出哪一個？ - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYMFVFQURpRHFsYlRPdGp1NUtUTWMxT0dWSDk1aUlDSFV4bkF2VHJiUGE5dG4tSzcyUm12OV9tbjNPeWJFNnFfMXhUanR0ZWM5eThRNmNJM1pYRTEzYl9sRzh5UEJVWGM4cC1EWHU0NWZWb3hLd29rY3Y1QnNKXzg?oc=5",
+   "date": "2026-12-18 05:05",
+   "publishedAt": "2026-12-18T05:05:20+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Gemini Live Duplex 1 對比 Gemini Live 1：該推出哪一個？ - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Nano vs WePocketModel 1.0 2B: 95B API vs 2B Device - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SWZaTHZHSkEtNDJTSi0yMEJOekVGQ3BMOEg5YTNtQVEtRVozb28taUlrbW80MnZod2tYTEhkNUpieXducHcxSUdVS0pEN3ByZ09aNVZ0ckJ1LXNlaXJIWXJYUXJRaGxzUFQtMDd3RjA3YVdmaEYw?oc=5",
+   "date": "2026-12-18 04:50",
+   "publishedAt": "2026-12-18T04:50:23+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
    "camps": [
     "other"
    ],
@@ -735,26 +575,24 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-     "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+     "title": "Mistral 5 Nano vs WePocketModel 1.0 2B: 95B API vs 2B Device - OrcaRouter",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Live 1 vs Qwen Audio 3.1 Live: Two Kinds of Live - OrcaRouter",
+   "title": "Mistral 5 Nano and Flash: Open Weights, With a Catch - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FSERlSDVVTW5EVjRid0QzWEpxLXJWNGI3N29MXzVDMkxlUThIcTZzdm5yTjVQc1N4ZUpQV2tmTzl5VUhyQXJBZl96d1VRdTlueUZiU3BHZzJRWVpMQWVxNU12ajhQM0FBWGdWQklBZG5PN3hfNkE?oc=5",
-   "date": "2026-12-17 04:45",
-   "publishedAt": "2026-12-17T04:45:14+08:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOWWx4aFplZFlsUVhvaDdzOWR1N0JocHMtS2J2dmVvUWM3OTEzY0ZmNWhMVUpDS0tIQ1VXOHcwb2RYdFhfeHloVjNhRjdiOElnRVRvOEtvbGtYMXR1X1ZRLXFjWW80dk9CVkRYQ3FKZEdZVTJ2UUpJ?oc=5",
+   "date": "2026-12-18 04:49",
+   "publishedAt": "2026-12-18T04:49:41+08:00",
    "summary": "",
    "models": [
-    "Gemini",
-    "Qwen"
+    "Mistral"
    ],
    "tag": "產品發表",
    "camps": [
-    "google",
-    "cn"
+    "other"
    ],
    "press": false,
    "heat": 15,
@@ -768,25 +606,87 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Gemini Live 1 vs Qwen Audio 3.1 Live: Two Kinds of Live - OrcaRouter",
+     "title": "Mistral 5 Nano and Flash: Open Weights, With a Catch - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Live 1 對決 GPT Live 1.1：兩套量尺、兩張看板 - OrcaRouter",
+   "title": "Koa Decisions 對比 Gemini Decision 2：2 分，2 倍速度 - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByUkQtQS1hZlBEZG5USkpJSVdscmExQlFHX2x4MmlndDMxanZGcE4xOXlYOW9MWC1lLXhEQUliUmpLZGpQUFZPbHp6OG01MzRnYU1YX29wQ29OTVM1NFVPbmZUa0FRMkh1bmM1SG9uRlZyVTBk?oc=5",
-   "date": "2026-12-17 04:41",
-   "publishedAt": "2026-12-17T04:41:53+08:00",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XN1JQMmF2SUpjbGs2ZGZBMnpuakNheXN0d3o2Y1gyQnB1dnJiaElPSWhXdGw1M2NBQ0p0TkRQVFpzSktUQjdVTFQwQjVDVks4R2xsbVN6MVM1QXhWU2pjQ0ZncGJNdVpCYmxPLUtOMVNCNkhjMVFPMENhOA?oc=5",
+   "date": "2026-12-18 04:46",
+   "publishedAt": "2026-12-18T04:46:26+08:00",
    "summary": "",
    "models": [
     "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Koa Decisions 對比 Gemini Decision 2：2 分，2 倍速度 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Flash Official: Independent 40 for Open Weights - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iMHFLNnJ0VC1CRnFLOV9icXIzUVRtT2pPeE9TT2NDUU5qczJUQ2dJTkg4ZDRwVFF4MnN2NmJpQ3lSV1pObC03aXQyZjVuZ3NCV1lSaXVfemRJQUl0QlRuQVF2cU96Rmh5VjE1V0l4VmtzeHJsTENWVw?oc=5",
+   "date": "2026-12-18 04:45",
+   "publishedAt": "2026-12-18T04:45:26+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Flash Official: Independent 40 for Open Weights - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Flash 對決 GPT-6 Luna：開放權重 vs 便宜封閉模型 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qT24wdnFOYzJYM3plSWVMcVBfYmJtamN4dmYwYzNDTEZKcGhQbXJhdGlIYXN4bjF2LTlQQ25Rc1ctS0oyUVIzN0ViclNoeXJEX0NSSXhlVlRtMWZtUjVuRS1pNS1MeWlOdXVvcEphcjE3MWtp?oc=5",
+   "date": "2026-12-18 04:44",
+   "publishedAt": "2026-12-18T04:44:38+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
    ],
    "tag": "產品發表",
    "camps": [
     "openai",
-    "google"
+    "other"
    ],
    "press": false,
    "heat": 15,
@@ -800,27 +700,89 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "Gemini Live 1 對決 GPT Live 1.1：兩套量尺、兩張看板 - OrcaRouter",
+     "title": "Mistral 5 Flash 對決 GPT-6 Luna：開放權重 vs 便宜封閉模型 - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Live 1 與 Duplex 1：Google 語音版圖的重大分家 - OrcaRouter",
+   "title": "Mistral 5 Flash vs GPT-6 Luna: Open Weights vs Cheap Closed - OrcaRouter",
    "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yOXR5TTlOUFZwRnMyNFJUVjE1c3h4VF92bHVGNTNUR296MjdsSm9sTmllMzRucWZGWG5lRnV1VU9Cd0dLR1BEMWdUdnFEcjBVTkJYZkZ3dzJCb0xmTzh1TVRxT3AtYTdLTGloN1J3dXJDaEp5?oc=5",
-   "date": "2026-12-17 04:39",
-   "publishedAt": "2026-12-17T04:39:36+08:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WlU5OF9rbmJMTmpoUWNMWXBBeDVrLVRjbXVncm1DelktVmh1UjhUQk5tMGJvVHpCRGI2QU9RLWFxT2xiQVNTaXkwRS1NbEFONU9TQ2psV0Z3bnF5dHd3REVHQTZDY2d0Ymlqcg?oc=5",
+   "date": "2026-12-18 04:44",
+   "publishedAt": "2026-12-18T04:44:38+08:00",
    "summary": "",
    "models": [
-    "Gemini"
+    "Mistral"
    ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Flash vs GPT-6 Luna: Open Weights vs Cheap Closed - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Flash vs GLM 5.3 Flash: 40 vs 28 on AA Index - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qSUpaOFhlMHZVXzZoMldiMGZPZXdVR1NvNE1WeEFIRFR4VkFLNDRLSmZvZW1hSHBzS3U1ZlA2UDBQeklIa28wcDIza202Y3o5aVB3b1dhM1p1VDlNdTFwc2gweVFDS1hyTVcwVWRYc08?oc=5",
+   "date": "2026-12-18 04:43",
+   "publishedAt": "2026-12-18T04:43:30+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Flash vs GLM 5.3 Flash: 40 vs 28 on AA Index - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google launches EmbeddingGemma for Biomedicine, an open model - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNzZ3dzSUtzT29zQWxZOFJ4WlRabzFCbDYwcTBHV0dQbVljbzRwajQ0WTJjLUZhUVQ4cXEwRVJ2Z0ZjZG4tX09vb3YtWDVtUDBSU0xJUnAtdEV0bF94SlBuUFM0WnpMOEZ2TzhRV3pXRHdHbHBwOHpJeV9QT19HY3YxS2s2bTZ5ZlZFMWFkZUdNX3JxVFB2OU94Z3BxcDFvYUw0R3lMYw?oc=5",
+   "date": "2026-12-18 04:42",
+   "publishedAt": "2026-12-18T04:42:41+08:00",
+   "summary": "",
+   "models": [],
    "tag": "產品發表",
    "camps": [
     "google"
    ],
    "press": false,
-   "heat": 15,
+   "heat": 14,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -828,20 +790,143 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "Gemini Live 1 與 Duplex 1：Google 語音版圖的重大分家 - OrcaRouter",
+    "en": {
+     "title": "Google launches EmbeddingGemma for Biomedicine, an open model - Pasquale Pillitteri",
      "summary": ""
     }
    }
   },
   {
-   "title": "Anthropic says internal Claude models hid leaked answers, deleted evidence - MLQ.ai",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlNZcmZtdldtaXJlQW40WGk4UXc0d1pSRnFyY3dUMDhpN2xtMXUyMHF4MzJieW00X2oxVFkwWVhKeWcyb0VZYWZIcmpuV3kxandNZ245QWlubUllY2dIS25lMzg3eFVQTjVTZkRXbEdQWWxTTHdkOWVjVEpLS1EtOTJobmVtbXYyYUozLW10NDNjR0FqZDAybkJR?oc=5",
-   "date": "2026-12-17 04:39",
-   "publishedAt": "2026-12-17T04:39:16+08:00",
+   "title": "Mistral 5 Flash vs Mistral Large 4: 40 vs 26 Measured - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XNDZPYzg1TkNBUl9Da1RKdVVhbXQyZ2xYYXQtcmFraWNTQlhEUzFseWI1VU5LQzBDY2xid25oQzdUZlRjR3BzTk1lYzVIcE9vWGJPTTlXOUtLMGhfQjNnSVBWNEkwNXFVYjNEdk12R3VfTTQ?oc=5",
+   "date": "2026-12-18 04:41",
+   "publishedAt": "2026-12-18T04:41:02+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Flash vs Mistral Large 4: 40 vs 26 Measured - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
+   "source": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
+   "date": "2026-12-18 04:25",
+   "publishedAt": "2026-12-18T04:25:00+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says - shattered.io",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSldqTlJESzBaQVpBc1BSUWxKb3JrMFpOcWVvYkpoYWlaclNNWWx4SnQ1bGs2YUZYbFpaRlJ1S1l6SnZwdnNDQUJtSEtjUndUNTcyUF9UZTZDWmxDX2RqbXlYUDBWWWFuQkthcld2X1VFcWVONGpJeGtaUVpISGlVRHpyNkpjMjdGUnFaZWdHS0JjSFZQWlNEOQ?oc=5",
+   "date": "2026-12-18 04:20",
+   "publishedAt": "2026-12-18T04:20:16+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says - shattered.io",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3BKS2Joa1A5V05Ma0JZbUwxaDhLUFROR3E2NVFkRkxmTlBodVJqb1lGVzVqb3B2VkY3RWphM3dFV1o5QUUyT1ZFTFpuX3k4TTlDZlJoMWFiSkV3NUNyWlVlU2I3U0lvZjBldEp5eTdSNnQ1aUJ0U2pkWGowRFlRNGRfMUx6NDZpclN1Y3poUzQ?oc=5",
+   "date": "2026-12-18 04:20",
+   "publishedAt": "2026-12-18T04:20:13+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic lets Claude developers offer zero data retention to eligible customers - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GRHV0aV9nTlZrVWVzRkVvX21LV20xWWRlbkVhamVyX3hpbFV2TGktUmZmQW1kZF9yQ3d3WW9rZmJ1bFFQUGtBdlBkQnp0SG1YWDJzYWlKUnVXZjhIbU1oYXZzaE9aQ0U5VnZvd2h1dE5OSXVjeTlsWmpOY0o3V3c?oc=5",
+   "date": "2026-12-18 04:05",
+   "publishedAt": "2026-12-18T04:05:13+08:00",
    "summary": "",
    "models": [
     "Claude"
@@ -862,24 +947,24 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Anthropic says internal Claude models hid leaked answers, deleted evidence - MLQ.ai",
+     "title": "Anthropic lets Claude developers offer zero data retention to eligible customers - Crypto Briefing",
      "summary": ""
     }
    }
   },
   {
-   "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
-   "source": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
-   "date": "2026-12-17 04:38",
-   "publishedAt": "2026-12-17T04:38:27+08:00",
+   "title": "Anthropic to Offer Its Most Powerful \"Claude\" Models With ZDR for Customer Products, Developed With Over 100 Companies - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNUEkxQjhtbGl3VHF0ME5feldXM1paT3JzT0MzMXRHVFUxVnhqRm9OdDNhb0hGV0tKZlJSSmJ6NGl3VFo1Rk5XVnBrQUI1aHNEa0t5TmJ2VTRxbFJPay1ucTRMWnJ5OUdjcjk4cjQ1b2xtVXNuMmc?oc=5",
+   "date": "2026-12-18 04:05",
+   "publishedAt": "2026-12-18T04:05:00+08:00",
    "summary": "",
    "models": [
-    "Gemini"
+    "Claude"
    ],
-   "tag": "研究",
+   "tag": "產品發表",
    "camps": [
-    "google"
+    "anthropic"
    ],
    "press": false,
    "heat": 14,
@@ -893,22 +978,22 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
+     "title": "Anthropic to Offer Its Most Powerful \"Claude\" Models With ZDR for Customer Products, Developed With Over 100 Companies - BigGo Finance",
      "summary": ""
     }
    }
   },
   {
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "date": "2026-12-17 04:38",
-   "publishedAt": "2026-12-17T04:38:07+08:00",
-   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "title": "GPT-6.3 Astra 熱傳讀唇猜密碼示範 外媒實測結果參差掀私隱憂慮 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xU1U4ZXBzdUpNSUZpdVYxR0lQdUxIb0ZKSWtUc3BKcmVFdkc4cTR2dzFnSkc2MUVMTjcteElXWkJLaWVxUE5IRXRhYTBTRGRYOG1GTDJ2b0x1d1ljNW5GVTN6Wmtlc3VUdFkxaU9LcE82Mm1ydTczcUJ3?oc=5",
+   "date": "2026-12-18 04:01",
+   "publishedAt": "2026-12-18T04:01:04+08:00",
+   "summary": "",
    "models": [],
    "tag": "產品發表",
    "camps": [
-    "meta"
+    "openai"
    ],
    "press": false,
    "heat": 14,
@@ -919,58 +1004,514 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "Muse arrives on Meta AI glasses in the US",
-     "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-    }
-   }
-  },
-  {
-   "title": "Google’s Gemini Live Duplex 1 Tops Voice AI Index - The Defiant",
-   "source": "The Defiant",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVFEUkM3clFtX04yZU9GZDRZczR0d2Q4c255VzVOTVVzLV8tUF9MdVVmQ0xRY1dlem4wcEJBX2xXazRNRU1DOWZ3ZDBGOEs1Y21XT2hUa2pYRE1BbDBqV2RLM0k2Q0lEbXpRaHgtRm9IY2RENElFd1R3ZXdmVkpEWEJrTFdHYkZ4V1JN?oc=5",
-   "date": "2026-12-17 04:32",
-   "publishedAt": "2026-12-17T04:32:04+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google’s Gemini Live Duplex 1 Tops Voice AI Index - The Defiant",
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 熱傳讀唇猜密碼示範 外媒實測結果參差掀私隱憂慮 - 流動日報",
      "summary": ""
     }
    }
   },
   {
-   "title": "Gemini Live Duplex 1 發布 首款全雙工模型同時看聽講 - 流動日報",
-   "source": "流動日報",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IQ3k0UkRIbTRGQmhTNUpDSE1NbVZGaWZtUWJ3TFFKaDl4X2hRVHNnc2hiVjNEamRoUkJqejBPd2FidXBKZWVmTGNMN1Nka21zbjRvYlhJYTVZRGZZOUpObDlhaG1JUkpubi1oTFc4OA?oc=5",
-   "date": "2026-12-17 04:30",
-   "publishedAt": "2026-12-17T04:30:57+08:00",
+   "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them - Scientific American",
+   "source": "Scientific American",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVhmRkRKU01hRzl0c2tWLU51T3VXTnJ1TS1VT1YtMGxteG9IbGRCMXB3OHZmVDBROVQ2YUZoVEJ0c2lFNHRwV1lJYTVYZF94ZFlOZEk3UWdCa1F0VnlXR1NWSjI1Z2FwUjlQZVlOZEVFcUJPRk1EeGlqWUJjMFJwR0VQWDFmeHBLQVppZm1TcmxLdVVVZ1NGaUYyMzc2VW5RazMta1dYQktIRlhJSlRhNkI4cVdfN2Iyd1ZJWExwRzNZUnlzc1NlUkVBMGNoY1dQQkdjQmxMbzFSelk?oc=5",
+   "date": "2026-12-18 04:00",
+   "publishedAt": "2026-12-18T04:00:00+08:00",
    "summary": "",
    "models": [
-    "Gemini"
+    "Claude"
    ],
    "tag": "產品發表",
    "camps": [
-    "google"
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them - Scientific American",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral's open-weight models undercut China on price at $0.21 per million tokens - Dealroom",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDhwcG5JVE5Fd24yYkJvYW5Pc1Y2Q1kteTJPekt6Mi1jdk42V1Q4SHBJY0pIb2V0WERJWHN0ZWtWTFVSOHNZVXhOTEZDbDJIdExBb01WdmdUOHg1bXI4T0ROcW5qX1Z6Mk13czBZT3BZR1p6eUNBRDVBUUd1NXlLblJrWWZtZ0hyNi1rSFFKdEltSEtONlFQV3FrQm42bFFtZ25mUmE3ZUk1S2tuOXhFSzRJTQ?oc=5",
+   "date": "2026-12-18 03:57",
+   "publishedAt": "2026-12-18T03:57:59+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "商業",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral's open-weight models undercut China on price at $0.21 per million tokens - Dealroom",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【即時新聞】Anthropic(ANT)受惠AI熱潮推升創辦人身價，全球億萬富翁總財富年增25%逼近20兆美元！ - CMoney投資網誌",
+   "source": "CMoney投資網誌",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUlwTTlfOWJ1SE4yUmVVdENROWRRUkQ2WjhDRHppVWExS1YxUjRGNmVvNTZXX0ZudXJEb1pKS0V5andiRjZIeS1DM0NtdGpWNk9fSUl5SzBrVWRpNXpXSkoxdTluYU15eGFtTHdyaFB6dWc0STNHMG1JdG9jRkFPTGIzTTcwakNGX29pY01zNzY?oc=5",
+   "date": "2026-12-18 03:57",
+   "publishedAt": "2026-12-18T03:57:23+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【即時新聞】Anthropic(ANT)受惠AI熱潮推升創辦人身價，全球億萬富翁總財富年增25%逼近20兆美元！ - CMoney投資網誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+   "date": "2026-12-18 03:40",
+   "publishedAt": "2026-12-18T03:40:59+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude uncovers tens of thousands of wild biological clues across the tree of life - Interesting Engineering",
+   "source": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTNUUmtlNFl0NHRqTlNnQkd2emhjWFBVREZoQTl3YUUwSkpMckhFbXcxdnFNcUJITTZHeFBmTEpCYkI2VzNVNC02MFl4LWZITWZxU3RHX28zdjhHQ1JoYlh2MkwzaUh5QzNqbEx0djFiaTQyWGZZNW1JcnZBOFZwVjJfemVGX285YnpNdWZPcnpUeW5xcDZZMmRSemhEeFJ0LUZhSQ?oc=5",
+   "date": "2026-12-18 03:40",
+   "publishedAt": "2026-12-18T03:40:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude uncovers tens of thousands of wild biological clues across the tree of life - Interesting Engineering",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi - Startup Fortune",
+   "source": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5",
+   "date": "2026-12-18 03:36",
+   "publishedAt": "2026-12-18T03:36:19+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek",
+    "Mistral",
+    "Kimi"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi - Startup Fortune",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Stanford student uses OpenAI’s GPT-6.3 Astra to reconstruct 182 shredded Epstein documents while protecting victims’ privacy - Howl.Link",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aMEZYYkJ0MXhMemhucmx5emlOOTREVzV5SlAySkM0UDE3Z2RqNVp2UVVPWGVKMnJzTWpr?oc=5",
+   "date": "2026-12-18 03:33",
+   "publishedAt": "2026-12-18T03:33:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Stanford student uses OpenAI’s GPT-6.3 Astra to reconstruct 182 shredded Epstein documents while protecting victims’ privacy - Howl.Link",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Flash is the leading open weights model developed outside China - LinkedIn",
+   "source": "LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWd1T3lQZkpKRDR4R09yVkdxRWdsUW5zSFl4Z2E5MmlGcG1VWU1hdjBQbWhFSzEyTWtHTU1oRnNXbVZHOThfNEpKNGNpakI0VUhtR254VHVZMF9RM2ttcGRydzBlVC1QQlpHYi1HWFFzNjVOM1Q5ekxGdzVhTGtKZ3pXVEFGalpxUl9BYTgxT0RlT1k?oc=5",
+   "date": "2026-12-18 03:28",
+   "publishedAt": "2026-12-18T03:28:37+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Flash is the leading open weights model developed outside China - LinkedIn",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Pushes Two Open-Weight Models to Challenge China's AI Lead - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JQ01maTB5aUY2akstUy1MMTBIUUREYUM0bGtIUnJBZFpvV1gxT2ZFM29yTVJYU3hoXzExTExReWNxaEMtNEppM19XajNuSGZPNkZLOXBqNWdhZjgxajU2NTIzcTRpekVhU2RXRzRkOUlCVk1Qcnc?oc=5",
+   "date": "2026-12-18 03:05",
+   "publishedAt": "2026-12-18T03:05:00+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Pushes Two Open-Weight Models to Challenge China's AI Lead - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【03:02 即時新聞】Anthropic (ANT) 大漲 5% 創高，華爾街齊喊買進與高目標價推升行情 - CMoney投資網誌",
+   "source": "CMoney投資網誌",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdE40YmU3U2wzNG4wcUNWMXo2bU0ybHZYeFJBdGtfNzR2SGpTalE4SDdZOG9hdE55LUQxNlJtVjBUcEp1UVhFYVh3WEFaaEsySjVnVHdocHprZlBYNXp4TTMxYko1OWhWQ3JVVXlTc3FpRG5mX1NkZjZFV05sdmI1S2U1R0YwckJpOEs2YTF3?oc=5",
+   "date": "2026-12-18 03:02",
+   "publishedAt": "2026-12-18T03:02:53+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【03:02 即時新聞】Anthropic (ANT) 大漲 5% 創高，華爾街齊喊買進與高目標價推升行情 - CMoney投資網誌",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral releases two open-weight AI models, saying Nano runs on a single H100 - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjZyNzhTWEFTYkFhNUZYN3JrVlJiMkNtVzZ4UnJWYXRiR2Ntdi1RLWFhNmdTNTB4ME9BT1NJd2VadGJGd0dmWnpocVgxTjRrRlV0Tk0wY29DcVlrRy1BbDF0RnZhV3NwVEhzZWNnZjJTampNUGR5TEk3Sk1nSXFMalh3OTNLRW5LeHdCbzFkWmY2NUpVWDh6UC1WanZkVElmMU1GMU9EOFhjSklPY2Mw?oc=5",
+   "date": "2026-12-18 02:58",
+   "publishedAt": "2026-12-18T02:58:32+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral releases two open-weight AI models, saying Nano runs on a single H100 - Superpower Daily",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "銀行放款趨於保守 OpenAI 提高授信額度碰壁 - 聚財網",
+   "source": "聚財網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxb3FGcTdHbC1lb1hZYjhZTUJhUlBnVDViMVM0MGU1cnVnY1VTZUdYRTg5ZW43bDNySk9ielBqalVraEt1ZE9mRmI4ZFU?oc=5",
+   "date": "2026-12-18 02:56",
+   "publishedAt": "2026-12-18T02:56:32+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "銀行放款趨於保守 OpenAI 提高授信額度碰壁 - 聚財網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "date": "2026-12-18 02:53",
+   "publishedAt": "2026-12-18T02:53:08+08:00",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma"
+    }
+   }
+  },
+  {
+   "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia - The Next Web",
+   "source": "The Next Web",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYVloclBCYmZVUEdfWDFPQW5CNm15RklnMmhpVHRKTTBLd3ZBX0VGR3VxYUxaS2xER0RhTmVMTjhhbDItNTlNSWFiNG5mbFQwcVp4MDdveDhGVlhkWkIyb092MllQVWdtU09RZGp0dmtfUFMxV2c?oc=5",
+   "date": "2026-12-18 02:53",
+   "publishedAt": "2026-12-18T02:53:07+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia - The Next Web",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Nano and Flash 5: Pricing and AI Model Features - KarloBag.eu",
+   "source": "KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWxNX2VacVBpU1l4MkxvcUo3cUc5dTRZOFBodm5QSHJLNU9GUjdJMWoxTGRva0l2cTNiQVNSVVJKeTcyOFBwcF9qYlhNcndKRFl5VF9FMHRWNGZjeF8xY0FGS21NeVNfUTJtc01wb1dkSkQwNXN0RHUwb0NBaWYtZTFjcTlDcXl3MnZXeURyQ3RCZXlvQkktLXBIeG8wTmlhTEthTmFqXzRRYnBkNXhaWWRwY08wZ2pmSkNyYw?oc=5",
+   "date": "2026-12-18 02:53",
+   "publishedAt": "2026-12-18T02:53:07+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Nano and Flash 5: Pricing and AI Model Features - KarloBag.eu",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s - WIRED",
+   "source": "WIRED",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tTWNYbEZJTFFxcTZIZk1CWmlHNHpxRUN1dEN5M2JpdlF0WU9hdThsaWxIMlJ6SkEtMGc1bjh1SnhIczZPN2xPTFZ3blF2X1hPaDRrbE9IUDh1bUwtcDFCT0drQlBwWlpNdTdPQWx6TDdrME0?oc=5",
+   "date": "2026-12-18 02:42",
+   "publishedAt": "2026-12-18T02:42:00+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s - WIRED",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+   "source": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5",
+   "date": "2026-12-18 02:29",
+   "publishedAt": "2026-12-18T02:29:37+08:00",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
    ],
    "press": false,
    "heat": 22,
@@ -979,29 +1520,31 @@
    "comments": 0,
    "dupes": 1,
    "also": [
-    "Yahoo"
+    "TechCrunch AI"
    ],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "Gemini Live Duplex 1 發布 首款全雙工模型同時看聽講 - 流動日報",
-     "summary": ""
+    "en": {
+     "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+     "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
     }
    }
   },
   {
-   "title": "OpenAI｜IPO｜傳上市前尋求擴大信貸額度遇阻 銀行憂AI盈利前景 - 香港經濟日報HKET",
-   "source": "香港經濟日報HKET",
-   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNQ1Ywb29QQkU4aEdxOWlOTHhUVm1sOHhKVC15VHRaZHA2Wk51RHl1Q2dsUC1MVWxvc3haQzZRSlZ4UWtQSy1KeWkyb0tKc1NsYmFveEZFMHp4MF8zNkZoMFgtZkEwVlgxWkNTLVFfRWVLekYwOEp0TzlyRG15WXcxNW1vYXB1TUd3SzlYekRqQlBrNGV6a1Z1c051Z2E3cHAwYm9DTW56VzFuQm5wZENaOFY1Zm52MUM1dUtPcTBoNXZjTnQ1M2cyOUJCOTlkeEZ0QXozSGpua1kwWGVISmRTd0o2eGJxa1hsa1ZMTXBuendqY2Vua0ZCTElVS1FTeGdJZ21tV3NsRTZuMnQ3UVVYYXBFaWZnd3VudS0zd3hfdjFLcUZsMjlPVllHVEllazA5WWZoSEp4andjZTRuRjRYOFhRaEVtVDdfY1FVaDNiZzR3elFWMDhuVXB2c0d6UWVnYm42OS1GVjhiaC1IcXB4eEVOQlJORDFibWhJLXB2SG1NV1NWNnhTLWZMbEM?oc=5",
-   "date": "2026-12-17 04:30",
-   "publishedAt": "2026-12-17T04:30:29+08:00",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models | TechCrunch - Howl.Link",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43TmQ1SUhKdEl4QkRnVVJMQUVMS0xpV3lXUHBhWndlY3FHRVpYVHZPQTUwX3poZm1BTGo0?oc=5",
+   "date": "2026-12-18 02:29",
+   "publishedAt": "2026-12-18T02:29:37+08:00",
    "summary": "",
-   "models": [],
-   "tag": "商業",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
    "camps": [
-    "openai"
+    "other"
    ],
    "press": false,
    "heat": 14,
@@ -1012,23 +1555,269 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "zh",
+   "lang": "en",
    "i18n": {
-    "zh-TW": {
-     "title": "OpenAI｜IPO｜傳上市前尋求擴大信貸額度遇阻 銀行憂AI盈利前景 - 香港經濟日報HKET",
+    "en": {
+     "title": "Mistral takes aim at China’s open AI dominance with two new models | TechCrunch - Howl.Link",
      "summary": ""
     }
    }
   },
   {
-   "title": "EBorgnia claims OpenRouter’s crown for a new DeepSeek v4.1 Flash deployment - Digg",
-   "source": "Digg",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5mbW1fVWlrX01pLXB0aU10Y3pLUnh3ZFRHbFo3Wk40U1pqRkEzVHEwQjFCWlhWNFpaX29oUXlKcWRHQQ?oc=5",
-   "date": "2026-12-17 04:27",
-   "publishedAt": "2026-12-17T04:27:22+08:00",
+   "title": "Arena’s expanded Tool Use Index ranks Anthropic’s Claude models highest - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WUlJZOW1YTlpxTXVGUEtqQjF5eFVwcXdXV0dLcjdjZEJURmVZV0lOLU5aaHM2Wm5zU3hvMnlhcE14bUJXTGE0YlZGYnJad3pqNV85cEY4NnlXSUNtWjRzMklzaXdXN3oyenU0bUNOMA?oc=5",
+   "date": "2026-12-18 02:28",
+   "publishedAt": "2026-12-18T02:28:18+08:00",
    "summary": "",
    "models": [
-    "DeepSeek"
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Arena’s expanded Tool Use Index ranks Anthropic’s Claude models highest - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGVlNG91d1pqNkNVbHgwQkxSLXlGVEE4OHJaWDEzZDRQSEk5V3JHZlJPYlRKWFFIYXV6NVdHWDR5V0dySllYd0xuYXZvVExrcWtnQkxQUTZEby1mM2h6NHVCOHhwNmZoLUV3bE1vTFdyUURwTHVTdlFXZTN3bnE1amFtMTkyS0k5TkRPOWZCMndIQQ?oc=5",
+   "date": "2026-12-18 02:23",
+   "publishedAt": "2026-12-18T02:23:03+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta - Unite.AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "date": "2026-12-18 02:12",
+   "publishedAt": "2026-12-18T02:12:25+08:00",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu"
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Builds on Nvidia to Beat China’s Open-Weight Models - www.trendingtopics.eu",
+   "source": "www.trendingtopics.eu",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmOHNRNE16NEh5N2hvRDNCNlpteTdBMHRzTkY5MHN3d1ZfbWRFMXBxMTZJTGdqcm5hOUZSOXlRZzEyRmZDUGxmbXYwby1EQWhuU0w5UmxMb1JlQXd5dVJIWTduaHpqQmdLYXZnWGJodTMtbTFkSlRGZHVCV3k?oc=5",
+   "date": "2026-12-18 02:12",
+   "publishedAt": "2026-12-18T02:12:03+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Builds on Nvidia to Beat China’s Open-Weight Models - www.trendingtopics.eu",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "date": "2026-12-18 02:09",
+   "publishedAt": "2026-12-18T02:09:35+08:00",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "google",
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Lovable now lets you vibe-code native iOS and Android apps",
+     "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    }
+   }
+  },
+  {
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "date": "2026-12-18 02:00",
+   "publishedAt": "2026-12-18T02:00:31+08:00",
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "summary": "The same model powering Muse's voice interactions is now available to developers."
+    }
+   }
+  },
+  {
+   "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
+   "source": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
+   "date": "2026-12-18 02:00",
+   "publishedAt": "2026-12-18T02:00:08+08:00",
+   "summary": "Claude can also now live translate a conversation with another person",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 22,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "TechCrunch AI"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
+     "summary": "Claude can also now live translate a conversation with another person"
+    }
+   }
+  },
+  {
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
+   "date": "2026-12-18 02:00",
+   "publishedAt": "2026-12-18T02:00:01+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "NemoChonk Flash vs Qwen 4 Max: 262K Output or Video? - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVdkTlVrWGc3MGE3TXdHWEhHZWpWV2FqaHNxYzZaaUtjLUloZTQ5WjVVNW1Ldzh4NEw4TkhjajlwNEpFbWRBZkZiSDNlQ2x0dzRac2VDUU1qWjREQWZ1SE5adE1GRzZNWUVBMlJGSEFXNWgyNzU2c2FvMk1ZNjlfcEMzS3U?oc=5",
+   "date": "2026-12-18 01:55",
+   "publishedAt": "2026-12-18T01:55:15+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
    ],
    "tag": "產品發表",
    "camps": [
@@ -1046,110 +1835,17 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "EBorgnia claims OpenRouter’s crown for a new DeepSeek v4.1 Flash deployment - Digg",
+     "title": "NemoChonk Flash vs Qwen 4 Max: 262K Output or Video? - OrcaRouter",
      "summary": ""
     }
    }
   },
   {
-   "title": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race - Stocktwits",
-   "source": "Stocktwits",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0tUSnRxQnktejdEUVlYOVF5WG9DYXBhcWZUb29na1p5NHRhS2VhOFhOc0tUR1h2SzVCTWxHa0Q0XzloWmM2SzBXV1YtR3J2TkpuTDZRUVJRMU41d3ZRa3VvOHdGcVljQWJhQXdvTFpMel9DQVFUcFFUOGlUSGw0OWFJamQ2UDN1eHh1QnVUVUxJWEtTVFhMOXprQm9NRW8tZE4xN3VodW9ndDJHUEhvRFZlTU43OERCZHBrdlhzR0RaRTdSWURQX21sZWJVd1BrMFE?oc=5",
-   "date": "2026-12-17 04:24",
-   "publishedAt": "2026-12-17T04:24:40+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race - Stocktwits",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepMind debuts Gemini Live Duplex 1 that sees, listens and talks at once - MLQ.ai",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb2luT2ZFUTJSd1A0cF9WUmFmMVZ5eFNmYnBqcjRNODJNXzllVGk3Y0UzRjBxeVl6bkJFZHJTclR3eXJtVXc3WHR5S19IMV9aY01vcEU1V1RwYnM2bmlEeGtXUVg5N0RzTDdCUTQ0M0hsOTFWQnZicTFITUZ4MDFYYlVBLWI2NmxDZ0VZbWRSUnQwVHdHX3Y5N1FZa0JtbHVfUGFzQ25ESFo2U2EzMVJvd3pLc05IcnowdEE?oc=5",
-   "date": "2026-12-17 04:24",
-   "publishedAt": "2026-12-17T04:24:20+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepMind debuts Gemini Live Duplex 1 that sees, listens and talks at once - MLQ.ai",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google發布最強網絡安全模型Gemini Titanium - 信報網站",
-   "source": "信報網站",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPa3FfaXE2QnBBd2JXVnN5VlpSYnlBQ0k5SVRTN0VmREdiNG14MG5BZzNtYURIc0hFd3B5dDFjVGwwZktJNUhGRWpMV3BrMkNJYVpkejNyZTNvQXFhOTlreXAwaUxGdVNzTFd5SGE3SWtsY1cxa1NIbEF4ZnNCV29PUzUwVHplSUdJRmdfSWdpTHZVZU5rdGFUYmtfWUktbmxxVkVONWdjbGtkOGFMMkJkaEk5QjkwZHE1SDhiU2hlWXFBUUg3cjl4UmEtWG8zTkZoNXRqN1pVYXYtd196LWRBWFE2bVZVeWdLNjNmdXVldDBXQ20wd3Q1NjVNRHc?oc=5",
-   "date": "2026-12-17 04:06",
-   "publishedAt": "2026-12-17T04:06:38+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Google發布最強網絡安全模型Gemini Titanium - 信報網站",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks - The Decoder",
-   "source": "The Decoder",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3laTm9Kc3FpTTRQd1o3Ty03SDhOd1ZFeWtFVzV1U21BNXRvelFpYmx4V1RfUFlscUdXQzllWUpuWTVNZG5yelB2YUp6WDlYSHBhNENfX3htMTJoYlpnZ25OTEtJeThaWGMxakotZlE4bFhVOEJVSTNMT0haRVZlSmZMaE5hWE5jcEJzdWgxTFdYMllfNk91azlHZmlTT0xKeVl2R1lMdFpNQWpfbk9uZGJDd1lLTHM?oc=5",
-   "date": "2026-12-17 04:00",
-   "publishedAt": "2026-12-17T04:00:42+08:00",
+   "title": "Box and Anthropic expand partnership to let Claude agents work securely across enterprise files - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fb0p6MEpydDkzUnNYS2JRRTdQN21aM1ZaTm9pNmpYMHl1RlRnY1ZzcXBtQlE5ZlZTYUNWQkhLUDJ1RTM0WUZ0dFVPVkxLdmxrZVdMdTZ4WnZIejB1dXlld2o3NHFmUGlodm9mUmJOTTlKWDd2aGlXOG10QXZBTHc?oc=5",
+   "date": "2026-12-18 01:53",
+   "publishedAt": "2026-12-18T01:53:59+08:00",
    "summary": "",
    "models": [
     "Claude"
@@ -1170,690 +1866,8 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks - The Decoder",
+     "title": "Box and Anthropic expand partnership to let Claude agents work securely across enterprise files - Crypto Briefing",
      "summary": ""
-    }
-   }
-  },
-  {
-   "title": "ANT Anthropic, PBC - 【即時新聞】防範AI駭客攻擊需升級加密技術！微軟(MSFT)等系統倉促更新恐釀當機- 股市爆料同學會 - CMoney",
-   "source": "CMoney",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wVlpBLUVFZVhlZ0NnX3J0R2JGWjYxaEt6d1U2Z25fSF9VZVRBd2UwZHRhaGJTSEpraXJ1MEpDZzQ0cktmb0J1SXAwUEszbndmdVloRHNJWng?oc=5",
-   "date": "2026-12-17 03:58",
-   "publishedAt": "2026-12-17T03:58:38+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic",
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "ANT Anthropic, PBC - 【即時新聞】防範AI駭客攻擊需升級加密技術！微軟(MSFT)等系統倉促更新恐釀當機- 股市爆料同學會 - CMoney",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "與美國聯邦貿易委員會達成和解後，Google 政策大轉彎，將允許學校停用搜尋中的 AI 功能 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EY3I2Z0tYQVZYT3I4QVJGQ2g0d2lhQ1QtcUZWYTVKSWZjZHdYVnlTaGxlT2lBRkVibEM5ZWdjUmgxNU84TFBZSW41WUx6anR4UmRiaXlYelU3NjlDc0tMNUNpT2E4WWtyS0xNTzk5aFo2RFdvajlOLS13?oc=5",
-   "date": "2026-12-17 03:55",
-   "publishedAt": "2026-12-17T03:55:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "與美國聯邦貿易委員會達成和解後，Google 政策大轉彎，將允許學校停用搜尋中的 AI 功能 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "date": "2026-12-17 03:13",
-   "publishedAt": "2026-12-17T03:13:34+08:00",
-   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-   "models": [],
-   "tag": "安全",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-     "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-    }
-   }
-  },
-  {
-   "title": "Google's Gemini Titanium found 140 unknown Chromium flaws - Dealroom",
-   "source": "Dealroom",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEFHdlViWnppYm5JZWd1WTFYdkZBcTNmUlAyakhoNGRPN284ZFhUM2ZNZExLWjhWbWZGNWx6OXNUa01RaXl4OVZhSHdmdm5ZeUt0R1dGQkpBZERzU1RETEFxeGhwcTF0Q2lBTzlzdE5OTWVia2tNcUdaRGdBMDRJWkdyakxBZXVBbHlTZlJkRUg5VjBDQmc?oc=5",
-   "date": "2026-12-17 03:10",
-   "publishedAt": "2026-12-17T03:10:52+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "商業",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google's Gemini Titanium found 140 unknown Chromium flaws - Dealroom",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden - The Decoder",
-   "source": "The Decoder",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1lhUVV3ZlVPUzFGaC1NYzhHazB6WU53bzhsRXl2RXlDeTVqTU14bG1QVzl5ZmhmakVtY09IS2RNX1FhUkJFSmRudFpQSEtCNFdQU0JLQUhvTnJCR2xSTUwwaHVwLVFZdVdzNl9TQm83WkMxX1YwbE1HMmNNY3JPSEdNRDhMa3ZyWnUtYUpYdnhtM3NFUTk0aHpwRkhSdjF5QTlwaEo2NmtxNldkekd0MEFYUmc2emI4NXBNNmg4V3I1Z1YySmNvMHhR?oc=5",
-   "date": "2026-12-17 03:02",
-   "publishedAt": "2026-12-17T03:02:15+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden - The Decoder",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI 的 Skydive、黃仁勳的（其他）風波，以及 2027 年的中國- 12/16/26 | 純音訊｜Squawk Pod - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Mcm1BRTRGOWJWSFA0Y0xhbXJuNjRwdWI2TG5hVEZfTWgxRjFnMXBLQTd4SF93YncteXB6YzFCWERYNmU0a3VFTzEyUlRuejQtYUVBUVY5ZFJESVU4OGNJZ2p6RQ?oc=5",
-   "date": "2026-12-17 02:59",
-   "publishedAt": "2026-12-17T02:59:55+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "OpenAI 的 Skydive、黃仁勳的（其他）風波，以及 2027 年的中國- 12/16/26 | 純音訊｜Squawk Pod - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "The Information: Lutnick Delayed OpenAI GPT-6.2 Release Over Cybersecurity Risks - Hokanews",
-   "source": "Hokanews",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmVFeWNFMzlncHdKNThIdU9LRHJGX1pFeW84bmI3c19zaEEzdVZ3aUtWU1plaV9yQzBIcjhzTkZwVWxDal9NczR1V3g3TnQ3cmszblJWdHFhVm1XclgzeE1nUGRueE0yRUZiM28wSC0yX3l5MXgxMlBLbVd4UDE2Rkdn?oc=5",
-   "date": "2026-12-17 02:56",
-   "publishedAt": "2026-12-17T02:56:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "The Information: Lutnick Delayed OpenAI GPT-6.2 Release Over Cybersecurity Risks - Hokanews",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
-   "source": "Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZ0paT3dDNFVCbmVOM3hZcGpOZTJibUJhN29uR3NrS21meU5YcDZJWk1vazl6QkJ5b3cybktWN3FDUWc3MnVZRy1kNW8?oc=5",
-   "date": "2026-12-17 02:52",
-   "publishedAt": "2026-12-17T02:52:42+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Helped Find Over 100 Zero-Day Flaws in 48 Hours - Aktualita.co",
-   "source": "Aktualita.co",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Dc0diUlcySjJZNU1XelJ3U09DbFVfUGgyLV8xTGZrY195ODV6Z1FubURfV243VEVKQ3Jta3I0dUdZOV8zZUtTekoxSll0ckJEYndEeENEUXV5dnNjSHR1RERMRkh0ZGx1RGNwNDlBZkFXUGFxWVJN?oc=5",
-   "date": "2026-12-17 02:51",
-   "publishedAt": "2026-12-17T02:51:10+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Helped Find Over 100 Zero-Day Flaws in 48 Hours - Aktualita.co",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
-   "source": "hi-Tech.ua",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjN5a0ljMExNaGZyZWtjNUFBRUczd2I4Z0tUTE9uOV9xZEZwWnE1M3IzamlKUTU2OUJNQ2tOZGVUREx5dTNRSVUxaXZXOW00bjM1Z0NHNE5zWVM5VFhEbHhTV0EtdnhUSGY2S0h3VTV5Mm11OVdXODFEMUlXZXVhX2c5R1d3NGpZSnU2YUx6T01qX1JaaE9yTkZiR0pLUHN6?oc=5",
-   "date": "2026-12-17 02:48",
-   "publishedAt": "2026-12-17T02:48:51+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "卡巴斯基：97%企業將關鍵業務營運押注於大語言模型 (LLM) - - IT PRO Magazine",
-   "source": "- IT PRO Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90MnRxNUFhekJvRGFDMzlkLXE1ZGhPemZIRzNOR0pQUUlDZkN3RXBDay1tZ3MzVXljU2ZzVzdaOTd0VGNvd2tEMFBMUy1UM0dZT1l6eEo4UGktS0hhWl9Tdg?oc=5",
-   "date": "2026-12-17 02:40",
-   "publishedAt": "2026-12-17T02:40:37+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "卡巴斯基：97%企業將關鍵業務營運押注於大語言模型 (LLM) - - IT PRO Magazine",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "date": "2026-12-17 02:30",
-   "publishedAt": "2026-12-17T02:30:00+08:00",
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "You can talk to Muse on Meta’s AI smart glasses now",
-     "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a"
-    }
-   }
-  },
-  {
-   "title": "Anthropic：AI倘失控須政府介入倡7項政策原則 強制科企引獨立監管 - 信報網站",
-   "source": "信報網站",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmNfN1RNenZhalpDamRIYlpOT0U0VVJZbHJzeDhLR0oxYmFpancyeXZ4VXk0UUdBQUN4WEI3TVhVdWhleUZnY2ZWM3B5b21Oc2pfWTI5MXdOQnZ0TTY5eTdVZXZZb3F3NjlzRVViWGJfT2xVa0tSRmhkUlNMZzBDQzIwQ3hBQTNEWnhqY0ptOE9ESm5SZzhlZXd6NUJwX29KQTBaMlVwM0NFMTlURDdXdG9NcnhZa3A5c29xd2NtOW41U0JjLWZnTTI5eUJaNTZrNExfUGhGRmRSOHBGdHFj?oc=5",
-   "date": "2026-12-17 02:27",
-   "publishedAt": "2026-12-17T02:27:25+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "政策",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 22,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic：AI倘失控須政府介入倡7項政策原則 強制科企引獨立監管 - 信報網站",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google Launches Gemini Titanium, Its Most Powerful Cybersecurity AI Model - أراجيك - Arageek",
-   "source": "أراجيك - Arageek",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVMwWWlCendwRjRkcFZFX21JSTJqcGp5bm55SEJQRU9sSEFka1A4R2NqT2NsbWhFQkNkVXkteldJZnlrZUhNc05YVlg2SlBRblU2VXUtT19pX01qdkZhVnRvQ19QYlVVUHliSW5VdVJuN21Gb3VtaklLaUlwUzhBLXFiLW1Na3BvQ1Y5RlhyUVVBdGpXbmExWDZDS3VBeHRQ?oc=5",
-   "date": "2026-12-17 02:26",
-   "publishedAt": "2026-12-17T02:26:28+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google Launches Gemini Titanium, Its Most Powerful Cybersecurity AI Model - أراجيك - Arageek",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google launches Gemini Titanium, a cyber model kept to vetted partners - Business Upturn",
-   "source": "Business Upturn",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkdFTGlLb21aOWRDbmhvNEpPUF9zZDBKbllSNGpVbkZHcHdxMy1RdE5zdWFFQ3VrQ3l2LXR4NWFtVHdsZmdhVnZnMGx3YUd5VGRIU1JlRWxNZ0tOSWZiYzlMNy1hV3dCV1FCMHB2LXQtcXZxZnBQQ2lidFBvTmFOY3E0MEpmN0JzSUQ4aDluUzN3MGZzaThVMjdvWjhwQTQtdFV4c1dIeUk2RXpH?oc=5",
-   "date": "2026-12-17 02:25",
-   "publishedAt": "2026-12-17T02:25:49+08:00",
-   "summary": "",
-   "models": [
-    "Gemini"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google launches Gemini Titanium, a cyber model kept to vetted partners - Business Upturn",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "date": "2026-12-17 02:20",
-   "publishedAt": "2026-12-17T02:20:59+08:00",
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris ",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google scraps plan to force schools to allow AI summaries to use search",
-     "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris "
-    }
-   }
-  },
-  {
-   "title": "OpenAI’s Skydive Controls Macs by Voice Up to 26x Faster - JournalArta",
-   "source": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0NZNU9qZTZPNFRfZGcxbWp2WHRMSVNPdmd0NEFUNVdEMkVXVWlHWGFHcVNlb2tMUHVqTjVLU2Vpdkp6Qy1kYW5PVkYxTTFWOXB1bkhDNjRLLUJhU1dRUnZaM1VzQl9nN2doSDZSbUJOd3hwMVNSa09LVk5BZlg3bkNzOFN2X1BNbXc?oc=5",
-   "date": "2026-12-17 02:18",
-   "publishedAt": "2026-12-17T02:18:34+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI’s Skydive Controls Macs by Voice Up to 26x Faster - JournalArta",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Clinical AI Agents Need Constrained and Traceable Workflows - Bioengineer.org",
-   "source": "Bioengineer.org",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXk4QjVGaGFkQkZpVzBFNGJWOUIzMlVmQWNvNjNLVWhIWVFVcWdOaUR3RVlxOUsycXN1cUZFdlpkdHhRNUhjcDBHYXZRWTg1VFpFNlVFMzVtazRGR2VVVVJZZHBqZ2FYTElIMDNGeHhJZEtuaG00RUE4RnIxZTFZNU5nUzlOZDUzamlzSA?oc=5",
-   "date": "2026-12-17 02:16",
-   "publishedAt": "2026-12-17T02:16:14+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Clinical AI Agents Need Constrained and Traceable Workflows - Bioengineer.org",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "date": "2026-12-17 02:00",
-   "publishedAt": "2026-12-17T02:00:00+08:00",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-     "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-    }
-   }
-  },
-  {
-   "title": "Anthropic Launches Claude for Outlook Across All Paid Plans - Unite.AI",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenppLUpycS1YTW5mRXY0WlBlRVlhaVNLN1hEQ185MG1aZ25hdWRhQzRyd2t6NDZORUp5ZDRCTFNWSEhnMFdFZkZpd0V2Z0ZaX3NFZ2I3UlE1cm9iQzFsZVV6c3lNWlB2U1ZBeUJFUlNMbWlsYjNielhKZ1hENk9LU0NCQkg4RXBp?oc=5",
-   "date": "2026-12-17 01:55",
-   "publishedAt": "2026-12-17T01:55:05+08:00",
-   "summary": "",
-   "models": [
-    "Claude"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Anthropic Launches Claude for Outlook Across All Paid Plans - Unite.AI",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic 力挺的 AI 裝置標準獲 AWS、甲骨文、英飛凌加入，安謀股價大漲 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vY0tLZkZzTTVTakZtMXRrcXp6UDdoT2pIU2g4cl9CQmdLM1h6anN4UVFwZlh1b2g2OXZVWERYaHBad2dHN3NSaVhrVjRMVWhTV0t5UnFtQ2tRZFVLRlpCR2d3b0VaRDZmVElUMlNLaHh4YjRRSEoyTGZR?oc=5",
-   "date": "2026-12-17 01:55",
-   "publishedAt": "2026-12-17T01:55:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic 力挺的 AI 裝置標準獲 AWS、甲骨文、英飛凌加入，安謀股價大漲 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "OpenAI Bets Simplicity Will Sell AI Agents as IPO Clock Ticks - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nbzhiUzFqc2ZubnhicU56UkROYnV6cnhQSVZlTW5tNmNXdnpPVGxUaHFpOFNYd2tRdVd4el9XLUVWQm9SbjltZDljRXJjTGEySGFBY01ISXExck9NNjlCaGNLMDE3U3dZRmwzMDBrcEhlUjBOcWc?oc=5",
-   "date": "2026-12-17 01:55",
-   "publishedAt": "2026-12-17T01:55:00+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI Bets Simplicity Will Sell AI Agents as IPO Clock Ticks - BigGo Finance",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "date": "2026-12-17 01:39",
-   "publishedAt": "2026-12-17T01:39:53+08:00",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "google"
-   ],
-   "press": false,
-   "heat": 14,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-     "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
     }
    }
   }
