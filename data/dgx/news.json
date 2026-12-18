@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-18T06:22:51.944050+08:00",
- "edition": "2026-12-18",
- "count": 8,
+ "fetchedAt": "2026-12-19T06:27:37.834094+08:00",
+ "edition": "2026-12-19",
+ "count": 7,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -24,10 +24,80 @@
   "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 8
+  "nvidia": 7
  },
  "byLine": {},
  "items": [
+  {
+   "title": "What is a DGX Spark?",
+   "source": "YouTube · Jake Learns AI",
+   "url": "https://www.youtube.com/watch?v=8cuj_QZ4veg",
+   "date": "2026-12-19 06:08",
+   "publishedAt": "2026-12-19T06:08:11+08:00",
+   "summary": "NVIDIA’s DGX Spark is a tiny desktop computer built to run AI locally. We take it apart in 3D to see how the GB10 chip and 128 GB of shared memory work together. The gear in this video: NVIDIA DGX Spa",
+   "models": [
+    "DGX Spark",
+    "GB10"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/8cuj_QZ4veg/mqdefault.jpg",
+   "views": 66832,
+   "comments": 569,
+   "dupes": 48,
+   "also": [
+    "YouTube · WikiWayne",
+    "YouTube · XILXIL Shop",
+    "YouTube · AINewsDaily",
+    "YouTube · AI Circuit 20",
+    "YouTube · Suntiwong Sahairak",
+    "YouTube · Easy AI Stack"
+   ],
+   "lines": [],
+   "score": 1096,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "What is a DGX Spark?",
+     "summary": "NVIDIA’s DGX Spark is a tiny desktop computer built to run AI locally. We take it apart in 3D to see how the GB10 chip and 128 GB of shared memory work together. The gear in this video: NVIDIA DGX Spa"
+    }
+   }
+  },
+  {
+   "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start - Tom's Hardware",
+   "source": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQWDdEOU9FZGJLWURoeU9NMTl5bWg3c1dWcGE5a1NBa2VxejJKVDdrU2pDaEM2cGpEc18yblpYRnNQTG5TMzI2Z0hUS0U3SkZlVFF4ZXZYTWpKUHlBdXNjVXdQT3YzTldBVV9ValNkVzQ3eFVUbC12d0JiZmFiMXNkYXNaZng0d1UyakptR2VFb01UQmhaVVM2MHV2SFlDV21ibzJwVmhoWEtiM2JnMlNLV1JFUGN5c2dXYW95QTZPT0hkd29TendsSHY5eXZka1lMUUdWY2F1d2ZlajYtN2tyVVRUQmJEU3MzMzJ2ZkhvcWxMUERDN3k0YUFYaWQ5LTlmQkF6MmJMOUxYVHp4OUduNnkwaGdobEpFSmRISmJJMktKd0puN1BTekFMSkxSbVVibEIteXdReF9PdDUtVjVVb2pJR0pHVUhOa2tOeVpjcVNxLWRZdWc?oc=5",
+   "date": "2026-12-18 23:15",
+   "publishedAt": "2026-12-18T23:15:59+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start - Tom's Hardware",
+     "summary": ""
+    }
+   }
+  },
   {
    "title": "DGX Spark 上的 NemoChonk：Mistral 5 Nano 執行所需條件 - OrcaRouter",
    "source": "OrcaRouter",
@@ -43,7 +113,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 23,
+   "heat": 19,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -74,7 +144,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 15,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -87,44 +157,6 @@
     "en": {
      "title": "NemoChonk on a DGX Spark: What Mistral 5 Nano Needs to Run - OrcaRouter",
      "summary": ""
-    }
-   }
-  },
-  {
-   "title": "¡POR FIN! 😍 me encontré una DGX Spark de NVIDIA con 128GB de RAM",
-   "source": "YouTube · DrogaDigital",
-   "url": "https://www.youtube.com/watch?v=TkSyMBBhMPw",
-   "date": "2026-12-18 05:16",
-   "publishedAt": "2026-12-18T05:16:36+08:00",
-   "summary": "Hola! Nuevo Video! 🙌 Apóyanos Si este video te resultó útil o entretenido, puedes apoyarnos con los SUPER THANKS de YouTube 🎉 Hazte Miembro del canal y obtén beneficios exclusivos: https://www.youtube",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "影片",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/TkSyMBBhMPw/mqdefault.jpg",
-   "views": 48025,
-   "comments": 457,
-   "dupes": 47,
-   "also": [
-    "YouTube · Knowix",
-    "YouTube · srnetsec",
-    "YouTube · Local Inference",
-    "YouTube · ASUS USA",
-    "YouTube · Suntiwong Sahairak",
-    "YouTube · SINO GULF MEDIA "
-   ],
-   "lines": [],
-   "score": 826,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "¡POR FIN! 😍 me encontré una DGX Spark de NVIDIA con 128GB de RAM",
-     "summary": "Hola! Nuevo Video! 🙌 Apóyanos Si este video te resultó útil o entretenido, puedes apoyarnos con los SUPER THANKS de YouTube 🎉 Hazte Miembro del canal y obtén beneficios exclusivos: https://www.youtube"
     }
    }
   },
@@ -143,7 +175,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 21,
+   "heat": 17,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -174,7 +206,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -205,68 +237,6 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 20,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic 出手替 TeraWulf 付債息｜NVIDIA 叢集精靈直上 8 台 DGX Spark｜產業精選 12.17 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "實測 NVIDIA Sync 0.162 新版叢集精靈，可擴大到 8 台 DGX Spark，4 台可直接接成環狀 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RMzZJeWJMN3JWN0otbnhCZnQ3ZVFZMFlfTHM0TEIxOHpPcFFNQ0JGd19EbURzWnYyLUphczM3VzdqMm5xaGlncWFEdWdBTlREWEtpa0Vqd1AtYlJ1UmJJdlNKUmt0bEJFWFNZYWlNR29oeWNmWFdVck00cjl5dw?oc=5",
-   "date": "2026-12-16 18:30",
-   "publishedAt": "2026-12-16T18:30:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "實測 NVIDIA Sync 0.162 新版叢集精靈，可擴大到 8 台 DGX Spark，4 台可直接接成環狀 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek V4.1 Flash 1214 雙 DGX Spark 實測：能力與1017 打平，擋得住工具結果裡的假指令 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54enMwQjRtWkRhYThhR3J5ekdmbTd0WlRYLWs1VlZZdnRfMHNOWko3aXlwNE9PNDB2M0VSeEF6d2k4cFdYVkg1SVpINjdTc0YyU1pNamVWN2ZpeUVqVlVLMnFCUzVhYlI4Vl9GR2JESnhuMlNFZUQw?oc=5",
-   "date": "2026-12-16 08:50",
-   "publishedAt": "2026-12-16T08:50:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
    "heat": 16,
    "image": "",
    "views": 0,
@@ -278,7 +248,7 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "DeepSeek V4.1 Flash 1214 雙 DGX Spark 實測：能力與1017 打平，擋得住工具結果裡的假指令 - https://cyberq.tw/",
+     "title": "Anthropic 出手替 TeraWulf 付債息｜NVIDIA 叢集精靈直上 8 台 DGX Spark｜產業精選 12.17 - https://cyberq.tw/",
      "summary": ""
     }
    }
