@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-19T06:27:37.834094+08:00",
- "edition": "2026-12-19",
- "count": 7,
+ "fetchedAt": "2026-12-20T06:32:09.262304+08:00",
+ "edition": "2026-12-20",
+ "count": 3,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -20,24 +20,23 @@
   "acer": 0,
   "hp": 0,
   "msi": 0,
-  "dell": 0,
+  "dell": 1,
   "lenovo": 0,
   "gigabyte": 0,
   "microsoft": 0,
-  "nvidia": 7
+  "nvidia": 2
  },
  "byLine": {},
  "items": [
   {
-   "title": "What is a DGX Spark?",
-   "source": "YouTube · Jake Learns AI",
-   "url": "https://www.youtube.com/watch?v=8cuj_QZ4veg",
-   "date": "2026-12-19 06:08",
-   "publishedAt": "2026-12-19T06:08:11+08:00",
-   "summary": "NVIDIA’s DGX Spark is a tiny desktop computer built to run AI locally. We take it apart in 3D to see how the GB10 chip and 128 GB of shared memory work together. The gear in this video: NVIDIA DGX Spa",
+   "title": "Mistral 5 Nano vs Qwen4 35B vs Qwen3.8 Flash-Next: DGX Spark vs M5 Ultra",
+   "source": "YouTube · Sha The IT Guy",
+   "url": "https://www.youtube.com/watch?v=SD6_uQQ9eMU",
+   "date": "2026-12-20 05:40",
+   "publishedAt": "2026-12-20T05:40:45+08:00",
+   "summary": "Mistral 5 Nano (95B, ~7B active) vs Qwen4 35B (3B active) vs Qwen3.8 Flash-Next (125B, 6B active). Which is smarter, and which runs faster on NVIDIA DGX Spark and Mac Studio M5 Ultra? 🧠 Knowledge (Art",
    "models": [
-    "DGX Spark",
-    "GB10"
+    "DGX Spark"
    ],
    "tag": "影片",
    "camps": [
@@ -45,25 +44,57 @@
    ],
    "press": false,
    "heat": 100,
-   "image": "https://i.ytimg.com/vi/8cuj_QZ4veg/mqdefault.jpg",
-   "views": 66832,
-   "comments": 569,
-   "dupes": 48,
+   "image": "https://i.ytimg.com/vi/SD6_uQQ9eMU/mqdefault.jpg",
+   "views": 81550,
+   "comments": 651,
+   "dupes": 45,
    "also": [
-    "YouTube · WikiWayne",
-    "YouTube · XILXIL Shop",
-    "YouTube · AINewsDaily",
-    "YouTube · AI Circuit 20",
-    "YouTube · Suntiwong Sahairak",
-    "YouTube · Easy AI Stack"
+    "YouTube · Multi TechNews",
+    "YouTube · GREFF - криптокотел нового поколения",
+    "YouTube · EMAVERSE",
+    "YouTube · AI Tech Shorts Daily",
+    "YouTube · Blood, Sweat & Gold",
+    "YouTube · BivoTecholit"
    ],
    "lines": [],
-   "score": 1096,
+   "score": 1278,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "What is a DGX Spark?",
-     "summary": "NVIDIA’s DGX Spark is a tiny desktop computer built to run AI locally. We take it apart in 3D to see how the GB10 chip and 128 GB of shared memory work together. The gear in this video: NVIDIA DGX Spa"
+     "title": "Mistral 5 Nano vs Qwen4 35B vs Qwen3.8 Flash-Next: DGX Spark vs M5 Ultra",
+     "summary": "Mistral 5 Nano (95B, ~7B active) vs Qwen4 35B (3B active) vs Qwen3.8 Flash-Next (125B, 6B active). Which is smarter, and which runs faster on NVIDIA DGX Spark and Mac Studio M5 Ultra? 🧠 Knowledge (Art"
+    }
+   }
+  },
+  {
+   "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR21yZE9lNWo5XzNUQWgzVDN4YlhqRVEzQlRtbFo1Mk1adGN6eU1jWF9UeFFjNnI3N01MU0dpU25saGoxRXA4SFFLdnJLcmV1VENuY3YydFRmSy1QRmVyZlhsdy01dmw5bXk1aEt1eVg1Nmd5U1pUWTdxUE1kTkFSQ25aN0V6Y3B0akU2d1dZMWdRcWtkZ3pWeDJSVFNLcUx6SU9QVGJxZ2lDNnpwRHN4c0wwNmlpRGxZM19WSHVvQVFMSG91NGNYSDJ3?oc=5",
+   "date": "2026-12-19 20:54",
+   "publishedAt": "2026-12-19T20:54:23+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "Pro Max with GB10"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 - Superpower Daily",
+     "summary": ""
     }
    }
   },
@@ -82,7 +113,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 10,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -94,161 +125,6 @@
    "i18n": {
     "en": {
      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start - Tom's Hardware",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DGX Spark 上的 NemoChonk：Mistral 5 Nano 執行所需條件 - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4aE1oSDQ0Sjc5SUxCaGxJb01leFRWNzQ3QWJxNDZBekY4VnRla2hYRDh6WmROcEJuQ0RDU0xhdkdqS184a0N5S0Y1aDMxRldCaTcxaS1PakFQZ3N4bWh6dks3MHNkNjNoZWpSRWdEMG0tUTRSenlOelF1cw?oc=5",
-   "date": "2026-12-18 05:20",
-   "publishedAt": "2026-12-18T05:20:32+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 19,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "DGX Spark 上的 NemoChonk：Mistral 5 Nano 執行所需條件 - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "NemoChonk on a DGX Spark: What Mistral 5 Nano Needs to Run - OrcaRouter",
-   "source": "OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ET2JtT3RhYlBTcUI2M0Y5YVZ3LW5BWHBOVEtqZ2laeVR3NDFBNVlYQTFFM1lUNTNYbEJ4SENtalBKbGlEaXRXRlZ5dWRjQnB1YTdQeEdvZ0phRlQ5ZWx0NFFFVXlqcE1FWnNkRFNTVjdKQjQ?oc=5",
-   "date": "2026-12-18 05:20",
-   "publishedAt": "2026-12-18T05:20:32+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 11,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "NemoChonk on a DGX Spark: What Mistral 5 Nano Needs to Run - OrcaRouter",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
-   "source": "Hardware Busters",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
-   "date": "2026-12-17 18:21",
-   "publishedAt": "2026-12-17T18:21:47+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 17,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "地端 AI 大加速：NVIDIA SoloSpec 在 DGX Spark 實測，寫程式快 7 倍，寫文章只快 2 倍 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TMDBUZG4zMmdMcEVzRlVyYU1MNktrLTNlZEN2YlhzVzdqd3Y5cFBhQ0tVRGVMS1pNZUNpdWlsLWRuX2p1UTd5eWxVeGxoSTVMWmtMNkFWQnlmVDhSNFpSM1BRZVRwNXVuUXdSY1hlOVVFQQ?oc=5",
-   "date": "2026-12-17 08:30",
-   "publishedAt": "2026-12-17T08:30:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "地端 AI 大加速：NVIDIA SoloSpec 在 DGX Spark 實測，寫程式快 7 倍，寫文章只快 2 倍 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Anthropic 出手替 TeraWulf 付債息｜NVIDIA 叢集精靈直上 8 台 DGX Spark｜產業精選 12.17 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XY05UeGZpVkNUU0RBT0I5bGwyd3hUdy1RZGZZN0J0RVhMOHBZeXpjMmVnX1lsaVd1LU9xNkNXNjg2U3dvb3JsWkg3dlYxbUliYjZoZUNDTnh2Q3JoNjdRR2xEQWpWRnM1WjBvYjZFN3RacUJJQUtEYzZB?oc=5",
-   "date": "2026-12-17 08:10",
-   "publishedAt": "2026-12-17T08:10:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "Anthropic 出手替 TeraWulf 付債息｜NVIDIA 叢集精靈直上 8 台 DGX Spark｜產業精選 12.17 - https://cyberq.tw/",
      "summary": ""
     }
    }
