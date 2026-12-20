@@ -1,0 +1,102 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-21T06:36:25.095832+08:00",
+ "edition": "2026-12-21",
+ "count": 2,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 1,
+  "lenovo": 0,
+  "gigabyte": 0,
+  "microsoft": 0,
+  "nvidia": 1
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Two DGX Sparks Don't Give You 256 GB of VRAM",
+   "source": "YouTube · System Prompt",
+   "url": "https://www.youtube.com/watch?v=yMmj4-v4MP4",
+   "date": "2026-12-21 06:30",
+   "publishedAt": "2026-12-21T06:30:12+08:00",
+   "summary": "Linking two NVIDIA DGX Sparks doesn't give you one 256 GB pool of VRAM. Peter explains why it's still 128 GB per box: the model is split across both, and the two have to talk to each other to produce ",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/yMmj4-v4MP4/mqdefault.jpg",
+   "views": 25193,
+   "comments": 54,
+   "dupes": 44,
+   "also": [
+    "YouTube · FrontierTechWire",
+    "YouTube · tronixertech",
+    "YouTube · ForkAI",
+    "YouTube · Next In Silicon",
+    "YouTube · EMAVERSE",
+    "YouTube · Neon Bulletin"
+   ],
+   "lines": [],
+   "score": 319,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Two DGX Sparks Don't Give You 256 GB of VRAM",
+     "summary": "Linking two NVIDIA DGX Sparks doesn't give you one 256 GB pool of VRAM. Peter explains why it's still 128 GB per box: the model is split across both, and the two have to talk to each other to produce "
+    }
+   }
+  },
+  {
+   "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 - Superpower Daily",
+   "source": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR21yZE9lNWo5XzNUQWgzVDN4YlhqRVEzQlRtbFo1Mk1adGN6eU1jWF9UeFFjNnI3N01MU0dpU25saGoxRXA4SFFLdnJLcmV1VENuY3YydFRmSy1QRmVyZlhsdy01dmw5bXk1aEt1eVg1Nmd5U1pUWTdxUE1kTkFSQ25aN0V6Y3B0akU2d1dZMWdRcWtkZ3pWeDJSVFNLcUx6SU9QVGJxZ2lDNnpwRHN4c0wwNmlpRGxZM19WSHVvQVFMSG91NGNYSDJ3?oc=5",
+   "date": "2026-12-19 20:54",
+   "publishedAt": "2026-12-19T20:54:23+08:00",
+   "summary": "",
+   "models": [
+    "GB10",
+    "Pro Max with GB10"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 10,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 - Superpower Daily",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
