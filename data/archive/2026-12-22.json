@@ -1,0 +1,1882 @@
+{
+ "channel": "models",
+ "version": "v26",
+ "fetchedAt": "2026-12-22T06:38:02.936076+08:00",
+ "edition": "2026-12-22",
+ "count": 60,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "openai": 26,
+  "anthropic": 25,
+  "google": 2,
+  "meta": 0,
+  "cn": 7,
+  "other": 15
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-22 06:38",
+   "publishedAt": "2026-12-22T06:38:03.489859+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 47,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 4,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Project Deal: our Claude-run marketplace experiment",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/features/project-deal",
+   "date": "2026-12-22 06:38",
+   "publishedAt": "2026-12-22T06:38:03.489859+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Project Deal: our Claude-run marketplace experiment",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "The first AI-planned drive on Mars",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/features/claude-on-mars",
+   "date": "2026-12-22 06:38",
+   "publishedAt": "2026-12-22T06:38:03.489859+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "other"
+   ],
+   "press": true,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "The first AI-planned drive on Mars",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-22 06:38",
+   "publishedAt": "2026-12-22T06:38:03.489859+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 31,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [
+    "Anthropic"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+   "source": "Anthropic News",
+   "url": "https://www.anthropic.com/news/public-benefit-fund",
+   "date": "2026-12-22 06:38",
+   "publishedAt": "2026-12-22T06:38:03.489859+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "官方發布",
+   "camps": [
+    "anthropic"
+   ],
+   "press": true,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "深入解析 GPT-6.2 Cyber 的系統卡：危急與受限 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnlPYmxEaHA1OXBvWkx2MUJxd2JTQUl0c21vX3Azd1dfMzVVNExPTjlUcUdtLWJvNkxMUUJPUzhtRm41STJMUy1fdGdtalRGWnJvM2xfNl9mZDlrYlhac2N3bmN3aGNEWW02YmtsV2VhS2NDS0NwTW9nMldIbFJkVUpRR2E?oc=5",
+   "date": "2026-12-22 06:32",
+   "publishedAt": "2026-12-22T06:32:01+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "深入解析 GPT-6.2 Cyber 的系統卡：危急與受限 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI Gives Select Partners Early Access to GPT-Ada AI Model",
+   "source": "YouTube · Dosy Technology",
+   "url": "https://www.youtube.com/watch?v=uBX5QYFw3-A",
+   "date": "2026-12-22 06:31",
+   "publishedAt": "2026-12-22T06:31:25+08:00",
+   "summary": "OpenAI is sharing its most powerful in-house model with a handful of chosen partners, and the timing is hard to ignore. The company says its model GPT-Ada, already used internally for chip design and ",
+   "models": [],
+   "tag": "影片",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/uBX5QYFw3-A/mqdefault.jpg",
+   "views": 396918,
+   "comments": 96,
+   "dupes": 84,
+   "also": [
+    "YouTube · AI产品狙击手 kzhu",
+    "YouTube · 테크잇슈",
+    "YouTube · RobBot",
+    "YouTube · まぐにぃチャンネル",
+    "YouTube · Alfian Motion",
+    "YouTube · 토큰탕진"
+   ],
+   "lines": [],
+   "score": 6578,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI Gives Select Partners Early Access to GPT-Ada AI Model",
+     "summary": "OpenAI is sharing its most powerful in-house model with a handful of chosen partners, and the timing is hard to ignore. The company says its model GPT-Ada, already used internally for chip design and "
+    }
+   }
+  },
+  {
+   "title": "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6 - Security Boulevard",
+   "source": "Security Boulevard",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPb2JmdExOWXRKazBBTEY2ZHMtaUN5TTNaeW5hTlN0RFFiLWhpaGRSdUVNMXk2X0Q5djU5RXNaOExJNGRrS2ZyU094aWRwMktrTzFMV3dzRTV0TGZHR0ltdUdyYmJxZUVjOUNIWG0wdW42bVVfYWtXeGpwdW1yMTEwSUFiV1ViYktUbllDc3hyU3JxZFFWQ05XbFdfb2RJdkJGR3M3ai1vaTNiWkhjUi02RDB5UEw0V3hfVjAya1doUkVfQmdpSFhlSkpnOGVUM0J4NXEzS2xOQVFMa2pIbWQtcTBiak5sdDlxclBwbA?oc=5",
+   "date": "2026-12-22 06:30",
+   "publishedAt": "2026-12-22T06:30:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6 - Security Boulevard",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic launches Claude 5.6 models with tighter safeguards - The Straits Times",
+   "source": "The Straits Times",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3FQZmV1cFJBc0pmVjF6dFVxRm11TUlUaVV6WVdlV0xEYkdoajdCY19IaTFWb01hQV9jSGdua0tEWkV2anBBVFlBZGtTQ0YyTmZvTGlsQnVQMW1sZVp4X01RWF8xdzFodU03Q2dKSEFBT2hsM3RFNE1CS1oya1NjRFdsQ1pneEhhVThzWEpfUTVkM2Q2aUx5SnpUS2x1LUJmUXFkN1hpZVFBeENfOFE?oc=5",
+   "date": "2026-12-22 06:25",
+   "publishedAt": "2026-12-22T06:25:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 31,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [
+    "Reuters",
+    "Devdiscourse"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic launches Claude 5.6 models with tighter safeguards - The Straits Times",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DeepSeek model can break into some web apps in under five minutes, report says - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OVUxpeHFaVFJCWVNrS3NCUE9BTFNmWmVPbmdFZEs1OWkyeXN4OW5uc3p6Y3ZvbkRPSVRwc3JwRUM5amZyNV9XM2FIVjV4MV9zZllselBZZ1QzVlltcWJoX1F6MmszcHVnWnY4MmowNTM5dFFyLVNqVWRENA?oc=5",
+   "date": "2026-12-22 06:23",
+   "publishedAt": "2026-12-22T06:23:48+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek model can break into some web apps in under five minutes, report says - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Tenable tests Anthropic's Claude Opus 5.6 on cyber attack path analysis - StreetInsider",
+   "source": "StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMjdzOE5uNlFmdnZXS0hOaV9adjdvN3JPa1FYclFmSy1kVjYyYmxLLTY5ay1nbmhHOHZFTUVlejY3UEs0MUh6SnJtWVlYNVNxeU1QX1FuajdFSGY5eTlmSU9obFlrLW93QkNyUER3NkFWRFJpdTlDTFl5QVNSQlRFcEp5TjkzNnhzQ3ZDQk5aYmZLZTNLRDRNZG9wYzYzRXJ1S0s4cjN1dFFqNjNvQ0piNzU3QlN3UktFVURRQkdOdnlfQ3NHdUdlVw?oc=5",
+   "date": "2026-12-22 06:21",
+   "publishedAt": "2026-12-22T06:21:12+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Tenable tests Anthropic's Claude Opus 5.6 on cyber attack path analysis - StreetInsider",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths - GlobeNewswire",
+   "source": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQem94TTdsUE9MM2NEa3VBMVNHUUJjQ0U0bDBYMGU2cHRoSGx3LUljckMxekVON0IzSk82dUpxQUlobjlidlBEeVpWcWpLVktwNUtyWU5PMmRULWxrNGxUaVN6QnlZN3dTMFFzX0RHMnVsRGN6WG1rNG1WYlA0MUpyWDBRcnFNalFETm9za1AwVF93bVp0WDRVWUlEdjlxaHpBVndUQURoR05VT09LZU5VbGRDLVZVMGk5UjBrRGxEejI1OW1FX0JOaVk1NUVTSnUtV3hMSVJPQzZuZ1dCM1RtZE9MUjJwYTFhdzZWd1hqWUJMMzc2U3hXRkpQNXZnOWJEdjdmNHV3?oc=5",
+   "date": "2026-12-22 06:19",
+   "publishedAt": "2026-12-22T06:19:37+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths - GlobeNewswire",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude - Gizmodo",
+   "source": "Gizmodo",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmlfRk5DOVhqZFBHcVhBWThzMWJ2Y2s5eE5DLXRvc2Q5blZVbWh6dE8zTVh0V3NlOHBNNk15Z1lNMVVfbjUwV09XNWpFU3ZaTjdWdnl0TVFnRkhtZ1BXb3hvczNZaXRnRnAxd01JRkxaRDZvM1E3bWRrUTZxRTZnQmVyV3hvWXlKOFpXTmtCa1g5eWt5S0tyNDBaU0ZKVTVXM0Q2UkJ6bnRfdlBFaTFj?oc=5",
+   "date": "2026-12-22 06:16",
+   "publishedAt": "2026-12-22T06:16:46+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude - Gizmodo",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Is Claude Opus 5.6 better than Fable 5.2? On most tests, yes, at half the price per token - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG5lb2xfbnVhYWlRYXVZOTFpUFBhVnZfWDZfazZqOS1JYzZlMlNkQzZ2ZmtjdV84TGNfYV9DQ1N6VE0tQXJETFdQbXhURmxQYllHOS1XSG5CdmVXRXBQa0lXNnQ5MlpUckVOU0tBZVhrTWhRRERhZ08tMUMxcExtem50QV9LelozODZXYmxtaVY5SFowX1lNMndfd1doRjFxNS1GOFl3ZlFjdWV3?oc=5",
+   "date": "2026-12-22 05:59",
+   "publishedAt": "2026-12-22T05:59:19+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Is Claude Opus 5.6 better than Fable 5.2? On most tests, yes, at half the price per token - Nacionale",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-22 05:55",
+   "publishedAt": "2026-12-22T05:55:48+08:00",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.2 Cyber，串連六個漏洞取得 root 權限，稱霸 ExploitBench - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05X21lek4tZk00LWh0SGdjSEZSZG9ac2FXaFNHaEpUc0tIWTBnQzVnNVZob0tvZlRuVDZtb2JQbTRKbS1jdEZ4SW0zRmdfTmQzcnA4RWkxamtBTFFiRi1IaVRsUU5NTng2N2FkcU4ta1p0cDY3MVVKUXFn?oc=5",
+   "date": "2026-12-22 05:55",
+   "publishedAt": "2026-12-22T05:55:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出 GPT-6.2 Cyber，串連六個漏洞取得 root 權限，稱霸 ExploitBench - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI's GPT-6.2 Cyber Chains Six Flaws Into Root Access, Tops ExploitBench - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mQ3JhNjNDdlJhYTFtVXZYM3lqcUdlMU5ibXhHTG1rWWdkVFpHQThBbHYyNkt6aVpVZkRTUU9yS3ZLTlVHMTNDWGFfREpVNDFVS3hxMW1XZU1rVFZPU08zVUtRZWV2X2I3MVh3ZW1DbU5GR2UyRXc?oc=5",
+   "date": "2026-12-22 05:55",
+   "publishedAt": "2026-12-22T05:55:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI's GPT-6.2 Cyber Chains Six Flaws Into Root Access, Tops ExploitBench - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.2 Cyber 對比 OrcaCyber：不談價格的基準測試 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1veUNqbEZ1TTdzWFhQSjlXVVBUVFo3TktWTEVhYXVwLU5QSW4tVzcxaEhhckQ5M1dTREZpNGNuTE03VTAya1I3d1FMTnhwM1RPRENjSWtMaDFKZkh3S0VMdXJpVUJWdnRlSFBQMjBNd0w?oc=5",
+   "date": "2026-12-22 05:52",
+   "publishedAt": "2026-12-22T05:52:23+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.2 Cyber 對比 OrcaCyber：不談價格的基準測試 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.2 Cyber 企業可直接驗證韌體修補 - unwire.pro",
+   "source": "unwire.pro",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWpjbWtmYXRSaVJQQzY3Vk4zc1RtQnNBbklZSDdFSUg5RUZxZTVWQTdmV0xmR3JDLUYzRWdqM195OHpvUVI2elI3RHNWRTloLUFpR0pDM3NiYUQ4V05SYlBMTlZ1bjVtcUtBNHJzUFNIZTdaMy1CbVR0Uy1FSDhsS3FkYUMyUW8xemVIZ3huazY?oc=5",
+   "date": "2026-12-22 05:51",
+   "publishedAt": "2026-12-22T05:51:25+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出 GPT-6.2 Cyber 企業可直接驗證韌體修補 - unwire.pro",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.2 Cyber 推出 Daybreak Red 配色，仍未公佈價格 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRndNUWVhVGcyUERQRjJLZklEQ1gyV1BkTUl4eXFpSDNhdndad0NZQlJFYlJzUVZrMFg4cVM3a3Mwc09PRWZ2TDBtRy1YbG1jQkF5UVI0RVEtTURmQ1FFNWNzMVJPUThENTRYQ19hbWltb0x4Ukk2SXFYTEhPeVBrOG9sQzNWSGFf?oc=5",
+   "date": "2026-12-22 05:51",
+   "publishedAt": "2026-12-22T05:51:23+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.2 Cyber 推出 Daybreak Red 配色，仍未公佈價格 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI內部模型開放了！Voyager邀請制 GPT-Ada能設計晶片控制機器人 - 鉅亨網",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1U0tJOW5yRktLdUp4UVV4MkpQU0Q0UEc0NFZwYXhHOFJXTi1yQ1VJMU9lYVp0alpSVC1zaE9Rc1p3U1drR2ZFMjkyRzFhbTQ?oc=5",
+   "date": "2026-12-22 05:50",
+   "publishedAt": "2026-12-22T05:50:50+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI內部模型開放了！Voyager邀請制 GPT-Ada能設計晶片控制機器人 - 鉅亨網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy - BeInCrypto",
+   "source": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hMXFHcGxDeDk0MXNrRjNoZERXckJJM2VpQjFDRnVSQXlCVVZFT01VYzVHN2k4MTRiNGVQdUJaRTk1MHU2WUtEa01adEphV0YyQjBZOGlUOVJzSmU1d3pjVTk0clVROXRZN1RxNmhXZDFmWVk?oc=5",
+   "date": "2026-12-22 05:50",
+   "publishedAt": "2026-12-22T05:50:48+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "Yahoo Finance"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy - BeInCrypto",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-Ada Successor Leak: What OpenAI's System Card Says - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q1hYU29rbWxOZTRwZ1ZwQ09iSTRHTnZxc2V2X09BdFh0UWdrSGV4cmF1Rm9CcFJteGdOc1owSExZR2c0dVBNU1dTM2s4ZVhpc0tSa254ckd3THEtSlJWSzN3MA?oc=5",
+   "date": "2026-12-22 05:50",
+   "publishedAt": "2026-12-22T05:50:20+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-Ada Successor Leak: What OpenAI's System Card Says - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+   "date": "2026-12-22 05:48",
+   "publishedAt": "2026-12-22T05:48:47+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 Qwen 4 Max：22 分，每項任務 2.2 倍 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1T2dKQ2h3VHFiQXlGaHdtM2ljYUZUMFQ0cC1PYWN1N0JuZVhxd3EyaU5PUTNxVy1GUkNuaGRzbWI4c1RWdkRkbWVSY1hhSWhKajJmcWNYdkh0T2hBdVpDUGVQRlBaSUpnbGxNU1JtUWY3QQ?oc=5",
+   "date": "2026-12-22 05:48",
+   "publishedAt": "2026-12-22T05:48:11+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對決 Qwen 4 Max：22 分，每項任務 2.2 倍 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra vs Qwen 4 Max: 22 Points, 2.2x a Task - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfdUkwNmpEbEpnenIzTFljNmN0M2thZERSbVlVNXlGSm42NGFxb0NzS3ZFVEl0dk5ZRG9CUno5enhyZUNVSEF2dGdTcTdpSTBwS1Z4bFc2WUt1Q2lOcGhnQjVwbk9Ka2ZsV1E?oc=5",
+   "date": "2026-12-22 05:48",
+   "publishedAt": "2026-12-22T05:48:11+08:00",
+   "summary": "",
+   "models": [
+    "Qwen"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-6.3 Astra vs Qwen 4 Max: 22 Points, 2.2x a Task - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Falls Below the $2 Trillion Market-cap Mark Just One Session After Hitting the Milestone - 富途牛牛",
+   "source": "富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc05vY283VVpyd19hUE5BV3otNFJKMUpGb0JOMld4bHlOVzVwSkxxVUVUZVpaaFVXSTVjdlFvWkM5VmFQVUQzUVJiV0dBS3ctbFlhNkVobEN5Wjd2YTdGTHVkbjVHVDhVbG80SFJ4LTFDWGh0ek1iTXBJZnlPNlBCR0RPSWFhYXl6V3RzSTNzUk00dEhKUGktS0F4YUlZOHVHTWc?oc=5",
+   "date": "2026-12-22 05:48",
+   "publishedAt": "2026-12-22T05:48:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Falls Below the $2 Trillion Market-cap Mark Just One Session After Hitting the Milestone - 富途牛牛",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code - The Next Web",
+   "source": "The Next Web",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QeVV4NDBnZ1VERHRxVXo4ZEtsemJtQjNMRW5WQkZrMy0zVU8xZUFJUmVhSzlpWjd6YUZKZDVMaWFvc3RLNlRHVmE0RU1pM1NKcXVkVS13TWItWVpDSnp6cjNwMGhMVEdGbGxILUhlRWdnM3pNc1RnMTBERnJqZw?oc=5",
+   "date": "2026-12-22 05:47",
+   "publishedAt": "2026-12-22T05:47:14+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code - The Next Web",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 Kimi K3.1 Pro：18 分，帳單卻是 1.8 倍 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IRDlWczlQUC1aRlJfS2tkalAwMTRjYVVyallSNExkdTIwMTZDb1NhYmhiaXRycERFbTJGanMxTzRydzFjVnlQQXdxSHp1MGxkNEtnNXh0dHkxcGFKMEZyUTdFSXAteEpBMVZTdjBHYnFRd3JNQXc?oc=5",
+   "date": "2026-12-22 05:47",
+   "publishedAt": "2026-12-22T05:47:12+08:00",
+   "summary": "",
+   "models": [
+    "Kimi"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對決 Kimi K3.1 Pro：18 分，帳單卻是 1.8 倍 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic unveils new business AI models after safety controversy - Ticker News",
+   "source": "Ticker News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHlnMld5dUFETEJnUUI5QnJtb0pwUExpR0hqbW00UTdjOEx1TU9rdHZodG1Pc0J4bkxheVpNRjdXNnRrNmxoQUp5eDRpanZOMWVVRnRWWlVWVlN2M29lWmhmN1VRREFqdUJtVVVWLXM3WER6NVhLcHp2dERvSEFFVTE2ai03VkxlRjRV?oc=5",
+   "date": "2026-12-22 05:46",
+   "publishedAt": "2026-12-22T05:46:37+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "安全",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic unveils new business AI models after safety controversy - Ticker News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對比 Grok 4.8：Grok 4.7 每項任務成本更高 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93c0Y3RWFmcm9rWTZSOEFUaU1UVjRTUWozOFV5UmRORlhIRGhDa1BrY19WUGU4WmpBcFVad0ZSc3BDZjVZTFlZWEJzc0trbjY2djU1X0RldFhFSi1rWEUtZnktVnpFZ3h0TDVrN01mSQ?oc=5",
+   "date": "2026-12-22 05:46",
+   "publishedAt": "2026-12-22T05:46:07+08:00",
+   "summary": "",
+   "models": [
+    "Grok"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對比 Grok 4.8：Grok 4.7 每項任務成本更高 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 GLM-5.5：真正的對手是 GLM-5.4 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWUZpY19PVzlNSFBEZVVEb2ZiM0VCVjhUM05TQjRNekk1U09obzhGOHlXcmktSmMxaUhWR01VMnNzdklhem5vY3U3MXlTU2h1LVdiMDdqbldIOU9JeU5FclM5T052aU4xa2pXN3pn?oc=5",
+   "date": "2026-12-22 05:44",
+   "publishedAt": "2026-12-22T05:44:49+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對決 GLM-5.5：真正的對手是 GLM-5.4 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5",
+   "date": "2026-12-22 05:42",
+   "publishedAt": "2026-12-22T05:42:40+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 Claude Opus 5.5：分數、成本、結論 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWTlmZ21VN3VXejhEVEtjUFdsa0JVSV9oeW1vTkRqWEhJTlU4LVZ2QVRzU1lrTURWUWtwTmsxcXBpd3JlZHl6VzE1eUk0ZnJuLXRGR2FzVUVJbG42aWppMUQ0ZVVMVlNDU0F0YTh1RlFiaXRqcG1jag?oc=5",
+   "date": "2026-12-22 05:42",
+   "publishedAt": "2026-12-22T05:42:25+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對決 Claude Opus 5.5：分數、成本、結論 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對比 Gemini 4 Carbon：價格、分數、上限 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yZWxnYk52Y2ZOa3ppR1laQXl1ay15TXVnUFVOYldUQ3pPMzVtazhHd1FEMW9pOGo4dnFCazZTMmlxT3Izb2MwVnNnS0s1aEdEaDI3X1JMbzFRWXdxQ1JrRU5NMjJfdlNDRkN1Ukh0T3RCWS1XQlhuQg?oc=5",
+   "date": "2026-12-22 05:41",
+   "publishedAt": "2026-12-22T05:41:25+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "google"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對比 Gemini 4 Carbon：價格、分數、上限 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對決 DeepSeek V4.1 Pro：依然沒有這款模型 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GLWFVT0Q5T3kxMklraHVmZjVNZXlPYXducWkxSWlDWE56bnRuTW1OYzVZZGF3S3hDNENkQWZ6RlJQeVdjVnRpeWlVZjJiTVlwM3A5dWZIang4U1lBSTBSOF9HVVFSM1Y0WDRzVGJtdUpkQlBWV19YS2hZZw?oc=5",
+   "date": "2026-12-22 05:40",
+   "publishedAt": "2026-12-22T05:40:14+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對決 DeepSeek V4.1 Pro：依然沒有這款模型 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: Still No Such Model - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KODR6TnJTdWY1Q2RRUWdmdnRRSmNPZ3lSaHk2bmsxenRMNEItNjA5d1lLcnR5S3J5dVdfMTRFa21ORHY0bFRMaDdZam1vTnN6UVV5S2VUc1d6andaU2xEQXFySjF3RlJuSXR6T2pvVWowYVk?oc=5",
+   "date": "2026-12-22 05:40",
+   "publishedAt": "2026-12-22T05:40:14+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "cn"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: Still No Such Model - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra 對比 Claude Mythos 5：使用權限、價格、評分 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5dGY2R2tyZkpUQ1c2LXVaN0E0YlJDWXJkVWlHQ2NjTGZwREMzbjdCTEZ5MS1qMHpKaTU2YVNRNWlXWnV5Njc5QVh6MThWOG9qRmg4LUFnRU5TbmVpclB3UElLdFZKRTdtbzNrVkhiQjJVYmhYTXRRRg?oc=5",
+   "date": "2026-12-22 05:38",
+   "publishedAt": "2026-12-22T05:38:27+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "GPT-6.3 Astra 對比 Claude Mythos 5：使用權限、價格、評分 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-22 05:35",
+   "publishedAt": "2026-12-22T05:35:40+08:00",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Grok 4.7: 34 vs 37 and a 15x Task-Cost Gap - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SbC1SYnBfWnNLY3Yya2x4bG1nRjFiYm1uNURnVWRORV9MRGxENFJGS09PM3Ayb1dxZU9xTlltWEk4UDFTNjFPSlNYSGE3TXBZYXEwUjc0eXJITnlXWWY4ZTZn?oc=5",
+   "date": "2026-12-22 05:35",
+   "publishedAt": "2026-12-22T05:35:30+08:00",
+   "summary": "",
+   "models": [
+    "Mistral",
+    "Grok"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Grok 4.7: 34 vs 37 and a 15x Task-Cost Gap - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI GPT-6.2 Cyber: Benchmarks, Daybreak & Catch - theoptimist.news",
+   "source": "theoptimist.news",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZSGx3QnhfYTlVdDFob21Xb3hhZ1ZNdEN0Rk5wWlI0eTI3OUlWc1ZRNk5NcUFGRzZKdzdQSDRtWWNHc3h4Yjc3ekVkT1Y3TU5VcGFSSERoYlpGd25pUDFfQS1TOExYVHIy?oc=5",
+   "date": "2026-12-22 05:31",
+   "publishedAt": "2026-12-22T05:31:03+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI GPT-6.2 Cyber: Benchmarks, Daybreak & Catch - theoptimist.news",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic ships Claude 5.6 models with new limits on bio, cyber, and AI research - Dealroom",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTks5OVRSeWRxdXY1N0FZeGN0RlQxSFRPc2lVeW1mcmxzdDFDNXpoNU5XZXBHd2hyV2RSX0dZa3hkbWRtYVZlWUdZT1RsZDBfMlZNLTNWMFF3aUhFRmEyMlpYNzI0WWNOOFVNb3QzcnN0ME5LU25JUWd3Nmc0Z1BaVl9fVXcteHNTZW1CeXRYVXl2REVJYzZ6Z1prbjRhVVNfZFBMTjRocGZsSVFJSzZoNkxR?oc=5",
+   "date": "2026-12-22 05:30",
+   "publishedAt": "2026-12-22T05:30:05+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic ships Claude 5.6 models with new limits on bio, cyber, and AI research - Dealroom",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI脫韁「辦婚禮、養女兒」 OpenAI停用EIM1模型 - 自由時報",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByNnYtWmpHMExYZjdLZnhweXRRWUlvSmY0QUhxZlJFN1B2VHpJYmR4R1JOTV9OQlNMeFpNSjJUZV83bGY5WnktUDFtQzBidmYzZFlOM0l1cExmTTE40gFiQVVfeXFMTzFYM1NzajhWUUQxbmNKYU82dnlrUTNJMDhJeWtMUGdDeENGRkVndnVNNHFWQ1JkRThVWWFqTGZZUEdZR185VGFjaGI4cHowaC1OaTdqUkYyeHlnVUFkTWlaYkE?oc=5",
+   "date": "2026-12-22 05:30",
+   "publishedAt": "2026-12-22T05:30:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI脫韁「辦婚禮、養女兒」 OpenAI停用EIM1模型 - 自由時報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic推出兩款新AI模型此前限制外部研究引發爭議- 股市爆料同學會 - CMoney",
+   "source": "CMoney",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3Q2tSWVVVWUY3a1hERUM4UndCeTZUZ3BXWVltcTNLdmFTUTZHdk9kYU9MMXctUFlGWkJBQmlQaEtyb2ZYdk1SNlpNbS0yTjVUSW1jUVNHelM?oc=5",
+   "date": "2026-12-22 05:29",
+   "publishedAt": "2026-12-22T05:29:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic推出兩款新AI模型此前限制外部研究引發爭議- 股市爆料同學會 - CMoney",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Updates Claude Constitution, Restricts Whistleblowing - AI Weekly",
+   "source": "AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQU1TMnpJb0x3RDZpU2VBSFh0VEhWeUJjWlBFc3ppUVBuMi1lQ0JSdGpLQ05iTkxLT1VFZnBGMXdoTTcxMmU0aHBqc1djRU9iSHpma0xFb0E5NVVIQmdoOHVrX3lPd2YzMHp3VjMwMHlKem5tS1RISFo3aG5uNV9NX01iRzc1SDZxdFNGRTVxSy1HbkE?oc=5",
+   "date": "2026-12-22 05:29",
+   "publishedAt": "2026-12-22T05:29:11+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Updates Claude Constitution, Restricts Whistleblowing - AI Weekly",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 推出 GPT-6.2 Cyber 及 Daybreak 網絡安全關鍵模型 - 流動日報",
+   "source": "流動日報",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85bkhhbkJoQUwzUzFsbTl2V2VpUVhFN3FKWVAwTGc4YnhmRU9QdGQxOW1aOWtPNk9jbzJ0ZXpLdUMxcXpkMm82Z0RsTUdFdG5aaFM2RkpCWTVfQ1NiUGtYcGdEOHJmU25mamltMzBScDA5S2hNWlJ4VDNn?oc=5",
+   "date": "2026-12-22 05:28",
+   "publishedAt": "2026-12-22T05:28:08+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 推出 GPT-6.2 Cyber 及 Daybreak 網絡安全關鍵模型 - 流動日報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 - TestingCatalog AI News",
+   "source": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2VHamZFaUU4MUdUOTBnVGVUTG9jSUMxUWw5azY5NFRSUkNjM3JuRW5NdjhfckdQUm0wZ1RkQ2RlbDF0UGhUY0NnQ1dNZHJkcHNZeDd2b1JsaFFIUWJ2T0NnRTlYQVhoM2ZBSlMtNUdYMVZMQ0x6Q3BIX2E0WDJzRFNtLVFWRmpN?oc=5",
+   "date": "2026-12-22 05:24",
+   "publishedAt": "2026-12-22T05:24:36+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "Demokratis.co.id"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 - TestingCatalog AI News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVhTQUhYX3FrZmFSRkdqclJOVmJyRjYzM3E2SGtKSjdhSERILVA5ZEVCdG5xcGJUUGpKSnhrSzVRUEU5OUNmdE1qc0pHdzhzTC1QT1ZIQ0NIWEFOeHhPUWEwaFdfY0JFR2xob1BVTllsd0hHZURZY3h0S2xhZHM3OXc5cw?oc=5",
+   "date": "2026-12-22 05:19",
+   "publishedAt": "2026-12-22T05:19:23+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models - Crypto Briefing",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 對決 GPT-6.1 Sol：價格、分數與開放權重 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5naE12VW1TUkpIMXVhRHpJMVFqajRaUXhPbmxwblhkbVZWSjMxWk4zMzRqUHNMMHQ0TnI0bktsWXFmZkR0YUNGX0I3Ri1nTUI4YmtiNmtlNnJGUGhScjZEM3loVkFUenpNY05iZGN3?oc=5",
+   "date": "2026-12-22 05:17",
+   "publishedAt": "2026-12-22T05:17:40+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Mistral 5 對決 GPT-6.1 Sol：價格、分數與開放權重 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 對比 Claude Fable 5.5：Fable 5.2 是標竿 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aalhJWEpoNEt2cWV5b0tqYWhnTHJ4bU5HWllTQnVhVDgzSl9IZURQSjU3alJnWDJUekhxcUxYVHlpYnU0QXVITWJJa2ZfV3FHMzUxU3I1ZFI0WFhIS3dRSE12VXlRQURWWkNUUVB4WWx3ajF3?oc=5",
+   "date": "2026-12-22 05:16",
+   "publishedAt": "2026-12-22T05:16:28+08:00",
+   "summary": "",
+   "models": [
+    "Claude",
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 對比 Claude Fable 5.5：Fable 5.2 是標竿 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Claude Fable 5.5: Fable 5.2 Is the Real Baseline - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PbWduMkJOb2UzTDR0LWRjaWRlQVQ5YXNBbmM0cTlCeTNiZk1pSW5NV3NJQkVDVjhHNTN4TVFWVF9weVE0OWtWaHR3U1FXNkxyeFd6aXg1cm04QnZjSW5OYzUzRHhza21qcnFvSw?oc=5",
+   "date": "2026-12-22 05:16",
+   "publishedAt": "2026-12-22T05:16:28+08:00",
+   "summary": "",
+   "models": [
+    "Claude",
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Claude Fable 5.5: Fable 5.2 Is the Real Baseline - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Gemini 4 Neon: 22 Points for 7.6x the Task Cost - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjalFXU0NIMGtMWjRjcXRmZlZEeDhVQWM5RWc3VlljWnptM1hXUFdwcWdicXdfd21vRXFrNDZWWGItSjMzV3RZa3U2MFJaUWJQMmo4ank2dml6SGU2UDF1VUJBRjhkejk1?oc=5",
+   "date": "2026-12-22 05:15",
+   "publishedAt": "2026-12-22T05:15:21+08:00",
+   "summary": "",
+   "models": [
+    "Gemini",
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google",
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Gemini 4 Neon: 22 Points for 7.6x the Task Cost - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 Benchmarks: Checking Mistral's Pareto Claim - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03a1dwVHF1NURfOVljYV9fQ05zQVpLbXhlR0hFVFgwY2tBMDNuVThRQ1hMMng5T1pVWTNTWGtvemQ5elZROUJpVmFQcTZxRHkwZlFQTUh2Z3piMnZ1enZIYUlaMmZ6eHp2cEsxZE0wNEswREJiYkoyRzNIMktyQQ?oc=5",
+   "date": "2026-12-22 05:14",
+   "publishedAt": "2026-12-22T05:14:00+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 Benchmarks: Checking Mistral's Pareto Claim - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Muse Wonder: 3 Points at 8x Per-Task Cost - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5YUxzb1YzUEZhRHp6QjNsS1ExaUkwMWlzMFdORjdDSzVGVXpoRUNwRmM3RGNndm9UWGVzUG52ZTREcEFnRE4zY1BxOXdqU3NEcnJHSmJLWFpaQ002clJ1MzJDamNCQQ?oc=5",
+   "date": "2026-12-22 05:12",
+   "publishedAt": "2026-12-22T05:12:14+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Muse Wonder: 3 Points at 8x Per-Task Cost - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Tencent HY4: Five Points in One Price Band - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idVVESGtIYjBiVllqNEZkeWY1S3RBWHRFLUtSbUQyM19IanRSdVM4YmVzRU1HQjBSdHhOVkpUY2w2UXFNZnk4VmtJX3VQRDR5TmQzVzNweWgxeUhGa3gtUXE0YXBoQQ?oc=5",
+   "date": "2026-12-22 05:11",
+   "publishedAt": "2026-12-22T05:11:18+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "政策",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Tencent HY4: Five Points in One Price Band - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic will block Claude from AI research it still does itself - PPC Land",
+   "source": "PPC Land",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHR6LTkxRUJZSWdJdEpCS0h2ZVRlVm5nRzZqUjRwTDQ5RnV5SzRqTmxFYjE1REgzdExwY0ZBSllDUGE2Z2FidWFUeFdGeEg4emRxbF9xZll3blk0NzNia1lnQjhmZ29IeG43cnNCOFdQQ250ODhXTDVLWV9oS1lhX1BLTm1lQU4xaU1r?oc=5",
+   "date": "2026-12-22 05:11",
+   "publishedAt": "2026-12-22T05:11:15+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic will block Claude from AI research it still does itself - PPC Land",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs Nemotron 3.5 Super: 20 Points, One Node - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3UW9GYUdMNG1tSXdyZzdwaDBvRlRyT2RBMnBvT2RuUHhwTWpQUDdtYkpXTGZJWVNCVS1xdWF0dk1BZGN3WlVuQ2Y5TU9MeU1vejZobUZRXzJjbXpqcHZQVC1EWkVZbWFRVGhKMXN3aw?oc=5",
+   "date": "2026-12-22 05:09",
+   "publishedAt": "2026-12-22T05:09:49+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs Nemotron 3.5 Super: 20 Points, One Node - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral launches Voxtral 3.1 transcription and voice models - TestingCatalog AI News",
+   "source": "TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0VONHFmN2lfRngyYl9TVDNERENyM1lnTDhGUmR3T2xTSEdWcmE4b3lfaDU2cHdVNy11THk4eTVOTWc2MXRkSXdlXy1YWEJwcUZYQ3JMLWM3a0VOMC10M1ZSbDJEM040am1DTkFYQmU1N0tRb3lDNnBqcUZlTEJZbmx5WVI0NUdXVk1HTkpmYlJVZEtpNGc?oc=5",
+   "date": "2026-12-22 05:09",
+   "publishedAt": "2026-12-22T05:09:36+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral launches Voxtral 3.1 transcription and voice models - TestingCatalog AI News",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral 5 vs LongCat 2.5: One Score, One Vendor Table - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01SGRDMWxFMDVNUkFpZkdRRWxTRjlUalJlR3dVdHA2bEw1QU1hQ1VJdjFqU3NfdmFPdkE1aDduZWZLVU1PV0ppdGhTOW84N3RkTVp0cTZ5WXktOERIVFNubWxtVUNqdw?oc=5",
+   "date": "2026-12-22 05:07",
+   "publishedAt": "2026-12-22T05:07:25+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral 5 vs LongCat 2.5: One Score, One Vendor Table - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning - The Decoder",
+   "source": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWhuVm5IQkM5NXk1enQ5YlhONUVNUVpKUHJPQXJTS1FKUkJhZW9fUUFoX0VVSHVDcFBkbzN4Ni1RVEVtLUdydkllUDJwbUdENmVJZF9fVHhsbjFlZEE3MVVjMktwMmxkQXgtd3FxWWpseU1XVjlNWWRmZ3JQMnFqX3FGWUI0aVlIZ1pybmNSUGhfajlRakU4YTFlQUFUcG9sUW1GSGVEazVGbkc5RVhJdmJoWnBqN2lHTTU0WGVjRU4?oc=5",
+   "date": "2026-12-22 05:06",
+   "publishedAt": "2026-12-22T05:06:47+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning - The Decoder",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

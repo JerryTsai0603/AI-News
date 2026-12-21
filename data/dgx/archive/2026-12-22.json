@@ -1,0 +1,132 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-22T06:41:01.365979+08:00",
+ "edition": "2026-12-22",
+ "count": 3,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 0,
+  "dell": 1,
+  "lenovo": 0,
+  "gigabyte": 1,
+  "microsoft": 0,
+  "nvidia": 1
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "AI-Designed PoE Cooler for My NVIDIA DGX Spark (-7°C!) #homelab #dgxspark #3dprinting",
+   "source": "YouTube · Ajay",
+   "url": "https://www.youtube.com/watch?v=IFb55zxMC2o",
+   "date": "2026-12-22 04:06",
+   "publishedAt": "2026-12-22T04:06:49+08:00",
+   "summary": "My NVIDIA DGX Spark hits 85°C during AI training inside my server rack, and hanging a desk fan in front of it looked awful. So I used AI to design a custom 3D-printed 2U front panel with dual 80mm fan",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 91,
+   "image": "https://i.ytimg.com/vi/IFb55zxMC2o/mqdefault.jpg",
+   "views": 2203,
+   "comments": 1,
+   "dupes": 31,
+   "also": [
+    "YouTube · DailyTechBro",
+    "YouTube · ÓrbitaTech",
+    "YouTube · RunPod Compute Hub",
+    "YouTube · NVNexus | GPU Center",
+    "YouTube · ANT PC",
+    "YouTube · PIXI & KALLE NEWS"
+   ],
+   "lines": [],
+   "score": 30,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI-Designed PoE Cooler for My NVIDIA DGX Spark (-7°C!) #homelab #dgxspark #3dprinting",
+     "summary": "My NVIDIA DGX Spark hits 85°C during AI training inside my server rack, and hanging a desk fan in front of it looked awful. So I used AI to design a custom 3D-printed 2U front panel with dual 80mm fan"
+    }
+   }
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tdjFqTHRHZTcxMExZNUU0NDZSX1NJd0paQ1lFa2h5M2xDSVFGWk1nSXJ2akQtMHBUVWhkNkFMZ19mZndYNXptWlZQVXVON3NrZWRfdWdZX1gzSWx2YnRsaTIxOGpfOTg4?oc=5",
+   "date": "2026-12-21 15:30",
+   "publishedAt": "2026-12-21T15:30:00+08:00",
+   "summary": "",
+   "models": [
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+   "source": "Windows Forum",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5",
+   "date": "2026-12-21 09:38",
+   "publishedAt": "2026-12-21T09:38:02+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}
