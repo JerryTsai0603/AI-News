@@ -1,0 +1,287 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-23T06:45:39.523008+08:00",
+ "edition": "2026-12-23",
+ "count": 8,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 0,
+  "acer": 0,
+  "hp": 0,
+  "msi": 1,
+  "dell": 1,
+  "lenovo": 0,
+  "gigabyte": 2,
+  "microsoft": 0,
+  "nvidia": 4
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "View GB10 White Paper",
+   "source": "NVIDIA DGX Spark",
+   "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+   "date": "2026-12-23 06:45",
+   "publishedAt": "2026-12-23T06:45:39.665946+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "nvidia"
+   ],
+   "press": true,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "View GB10 White Paper",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
+   "source": "YouTube · All Cortes virais",
+   "url": "https://www.youtube.com/watch?v=TVoy5BVL1ZY",
+   "date": "2026-12-23 04:30",
+   "publishedAt": "2026-12-23T04:30:34+08:00",
+   "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela ",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/TVoy5BVL1ZY/mqdefault.jpg",
+   "views": 16501,
+   "comments": 4,
+   "dupes": 30,
+   "also": [
+    "YouTube · GREFF - криптокотел нового поколения",
+    "YouTube · Deep Teardown",
+    "YouTube · Edyos Tech",
+    "YouTube · EMAVERSE",
+    "YouTube · GREAT EXPLAIN ",
+    "YouTube · 海外テックの「これマジ?」 AIのニュース解説"
+   ],
+   "lines": [],
+   "score": 207,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
+     "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela "
+    }
+   }
+  },
+  {
+   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
+   "source": "Phoronix",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUNDRDZsUGx6QVd6cTlxYjk2WnRjV1FrWGlhUFF6S3ZkTU01cXZab2U1dkgwWV90YTlidElkX2FSbVg3MUpXQW10b2lYUVZDNktKMC0wNUZjTEpUX29lNHBoTERLOC1WZFFucnRLMGZlYzZGV3p2aVR2Z0Z4U3d1ZVNHemhkR1l6RXVmdGZPMUV0TkgxYVNGNzNQdDRWdw?oc=5",
+   "date": "2026-12-23 00:11",
+   "publishedAt": "2026-12-23T00:11:01+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
+   "source": "Phoronix",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNW9uNEFEMndsZGhXMG9JZ0Y5U2FfbExzemthZlJTUDkyTmVrOGdpUFpMSFcxcE81UFY5WHhoVlBkMTlndEFiRElYZ3JJT3ExWGZPT0VqaDk2SjVWajJELXVhRmt3Y0o2eldv?oc=5",
+   "date": "2026-12-22 23:55",
+   "publishedAt": "2026-12-22T23:55:00+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
+   "source": "Hitech Century",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3pNc3hQZ2JweDFJemNpOWU2akRxMmdnNDRtSXdhOGZWdFhjYkduYWtuY1VkYi1JTW03bzJzZnRBSGZEdG01cXZvMEc4ejdGNUowN2xNS2RjTjI5eGc?oc=5",
+   "date": "2026-12-22 18:56",
+   "publishedAt": "2026-12-22T18:56:29+08:00",
+   "summary": "",
+   "models": [
+    "EdgeXpert"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ISkwyMTVvblltMkM2NDlneDdONnpNcTJJSUtaWWJzNG5NaHNTZkdhd1psWUh2LWY2QmlUbkxYWmVIOTRMQ194ejY5aU02d3FIT1NwMUE4bl8taEEwYW1aVTZ3RQ?oc=5",
+   "date": "2026-12-22 15:30",
+   "publishedAt": "2026-12-22T15:30:00+08:00",
+   "summary": "",
+   "models": [
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tdjFqTHRHZTcxMExZNUU0NDZSX1NJd0paQ1lFa2h5M2xDSVFGWk1nSXJ2akQtMHBUVWhkNkFMZ19mZndYNXptWlZQVXVON3NrZWRfdWdZX1gzSWx2YnRsaTIxOGpfOTg4?oc=5",
+   "date": "2026-12-21 15:30",
+   "publishedAt": "2026-12-21T15:30:00+08:00",
+   "summary": "",
+   "models": [
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 9,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+   "source": "Windows Forum",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5",
+   "date": "2026-12-21 09:38",
+   "publishedAt": "2026-12-21T09:38:02+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "dell"
+   ],
+   "press": false,
+   "heat": 16,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

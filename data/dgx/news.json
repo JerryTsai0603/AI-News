@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-22T06:41:01.365979+08:00",
- "edition": "2026-12-22",
- "count": 3,
+ "fetchedAt": "2026-12-23T06:45:39.523008+08:00",
+ "edition": "2026-12-23",
+ "count": 8,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -19,22 +19,53 @@
   "asus": 0,
   "acer": 0,
   "hp": 0,
-  "msi": 0,
+  "msi": 1,
   "dell": 1,
   "lenovo": 0,
-  "gigabyte": 1,
+  "gigabyte": 2,
   "microsoft": 0,
-  "nvidia": 1
+  "nvidia": 4
  },
  "byLine": {},
  "items": [
   {
-   "title": "AI-Designed PoE Cooler for My NVIDIA DGX Spark (-7°C!) #homelab #dgxspark #3dprinting",
-   "source": "YouTube · Ajay",
-   "url": "https://www.youtube.com/watch?v=IFb55zxMC2o",
-   "date": "2026-12-22 04:06",
-   "publishedAt": "2026-12-22T04:06:49+08:00",
-   "summary": "My NVIDIA DGX Spark hits 85°C during AI training inside my server rack, and hanging a desk fan in front of it looked awful. So I used AI to design a custom 3D-printed 2U front panel with dual 80mm fan",
+   "title": "View GB10 White Paper",
+   "source": "NVIDIA DGX Spark",
+   "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+   "date": "2026-12-23 06:45",
+   "publishedAt": "2026-12-23T06:45:39.665946+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "nvidia"
+   ],
+   "press": true,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "View GB10 White Paper",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
+   "source": "YouTube · All Cortes virais",
+   "url": "https://www.youtube.com/watch?v=TVoy5BVL1ZY",
+   "date": "2026-12-23 04:30",
+   "publishedAt": "2026-12-23T04:30:34+08:00",
+   "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela ",
    "models": [
     "DGX Spark"
    ],
@@ -43,26 +74,150 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 91,
-   "image": "https://i.ytimg.com/vi/IFb55zxMC2o/mqdefault.jpg",
-   "views": 2203,
-   "comments": 1,
-   "dupes": 31,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/TVoy5BVL1ZY/mqdefault.jpg",
+   "views": 16501,
+   "comments": 4,
+   "dupes": 30,
    "also": [
-    "YouTube · DailyTechBro",
-    "YouTube · ÓrbitaTech",
-    "YouTube · RunPod Compute Hub",
-    "YouTube · NVNexus | GPU Center",
-    "YouTube · ANT PC",
-    "YouTube · PIXI & KALLE NEWS"
+    "YouTube · GREFF - криптокотел нового поколения",
+    "YouTube · Deep Teardown",
+    "YouTube · Edyos Tech",
+    "YouTube · EMAVERSE",
+    "YouTube · GREAT EXPLAIN ",
+    "YouTube · 海外テックの「これマジ?」 AIのニュース解説"
    ],
    "lines": [],
-   "score": 30,
+   "score": 207,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "AI-Designed PoE Cooler for My NVIDIA DGX Spark (-7°C!) #homelab #dgxspark #3dprinting",
-     "summary": "My NVIDIA DGX Spark hits 85°C during AI training inside my server rack, and hanging a desk fan in front of it looked awful. So I used AI to design a custom 3D-printed 2U front panel with dual 80mm fan"
+     "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
+     "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela "
+    }
+   }
+  },
+  {
+   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
+   "source": "Phoronix",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUNDRDZsUGx6QVd6cTlxYjk2WnRjV1FrWGlhUFF6S3ZkTU01cXZab2U1dkgwWV90YTlidElkX2FSbVg3MUpXQW10b2lYUVZDNktKMC0wNUZjTEpUX29lNHBoTERLOC1WZFFucnRLMGZlYzZGV3p2aVR2Z0Z4U3d1ZVNHemhkR1l6RXVmdGZPMUV0TkgxYVNGNzNQdDRWdw?oc=5",
+   "date": "2026-12-23 00:11",
+   "publishedAt": "2026-12-23T00:11:01+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
+   "source": "Phoronix",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNW9uNEFEMndsZGhXMG9JZ0Y5U2FfbExzemthZlJTUDkyTmVrOGdpUFpMSFcxcE81UFY5WHhoVlBkMTlndEFiRElYZ3JJT3ExWGZPT0VqaDk2SjVWajJELXVhRmt3Y0o2eldv?oc=5",
+   "date": "2026-12-22 23:55",
+   "publishedAt": "2026-12-22T23:55:00+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "開箱評測",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
+   "source": "Hitech Century",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3pNc3hQZ2JweDFJemNpOWU2akRxMmdnNDRtSXdhOGZWdFhjYkduYWtuY1VkYi1JTW03bzJzZnRBSGZEdG01cXZvMEc4ejdGNUowN2xNS2RjTjI5eGc?oc=5",
+   "date": "2026-12-22 18:56",
+   "publishedAt": "2026-12-22T18:56:29+08:00",
+   "summary": "",
+   "models": [
+    "EdgeXpert"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "msi"
+   ],
+   "press": false,
+   "heat": 29,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 2,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ISkwyMTVvblltMkM2NDlneDdONnpNcTJJSUtaWWJzNG5NaHNTZkdhd1psWUh2LWY2QmlUbkxYWmVIOTRMQ194ejY5aU02d3FIT1NwMUE4bl8taEEwYW1aVTZ3RQ?oc=5",
+   "date": "2026-12-22 15:30",
+   "publishedAt": "2026-12-22T15:30:00+08:00",
+   "summary": "",
+   "models": [
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
+     "summary": ""
     }
    }
   },
@@ -81,7 +236,7 @@
     "gigabyte"
    ],
    "press": false,
-   "heat": 13,
+   "heat": 9,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -112,7 +267,7 @@
     "dell"
    ],
    "press": false,
-   "heat": 20,
+   "heat": 16,
    "image": "",
    "views": 0,
    "comments": 0,
