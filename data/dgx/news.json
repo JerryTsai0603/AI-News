@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-23T06:45:39.523008+08:00",
- "edition": "2026-12-23",
- "count": 8,
+ "fetchedAt": "2026-12-24T06:50:10.627937+08:00",
+ "edition": "2026-12-24",
+ "count": 9,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -20,14 +20,145 @@
   "acer": 0,
   "hp": 0,
   "msi": 1,
-  "dell": 1,
+  "dell": 0,
   "lenovo": 0,
-  "gigabyte": 2,
+  "gigabyte": 1,
   "microsoft": 0,
-  "nvidia": 4
+  "nvidia": 7
  },
  "byLine": {},
  "items": [
+  {
+   "title": "2 DGX Sparks = 2× the speed? We tested it #Shorts",
+   "source": "YouTube · Reclaimed Node",
+   "url": "https://www.youtube.com/watch?v=iRFHBXTBzuc",
+   "date": "2026-12-24 05:10",
+   "publishedAt": "2026-12-24T05:10:55+08:00",
+   "summary": "We cabled two NVIDIA DGX Sparks together and ran DeepSeek V4.1 Flash across both. Writing got 20 to 58% faster for one user. It was not twice the speed. Full test: https://youtu.be/xqOczX-MvLw Article",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "影片",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/iRFHBXTBzuc/mqdefault.jpg",
+   "views": 82079,
+   "comments": 89,
+   "dupes": 29,
+   "also": [
+    "YouTube · Techy ChannelSK",
+    "YouTube · AmbitionUnlimitedX",
+    "YouTube · GREFF - криптокотел нового поколения",
+    "YouTube · Common Sense Code: The Blueprint",
+    "YouTube · YANSHU DUJA",
+    "YouTube · Artificially relevant"
+   ],
+   "lines": [],
+   "score": 274,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "2 DGX Sparks = 2× the speed? We tested it #Shorts",
+     "summary": "We cabled two NVIDIA DGX Sparks together and ran DeepSeek V4.1 Flash across both. Writing got 20 to 58% faster for one user. It was not twice the speed. Full test: https://youtu.be/xqOczX-MvLw Article"
+    }
+   }
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 2.8 bpw 量化版在雙 GB10 放得下推測解碼與 4 路平行推論 - https://cyberq.tw/",
+   "source": "https://cyberq.tw/",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0Q2aUNJTXhpcEhRVlc0WjFva3J5Vk90R3lVRlNNOGltSlFObWJGcG5KbnlwaEtWZHVIT1VTeUFtVGZLR1NqcE9zYkpFWG5XM2cxVnN0NGQzYUtLazc3NlFrZVlwMUlZdjVreFhER1dScjJFSVJkVGtZMks3Z2Q2UQ?oc=5",
+   "date": "2026-12-23 12:15",
+   "publishedAt": "2026-12-23T12:15:00+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "應用案例",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "DeepSeek V4.1 Flash 1214 2.8 bpw 量化版在雙 GB10 放得下推測解碼與 4 路平行推論 - https://cyberq.tw/",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "DGX Spark全員配發滿一年，日本房地產科技商Toggle Holdings談數千萬日圓投資的回收效益 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Z3RaQlp3clBPTldKZnhONGQzQ3dKQklDTjg0MnVzaHVkVGFlMmtNVkticnhwb0dUNXJXWXRheTBkd09SdlRNeU5aQWt0U0pKSGtDZjdaS1JDSVB0Rkd0cm9XMnN3TVk5RVBCYTdUSUtBdUEzUlZ5MGdR?oc=5",
+   "date": "2026-12-23 11:26",
+   "publishedAt": "2026-12-23T11:26:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "DGX Spark全員配發滿一年，日本房地產科技商Toggle Holdings談數千萬日圓投資的回收效益 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "One Year After Japan's Toggle Holdings Gave Every Engineer a DGX Spark: Real Estate Tech Firm Weighs Returns on a Multi-Million-Yen Investment - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UY29CQzlfNTdkU1hPQjdQY0V4LWJBOHdRNTlkcWEtNEt6cVVQUExnc1RHRVFWOWlaWWdPRDdXY0l6ajFOWmZEVndnNHFLTWQ1VElpQnpZaUd6dDZ5R2FpcVI3c1NHMldtZUJrN0M1TWdSQ050OGc?oc=5",
+   "date": "2026-12-23 11:26",
+   "publishedAt": "2026-12-23T11:26:00+08:00",
+   "summary": "",
+   "models": [
+    "DGX Spark"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "nvidia"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "One Year After Japan's Toggle Holdings Gave Every Engineer a DGX Spark: Real Estate Tech Firm Weighs Returns on a Multi-Million-Yen Investment - BigGo Finance",
+     "summary": ""
+    }
+   }
+  },
   {
    "title": "View GB10 White Paper",
    "source": "NVIDIA DGX Spark",
@@ -43,7 +174,7 @@
     "nvidia"
    ],
    "press": true,
-   "heat": 15,
+   "heat": 11,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -56,44 +187,6 @@
     "en": {
      "title": "View GB10 White Paper",
      "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
-   "source": "YouTube · All Cortes virais",
-   "url": "https://www.youtube.com/watch?v=TVoy5BVL1ZY",
-   "date": "2026-12-23 04:30",
-   "publishedAt": "2026-12-23T04:30:34+08:00",
-   "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela ",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "影片",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/TVoy5BVL1ZY/mqdefault.jpg",
-   "views": 16501,
-   "comments": 4,
-   "dupes": 30,
-   "also": [
-    "YouTube · GREFF - криптокотел нового поколения",
-    "YouTube · Deep Teardown",
-    "YouTube · Edyos Tech",
-    "YouTube · EMAVERSE",
-    "YouTube · GREAT EXPLAIN ",
-    "YouTube · 海外テックの「これマジ?」 AIのニュース解説"
-   ],
-   "lines": [],
-   "score": 207,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "DGX Spark da NVIDIA Vale a Pena Montar um Cluster em Casa",
-     "summary": "\"O dilema real de quem ama tecnologia e tenta rodar IA local em casa: pagar caro num cluster ou num DGX Spark da NVIDIA (que fica 'ultrapassado' no próximo anúncio) — ou encarar um modelo chinês pela "
     }
    }
   },
@@ -112,7 +205,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 10,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -143,7 +236,7 @@
     "nvidia"
    ],
    "press": false,
-   "heat": 14,
+   "heat": 10,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -174,7 +267,7 @@
     "msi"
    ],
    "press": false,
-   "heat": 29,
+   "heat": 25,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -205,37 +298,6 @@
     "gigabyte"
    ],
    "press": false,
-   "heat": 13,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
-   "source": "T客邦",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tdjFqTHRHZTcxMExZNUU0NDZSX1NJd0paQ1lFa2h5M2xDSVFGWk1nSXJ2akQtMHBUVWhkNkFMZ19mZndYNXptWlZQVXVON3NrZWRfdWdZX1gzSWx2YnRsaTIxOGpfOTg4?oc=5",
-   "date": "2026-12-21 15:30",
-   "publishedAt": "2026-12-21T15:30:00+08:00",
-   "summary": "",
-   "models": [
-    "AI TOP ATOM"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "gigabyte"
-   ],
-   "press": false,
    "heat": 9,
    "image": "",
    "views": 0,
@@ -247,38 +309,7 @@
    "lang": "zh",
    "i18n": {
     "zh-TW": {
-     "title": "【GIGABYTE AI TOP ATOM動手玩（6）】：gpt-oss-120b模型搭配VS Code，自行架設Vibe Coding自然語言程式開發環境 - T客邦",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
-   "source": "Windows Forum",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaHBxZ1hmaHNaSzVSLTVZNFF0NElXZnNIdTBQS1VtY2RzdFJPeEVlQXY2QzBjNjZjb2N4cFg1QkF4ZWJtQmxsV0hzZkFEWTFJNzF0R1g0aWJERUVjYnhCSERoYm4tVnlzT1o1aGtocmRVUUJjS0dNU08wdU1kNFhvNnUxVGhvXzZyRnEyWDk3anROVjdFa084aWpZcXNWSU9tODR3OHN6SjQzeVRkc3ZHT3FDc1RKSHlRbjFYR2J3?oc=5",
-   "date": "2026-12-21 09:38",
-   "publishedAt": "2026-12-21T09:38:02+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "應用案例",
-   "camps": [
-    "dell"
-   ],
-   "press": false,
-   "heat": 16,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Dell and NVIDIA Miami Hackathon: Build Always-On AI Agents With Local GB10 Inference - Windows Forum",
+     "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
      "summary": ""
     }
    }
