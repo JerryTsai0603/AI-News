@@ -1,0 +1,106 @@
+{
+ "channel": "dgx",
+ "version": "v26",
+ "fetchedAt": "2026-12-25T07:00:31.965991+08:00",
+ "edition": "2026-12-25",
+ "count": 2,
+ "languages": [
+  "zh-TW",
+  "zh-CN",
+  "en",
+  "ja",
+  "ko",
+  "de",
+  "es",
+  "fr",
+  "it"
+ ],
+ "byGroup": {
+  "asus": 1,
+  "acer": 0,
+  "hp": 0,
+  "msi": 1,
+  "dell": 0,
+  "lenovo": 0,
+  "gigabyte": 1,
+  "microsoft": 0,
+  "nvidia": 1
+ },
+ "byLine": {},
+ "items": [
+  {
+   "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
+   "source": "YouTube · MiniPC Blogs",
+   "url": "https://www.youtube.com/watch?v=Tf_nC1ecPrQ",
+   "date": "2026-12-25 06:45",
+   "publishedAt": "2026-12-25T06:45:22+08:00",
+   "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B",
+   "models": [
+    "DGX Spark",
+    "GB10",
+    "Ascent GX10",
+    "EdgeXpert"
+   ],
+   "tag": "影片",
+   "camps": [
+    "asus",
+    "msi",
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 96,
+   "image": "https://i.ytimg.com/vi/Tf_nC1ecPrQ/mqdefault.jpg",
+   "views": 4641,
+   "comments": 4,
+   "dupes": 32,
+   "also": [
+    "YouTube · Tipsology",
+    "YouTube · DGXRaj",
+    "YouTube · GPU Talk",
+    "YouTube · EMAVERSE",
+    "YouTube · Everyday AI Drop",
+    "YouTube · 普普通通Tony大叔"
+   ],
+   "lines": [],
+   "score": 45,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
+     "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B"
+    }
+   }
+  },
+  {
+   "title": "View GB10 White Paper",
+   "source": "NVIDIA DGX Spark",
+   "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-gb10-superchip-whitepaper.pdf",
+   "date": "2026-12-23 06:45",
+   "publishedAt": "2026-12-23T06:45:39.665946+08:00",
+   "summary": "",
+   "models": [
+    "GB10"
+   ],
+   "tag": "官方發布",
+   "camps": [
+    "nvidia"
+   ],
+   "press": true,
+   "heat": 7,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "View GB10 White Paper",
+     "summary": ""
+    }
+   }
+  }
+ ]
+}

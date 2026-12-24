@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-24T06:50:10.627937+08:00",
- "edition": "2026-12-24",
- "count": 9,
+ "fetchedAt": "2026-12-25T07:00:31.965991+08:00",
+ "edition": "2026-12-25",
+ "count": 2,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,7 +16,7 @@
   "it"
  ],
  "byGroup": {
-  "asus": 0,
+  "asus": 1,
   "acer": 0,
   "hp": 0,
   "msi": 1,
@@ -24,138 +24,50 @@
   "lenovo": 0,
   "gigabyte": 1,
   "microsoft": 0,
-  "nvidia": 7
+  "nvidia": 1
  },
  "byLine": {},
  "items": [
   {
-   "title": "2 DGX Sparks = 2× the speed? We tested it #Shorts",
-   "source": "YouTube · Reclaimed Node",
-   "url": "https://www.youtube.com/watch?v=iRFHBXTBzuc",
-   "date": "2026-12-24 05:10",
-   "publishedAt": "2026-12-24T05:10:55+08:00",
-   "summary": "We cabled two NVIDIA DGX Sparks together and ran DeepSeek V4.1 Flash across both. Writing got 20 to 58% faster for one user. It was not twice the speed. Full test: https://youtu.be/xqOczX-MvLw Article",
+   "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
+   "source": "YouTube · MiniPC Blogs",
+   "url": "https://www.youtube.com/watch?v=Tf_nC1ecPrQ",
+   "date": "2026-12-25 06:45",
+   "publishedAt": "2026-12-25T06:45:22+08:00",
+   "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B",
    "models": [
-    "DGX Spark"
+    "DGX Spark",
+    "GB10",
+    "Ascent GX10",
+    "EdgeXpert"
    ],
    "tag": "影片",
    "camps": [
-    "nvidia"
+    "asus",
+    "msi",
+    "gigabyte"
    ],
    "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/iRFHBXTBzuc/mqdefault.jpg",
-   "views": 82079,
-   "comments": 89,
-   "dupes": 29,
+   "heat": 96,
+   "image": "https://i.ytimg.com/vi/Tf_nC1ecPrQ/mqdefault.jpg",
+   "views": 4641,
+   "comments": 4,
+   "dupes": 32,
    "also": [
-    "YouTube · Techy ChannelSK",
-    "YouTube · AmbitionUnlimitedX",
-    "YouTube · GREFF - криптокотел нового поколения",
-    "YouTube · Common Sense Code: The Blueprint",
-    "YouTube · YANSHU DUJA",
-    "YouTube · Artificially relevant"
+    "YouTube · Tipsology",
+    "YouTube · DGXRaj",
+    "YouTube · GPU Talk",
+    "YouTube · EMAVERSE",
+    "YouTube · Everyday AI Drop",
+    "YouTube · 普普通通Tony大叔"
    ],
    "lines": [],
-   "score": 274,
+   "score": 45,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "2 DGX Sparks = 2× the speed? We tested it #Shorts",
-     "summary": "We cabled two NVIDIA DGX Sparks together and ran DeepSeek V4.1 Flash across both. Writing got 20 to 58% faster for one user. It was not twice the speed. Full test: https://youtu.be/xqOczX-MvLw Article"
-    }
-   }
-  },
-  {
-   "title": "DeepSeek V4.1 Flash 1214 2.8 bpw 量化版在雙 GB10 放得下推測解碼與 4 路平行推論 - https://cyberq.tw/",
-   "source": "https://cyberq.tw/",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0Q2aUNJTXhpcEhRVlc0WjFva3J5Vk90R3lVRlNNOGltSlFObWJGcG5KbnlwaEtWZHVIT1VTeUFtVGZLR1NqcE9zYkpFWG5XM2cxVnN0NGQzYUtLazc3NlFrZVlwMUlZdjVreFhER1dScjJFSVJkVGtZMks3Z2Q2UQ?oc=5",
-   "date": "2026-12-23 12:15",
-   "publishedAt": "2026-12-23T12:15:00+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "應用案例",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "DeepSeek V4.1 Flash 1214 2.8 bpw 量化版在雙 GB10 放得下推測解碼與 4 路平行推論 - https://cyberq.tw/",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "DGX Spark全員配發滿一年，日本房地產科技商Toggle Holdings談數千萬日圓投資的回收效益 - BigGo 財經",
-   "source": "BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Z3RaQlp3clBPTldKZnhONGQzQ3dKQklDTjg0MnVzaHVkVGFlMmtNVkticnhwb0dUNXJXWXRheTBkd09SdlRNeU5aQWt0U0pKSGtDZjdaS1JDSVB0Rkd0cm9XMnN3TVk5RVBCYTdUSUtBdUEzUlZ5MGdR?oc=5",
-   "date": "2026-12-23 11:26",
-   "publishedAt": "2026-12-23T11:26:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 20,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "DGX Spark全員配發滿一年，日本房地產科技商Toggle Holdings談數千萬日圓投資的回收效益 - BigGo 財經",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "One Year After Japan's Toggle Holdings Gave Every Engineer a DGX Spark: Real Estate Tech Firm Weighs Returns on a Multi-Million-Yen Investment - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UY29CQzlfNTdkU1hPQjdQY0V4LWJBOHdRNTlkcWEtNEt6cVVQUExnc1RHRVFWOWlaWWdPRDdXY0l6ajFOWmZEVndnNHFLTWQ1VElpQnpZaUd6dDZ5R2FpcVI3c1NHMldtZUJrN0M1TWdSQ050OGc?oc=5",
-   "date": "2026-12-23 11:26",
-   "publishedAt": "2026-12-23T11:26:00+08:00",
-   "summary": "",
-   "models": [
-    "DGX Spark"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 12,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "One Year After Japan's Toggle Holdings Gave Every Engineer a DGX Spark: Real Estate Tech Firm Weighs Returns on a Multi-Million-Yen Investment - BigGo Finance",
-     "summary": ""
+     "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
+     "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B"
     }
    }
   },
@@ -174,7 +86,7 @@
     "nvidia"
    ],
    "press": true,
-   "heat": 11,
+   "heat": 7,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -186,130 +98,6 @@
    "i18n": {
     "en": {
      "title": "View GB10 White Paper",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
-   "source": "Phoronix",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUNDRDZsUGx6QVd6cTlxYjk2WnRjV1FrWGlhUFF6S3ZkTU01cXZab2U1dkgwWV90YTlidElkX2FSbVg3MUpXQW10b2lYUVZDNktKMC0wNUZjTEpUX29lNHBoTERLOC1WZFFucnRLMGZlYzZGV3p2aVR2Z0Z4U3d1ZVNHemhkR1l6RXVmdGZPMUV0TkgxYVNGNzNQdDRWdw?oc=5",
-   "date": "2026-12-23 00:11",
-   "publishedAt": "2026-12-23T00:11:01+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 10,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks - Phoronix",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
-   "source": "Phoronix",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNW9uNEFEMndsZGhXMG9JZ0Y5U2FfbExzemthZlJTUDkyTmVrOGdpUFpMSFcxcE81UFY5WHhoVlBkMTlndEFiRElYZ3JJT3ExWGZPT0VqaDk2SjVWajJELXVhRmt3Y0o2eldv?oc=5",
-   "date": "2026-12-22 23:55",
-   "publishedAt": "2026-12-22T23:55:00+08:00",
-   "summary": "",
-   "models": [
-    "GB10"
-   ],
-   "tag": "開箱評測",
-   "camps": [
-    "nvidia"
-   ],
-   "press": false,
-   "heat": 10,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks Review - Phoronix",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
-   "source": "Hitech Century",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3pNc3hQZ2JweDFJemNpOWU2akRxMmdnNDRtSXdhOGZWdFhjYkduYWtuY1VkYi1JTW03bzJzZnRBSGZEdG01cXZvMEc4ejdGNUowN2xNS2RjTjI5eGc?oc=5",
-   "date": "2026-12-22 18:56",
-   "publishedAt": "2026-12-22T18:56:29+08:00",
-   "summary": "",
-   "models": [
-    "EdgeXpert"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "msi"
-   ],
-   "press": false,
-   "heat": 25,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 2,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "MSI EdgeXpert, XpertStation WS300 and EdgeMesa N AI+ Mini PCs launched in Malaysia - Hitech Century",
-     "summary": ""
-    }
-   }
-  },
-  {
-   "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
-   "source": "T客邦",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ISkwyMTVvblltMkM2NDlneDdONnpNcTJJSUtaWWJzNG5NaHNTZkdhd1psWUh2LWY2QmlUbkxYWmVIOTRMQ194ejY5aU02d3FIT1NwMUE4bl8taEEwYW1aVTZ3RQ?oc=5",
-   "date": "2026-12-22 15:30",
-   "publishedAt": "2026-12-22T15:30:00+08:00",
-   "summary": "",
-   "models": [
-    "AI TOP ATOM"
-   ],
-   "tag": "產品發表",
-   "camps": [
-    "gigabyte"
-   ],
-   "press": false,
-   "heat": 9,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "zh",
-   "i18n": {
-    "zh-TW": {
-     "title": "【GIGABYTE AI TOP ATOM動手玩（7）】：透過區域網路連接至gpt-oss-120b模型，在其他電腦進行Vibe Coding程式開發 - T客邦",
      "summary": ""
     }
    }
