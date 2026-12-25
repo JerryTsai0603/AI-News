@@ -1,9 +1,9 @@
 {
  "channel": "dgx",
  "version": "v26",
- "fetchedAt": "2026-12-25T07:00:31.965991+08:00",
- "edition": "2026-12-25",
- "count": 2,
+ "fetchedAt": "2026-12-26T07:08:54.264592+08:00",
+ "edition": "2026-12-26",
+ "count": 3,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -19,7 +19,7 @@
   "asus": 1,
   "acer": 0,
   "hp": 0,
-  "msi": 1,
+  "msi": 0,
   "dell": 0,
   "lenovo": 0,
   "gigabyte": 1,
@@ -29,45 +29,72 @@
  "byLine": {},
  "items": [
   {
-   "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
-   "source": "YouTube · MiniPC Blogs",
-   "url": "https://www.youtube.com/watch?v=Tf_nC1ecPrQ",
-   "date": "2026-12-25 06:45",
-   "publishedAt": "2026-12-25T06:45:22+08:00",
-   "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B",
+   "title": "Cara Membuat Gambar AI di ASUS Ascent GX10 (MiniMax H3 Image + Skrip dan Prompt)",
+   "source": "YouTube · Teknotut",
+   "url": "https://www.youtube.com/watch?v=bdtXDu3UAAY",
+   "date": "2026-12-26 07:02",
+   "publishedAt": "2026-12-26T07:02:22+08:00",
+   "summary": "Berapa detik bikin satu gambar AI di mini PC ASUS Ascent GX10 (chip NVIDIA GB10)? Kita uji MiniMax H3 Image dengan 30 gambar: tokoh, poster berbahasa Indonesia, foto produk, sampai edit gambar. Lengka",
    "models": [
-    "DGX Spark",
     "GB10",
-    "Ascent GX10",
-    "EdgeXpert"
+    "Ascent GX10"
    ],
    "tag": "影片",
    "camps": [
-    "asus",
-    "msi",
-    "gigabyte"
+    "asus"
    ],
    "press": false,
-   "heat": 96,
-   "image": "https://i.ytimg.com/vi/Tf_nC1ecPrQ/mqdefault.jpg",
-   "views": 4641,
-   "comments": 4,
-   "dupes": 32,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/bdtXDu3UAAY/mqdefault.jpg",
+   "views": 12760,
+   "comments": 20,
+   "dupes": 44,
    "also": [
-    "YouTube · Tipsology",
-    "YouTube · DGXRaj",
-    "YouTube · GPU Talk",
-    "YouTube · EMAVERSE",
-    "YouTube · Everyday AI Drop",
-    "YouTube · 普普通通Tony大叔"
+    "YouTube · Ecominsights Visuals",
+    "YouTube · Shiny Tech Things",
+    "YouTube · Miner World",
+    "YouTube · Classic Sales",
+    "YouTube · 퇴행자ai",
+    "YouTube · GPU Talk"
    ],
    "lines": [],
-   "score": 45,
+   "score": 78,
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "DGX Spark, ASUS GX10, MSI EdgeXpert, Gigabyte Atom: Welchen GB10 kaufen?",
-     "summary": "DGX Spark, ASUS Ascent GX10, MSI EdgeXpert und Gigabyte AI TOP Atom haben denselben NVIDIA-Chip. SSD, Kühlung, Garantie und Preis unterscheiden sich aber. NVIDIA DGX Spark: https://www.amazon.com/dp/B"
+     "title": "Cara Membuat Gambar AI di ASUS Ascent GX10 (MiniMax H3 Image + Skrip dan Prompt)",
+     "summary": "Berapa detik bikin satu gambar AI di mini PC ASUS Ascent GX10 (chip NVIDIA GB10)? Kita uji MiniMax H3 Image dengan 30 gambar: tokoh, poster berbahasa Indonesia, foto produk, sampai edit gambar. Lengka"
+    }
+   }
+  },
+  {
+   "title": "【GIGABYTE AI TOP ATOM動手玩（8）】：Vibe Code實戰，透過AI 撰寫實用小程式 - T客邦",
+   "source": "T客邦",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ISnNSLWgxRjVqYVJib1l4X2FhTWVrbkM1VDBxaDM3ZlFVRERic0RHUTRVU09FRnpnOGtrVFdqcS0yWHJSNWFXeWJpeUNIWi1jb0VVRlhacnpEOEl1WG92ek95bXBpUTNTeERWaXFZNA?oc=5",
+   "date": "2026-12-24 14:00",
+   "publishedAt": "2026-12-24T14:00:00+08:00",
+   "summary": "",
+   "models": [
+    "AI TOP ATOM"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "gigabyte"
+   ],
+   "press": false,
+   "heat": 17,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "【GIGABYTE AI TOP ATOM動手玩（8）】：Vibe Code實戰，透過AI 撰寫實用小程式 - T客邦",
+     "summary": ""
     }
    }
   },
@@ -86,7 +113,7 @@
     "nvidia"
    ],
    "press": true,
-   "heat": 7,
+   "heat": 4,
    "image": "",
    "views": 0,
    "comments": 0,

@@ -1,9 +1,9 @@
 {
  "channel": "models",
  "version": "v26",
- "fetchedAt": "2026-12-25T06:52:09.056114+08:00",
- "edition": "2026-12-25",
- "count": 19,
+ "fetchedAt": "2026-12-26T07:06:03.830908+08:00",
+ "edition": "2026-12-26",
+ "count": 60,
  "languages": [
   "zh-TW",
   "zh-CN",
@@ -16,26 +16,93 @@
   "it"
  ],
  "byGroup": {
-  "openai": 5,
-  "anthropic": 6,
-  "google": 0,
+  "openai": 19,
+  "anthropic": 22,
+  "google": 5,
   "meta": 0,
-  "cn": 0,
-  "other": 9
+  "cn": 2,
+  "other": 18
  },
  "byLine": {},
  "items": [
   {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "date": "2026-12-25 06:32",
-   "publishedAt": "2026-12-25T06:32:42+08:00",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "title": "OpenAI GPT-Ada Designed a CPU?!",
+   "source": "YouTube · Jax's Lab",
+   "url": "https://www.youtube.com/watch?v=FD2Hx_Se13M",
+   "date": "2026-12-26 07:00",
+   "publishedAt": "2026-12-26T07:00:36+08:00",
+   "summary": "OpenAI's newest model designed a computer chip, and you cannot use it yet at all. On December twenty-first, OpenAI launched Voyager, an invite only program for selected firms and research labs. Its fi",
+   "models": [],
+   "tag": "影片",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 100,
+   "image": "https://i.ytimg.com/vi/FD2Hx_Se13M/mqdefault.jpg",
+   "views": 3424,
+   "comments": 23,
+   "dupes": 79,
+   "also": [
+    "YouTube · Yasin aktimur",
+    "YouTube · AI at Work in 60",
+    "YouTube · ChatX AI",
+    "YouTube · Síntese Tech",
+    "YouTube · Indi_Dev",
+    "YouTube · Minor Issues"
+   ],
+   "lines": [],
+   "score": 72,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI GPT-Ada Designed a CPU?!",
+     "summary": "OpenAI's newest model designed a computer chip, and you cannot use it yet at all. On December twenty-first, OpenAI launched Voyager, an invite only program for selected firms and research labs. Its fi"
+    }
+   }
+  },
+  {
+   "title": "Anthropic被揭亞洲狂掃850噸實體書 拆書掃描訓練AI模型後銷毀惹議 - 星島頭條",
+   "source": "星島頭條",
+   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSGFWeUVSZ2pVdHF5Y3dvUUl2WUhpcHpwdXJPMWx4WVVIUkh2WGkzQVVySTd3WjR5RmFRbGlhYmFHRVV5VGtOTmlmNUV2Yjg2SFBOQXlVOUhiT3hYWk5YSEd0YTh4TVZLcEJqQ2hJcDJ6VGY0dGh6V2VwWUpBa0pSQmJMRGpiVE55NmdxSXVZelFSeWtEREJ2Qzc2ZnRFY0tlWTJqNUZubVJqZGNuNXc5bWFITTZFdEJzdXJLN20xb0xrU19MeWtoWGtLU3kwVXdJSllrY0FoX09XUFZLajMwaDRUakJYd1dFWVJzSTVVdkc0MWxIYjhXVndqTTV2OUlvM0JOZTE2YzY0QnY3cFpiYi1sSVMwSlRNdWpuRjVTeGExMXRXbjgwVXVUcFdvRlNzT01JSm1Kanc4QVQyOXFCQk9YdWlSRmxIV3dDMjdXUjdwcklxSE45cHI5U3ZQWlNTaHFsTGgtVDQzOHJlanBRN1RqcmFyc1NZa0tGVkNMS3Q5VWtiUW9J?oc=5",
+   "date": "2026-12-26 06:50",
+   "publishedAt": "2026-12-26T06:50:12+08:00",
+   "summary": "",
    "models": [],
    "tag": "產品發表",
    "camps": [
-    "openai"
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic被揭亞洲狂掃850噸實體書 拆書掃描訓練AI模型後銷毀惹議 - 星島頭條",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic researcher says Claude Opus 5.6 is 'too paranoid about rules' - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVjZJSkpYWkRwZEhHbmJQN3dVR1h2TVBSUGc3Z29vVndCd1VUbGdKYjA0TWY3M05wQl85dWxORkNPb2NSTHhCcEVWZ1UxRVNTZzNxWENTSE9pTmlxbm1PalVONWlCaVR6eTA3d0VUVXlHTXhPMXMxdzVJTWlUX1BvTzlRRjhkSE0zZHlGTVFXam9QdXM?oc=5",
+   "date": "2026-12-26 06:49",
+   "publishedAt": "2026-12-26T06:49:03+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
    ],
    "press": false,
    "heat": 15,
@@ -49,63 +116,183 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+     "title": "Anthropic researcher says Claude Opus 5.6 is 'too paranoid about rules' - MLQ.ai",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Toko Es Krim Jam 3 Pagi #claude #ai #animasi #claudeai",
-   "source": "YouTube · BANGHYANN.",
-   "url": "https://www.youtube.com/watch?v=8Uw0KauF0u8",
-   "date": "2026-12-25 06:31",
-   "publishedAt": "2026-12-25T06:31:52+08:00",
-   "summary": "База утилит и гайдов по установке тут - тгк: Женя про AI",
+   "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value? - CryptoRank",
+   "source": "CryptoRank",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHlZdnhmODJ3NUpmU082YzdmcmZtaEhtYlZZdXNxN3R6VkFpaExEQ1BTSmJYekMtYkh0TGxmYk13NnY5X3Q5dXlCSVladG5pOWF0NFV1M3c3cGdJczJfWFBKTUo5bGxMU1cxak9YZmZUSlVJRXRQVHlHVTdEOU1aeHZzZENsRE1Lbk1hNElGNmRFeUFUNUJ2RQ?oc=5",
+   "date": "2026-12-26 06:35",
+   "publishedAt": "2026-12-26T06:35:30+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 23,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [
+    "Coinpaper"
+   ],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value? - CryptoRank",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Open Model Licences: 3 of 7 Limit API Resale, Mistral at $0 - FourWeekMBA",
+   "source": "FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU183Y0czWWp2ZlhJUHNNMGJnZEJ6OWFERHlzSzViMXM4Y1lJWEJNMlEtYkRKRnlKRThSRW5Qd1VETkZNX1ZzOHV4eE1KMzJQR3NlS3NRQ0FrYk4tUWRJeko1UThLYzNsWm94MHh6cUo4aFhwZzJ6S3VsbUFPYjRPM1hZM3dEWHBnZjFYNENKMS1Bd1hBMjRlMlh1aC13UQ?oc=5",
+   "date": "2026-12-26 06:26",
+   "publishedAt": "2026-12-26T06:26:32+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Open Model Licences: 3 of 7 Limit API Resale, Mistral at $0 - FourWeekMBA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral's Voxtral 3.1 claims 37% fewer transcription errors than ElevenLabs - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0tpWmU4cmJybFV0dVQzVmRhaGJ5Z1d5a3VmNHoyVkVldjlsRXV6SVVwdkJ2MTVueTc2bVN0bWVxNXlRTVhaLTh4dk42YWEzZGtrUktnaTJ6U1U1Rm5IQjM0QTFsdFBlNHVVVS1zT3hObFI4M192ak9RRVc5R0EwWFA2LVFxUFJfb0p3VXdwbktqWDlZcXZWbA?oc=5",
+   "date": "2026-12-26 06:18",
+   "publishedAt": "2026-12-26T06:18:45+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral's Voxtral 3.1 claims 37% fewer transcription errors than ElevenLabs - MLQ.ai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI 日報｜2026-12-26 ChatGPT 能做聲音了，影片配樂音效自己來 - vocus.cc",
+   "source": "vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HX0V5UllmVnRYNmtZMVVpd1Zoa2pHVG9sc3MzU2h3cXROVGptNWUzZXQwcjdrMEFuUlJaMEEwUEFvUk9oRk82Y2VQMDNDU0tOUHNnYXBTd1FIQmNRUEHSAWNBVV95cUxNaXA3UmtWUExWTXlHWkpYZVlTQjItazA0UHFUa3FuMGtaRWpIb01yYUhFbnc2RXFlcHlIRlRkWlFwT0psZzJOZTJlSEFpT3RYRHVadEtLRklfMjdiaTBUUl82djg?oc=5",
+   "date": "2026-12-26 06:13",
+   "publishedAt": "2026-12-26T06:13:40+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "AI 日報｜2026-12-26 ChatGPT 能做聲音了，影片配樂音效自己來 - vocus.cc",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run - CEO Economy",
+   "source": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+   "date": "2026-12-26 05:58",
+   "publishedAt": "2026-12-26T05:58:00+08:00",
+   "summary": "",
+   "models": [
+    "Grok"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 15,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run - CEO Economy",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5",
+   "date": "2026-12-26 05:47",
+   "publishedAt": "2026-12-26T05:47:53+08:00",
+   "summary": "",
    "models": [
     "Claude"
    ],
-   "tag": "影片",
+   "tag": "研究",
    "camps": [
     "anthropic"
    ],
    "press": false,
-   "heat": 100,
-   "image": "https://i.ytimg.com/vi/8Uw0KauF0u8/mqdefault.jpg",
-   "views": 398921,
-   "comments": 208,
-   "dupes": 84,
-   "also": [
-    "YouTube · Женя про AI",
-    "YouTube · Ilumina Tu Mente",
-    "YouTube · The Money Factory",
-    "YouTube · AI in the AM",
-    "YouTube · Mr. Vouchbot",
-    "YouTube · Bob Talks Productivity"
-   ],
-   "lines": [],
-   "score": 6541,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Toko Es Krim Jam 3 Pagi #claude #ai #animasi #claudeai",
-     "summary": "База утилит и гайдов по установке тут - тгк: Женя про AI"
-    }
-   }
-  },
-  {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "date": "2026-12-25 02:00",
-   "publishedAt": "2026-12-25T02:00:00+08:00",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 13,
+   "heat": 15,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -116,25 +303,25 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv"
+     "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Why tech made us feel insane this year",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "date": "2026-12-25 00:01",
-   "publishedAt": "2026-12-25T00:01:28+08:00",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "title": "Who Is Demis Hassabis? Wife, Net Worth & 2026 Role - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwUUVzQ3BZM2YtNjNtbGNZbjJvcHd5RVhqYWFIaThGNVprTUk1dmNBVUhmU045NldpMTMtVTJTVmlZdGlZQUw3dC15M1dIbmo0ellFNg?oc=5",
+   "date": "2026-12-26 04:43",
+   "publishedAt": "2026-12-26T04:43:01+08:00",
+   "summary": "",
    "models": [],
    "tag": "產品發表",
    "camps": [
     "other"
    ],
    "press": false,
-   "heat": 13,
+   "heat": 14,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -145,22 +332,622 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Why tech made us feel insane this year",
-     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+     "title": "Who Is Demis Hassabis? Wife, Net Worth & 2026 Role - Fello AI",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "date": "2026-12-24 23:00",
-   "publishedAt": "2026-12-24T23:00:00+08:00",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+   "date": "2026-12-26 04:01",
+   "publishedAt": "2026-12-26T04:01:16+08:00",
+   "summary": "",
    "models": [
-    "ChatGPT",
+    "Qwen",
+    "DeepSeek"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI 前員工與主管示警 矽谷正默許人類向 AI 交出主導權 - Yahoo股市",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQUWJYT0NXUUNQeFZ1cXJVeUVLeDVLejRoQUdySk9RMERVMTdyVFJSQUNMQmQ1VTRXR0NUNnlhYXF2Z205Y0VsVFpuN2poUDNZZTZYUWZ5c1BNYlc1OXlGamR4T1dVNFlST0VKWmJaa1AwbVlrWWxZZVNrU3RaeW01N3BZaWRnSks0Z2liUjVGaGd4UGV1YUlESERxWEdaVjcySVhXQ1JqTzBsNmFLVmJKMk5KTVZ3c09FYVRaQmNla0hMbHh4UzJpcHhQek5neFlLLTJEMWt0U0FYcWowSE9nS3FLNS1HMDdiYmJXQ29oUUctZnhpOElxam5zQ0Q0aXhCY005b3RvYXY2OVJLRWd2V3RNbWZSRkhQNjRzRUh0WkdtSVhIUExTWDBYemw5MThGTlRuZEpyNUdqeDhvaFVHdDRoMW1ualZ4RWJ2cU1HVzdteVp6b2gwbEs2WlNLdFN5clJuWExwQQ?oc=5",
+   "date": "2026-12-26 03:59",
+   "publishedAt": "2026-12-26T03:59:37+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI 前員工與主管示警 矽谷正默許人類向 AI 交出主導權 - Yahoo股市",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic 2026年營收暴增600%，代理式AI扛下大樑 - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rTkl5TkoxM0F2aGJSaGRxQndiSzFaSXQ3VmtaZ1FQVVZPLUJxcTZHeFpKWEVXWlZiZGhheV9uTjVCbnhQaEtuTkpWTWJNMGtod1E4czZlR3k5Xy1GLWdz?oc=5",
+   "date": "2026-12-26 03:08",
+   "publishedAt": "2026-12-26T03:08:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic 2026年營收暴增600%，代理式AI扛下大樑 - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Google opens Gemini Helium for cyber to defenders - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOENhZkRLcml4VDRDNm1wenMxNUJFR1hrcnN1Zy1jcVVSenJZQUlzT3V2UWFPZmVoY2Z5amFNeHVSUFdqamMxeDNDUTFLeFZLZnB6VGhzNmowTzJiUXRTMWtFaU95NG9PeGllb01vN0tYM3VHZzNZWklSZGgtaTNTbm9HMDd2alVBbVE?oc=5",
+   "date": "2026-12-26 02:41",
+   "publishedAt": "2026-12-26T02:41:32+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Google opens Gemini Helium for cyber to defenders - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Codex Computer Use on Mac: April Launch to Today - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FV2V6Qm5OTXQ2U2JuVVc2dzM1YzZybWN6LVQ1MS03NWgzcEpjbEdITUZVYUI2Z2UxUmREcWtMSWlWSmw5bF84S19IZnhNSW41cFdpTjJYdlRzMng5OFJibS1OTlBHNGpicTdfSmxqTFA?oc=5",
+   "date": "2026-12-26 02:22",
+   "publishedAt": "2026-12-26T02:22:14+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 14,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Codex Computer Use on Mac: April Launch to Today - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "鉅亨速報- Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估下修至0.28元，預估目標價為150.00元 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uaXVCbVJOOWpjMUJjTEdVYWNmcGJiVklSM0owbEdsN21DQV9MVGVaeVl0VFpvczBiUk1ibGxDMm1oSlN6UHhTMnhzSTlQS3FXS2RQckZFN19lQzdHT2dEcWFSZkU?oc=5",
+   "date": "2026-12-26 02:15",
+   "publishedAt": "2026-12-26T02:15:31+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "鉅亨速報- Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估下修至0.28元，預估目標價為150.00元 - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Vibe Max costs $74.99 a month - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wc09SNHE2VGRzQ211NU5vWkhEVzNUN2c0MnR2aS00WFAzdHFMVjBEdUh6a0xWVnBrUUtGb2JLRW1KQlZSVDBSMi10UTdHZTlvNUJ3dnVGVXdJNi1vWERXWjc3VElKbDJUMUp1Rl81a19xeHhaSVdpMUstR0M?oc=5",
+   "date": "2026-12-26 02:04",
+   "publishedAt": "2026-12-26T02:04:12+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Vibe Max costs $74.99 a month - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Hebbia 財務文件案例用 GPT-6.3 查合約門檻 公司測試由九步縮至約五步 - 鉅聞天下",
+   "source": "鉅聞天下",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pZjQ3Yi1tTTJFakNkMkhVc1lLSnV1aE0tbG9qNkZKUENDNkJSM0xGdXI1ZnBwVmNlVktZa2paOThFbEh0NzVoQmg4cnpjOFZrbHdzNDFxOTIwM2w2OUE?oc=5",
+   "date": "2026-12-26 01:43",
+   "publishedAt": "2026-12-26T01:43:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Hebbia 財務文件案例用 GPT-6.3 查合約門檻 公司測試由九步縮至約五步 - 鉅聞天下",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic傳設限模型研究引反彈 楊立昆號召學界抵制 - 商傳媒 - SUN MEDIA",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPcDRZS283UktYd09GVDRhMnJoMFdpTUxIUkRuVWVxZ2YwN2hIbHZZc3RyS1h1cTg4SE9UYlFtM2hMRlJQaDFxdGZfelY3Z2ZUMHh5akxHQnBOSlJkR1F6THZZSWFOSFY1aEVXMDAwWHJueTNxMVc0eFBrWVFxRlhFenZiWUF4dnZsWFhvTTUtamRKMzNGR2NTYm1WeF9FdTF2TXZrM3VQUFpNbFlyVUYyUm4yUW9YQUZMSzFlVVlYUDNYQWVZU1d6WHJUQkUtdXlmYTA3a3N2dndPTzNQb0xweXZ6TzJtMEI0X29aenRPOWRwMGxQSktwUDJjRDJyWFlaTkp3bzhXalFpWnRSSF9Gcnl0eWs5ZEN4eU5ZZGxGa1Z2YWN1YmtZTnFIR21NUko2TjRmbHFTZ211M3VXSFN0RHUtVHRDblhBcklRdmc1enhtaVZncjhj?oc=5",
+   "date": "2026-12-26 01:40",
+   "publishedAt": "2026-12-26T01:40:29+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Anthropic傳設限模型研究引反彈 楊立昆號召學界抵制 - 商傳媒 - SUN MEDIA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "2026 年回顧：這一年真的屬於代理 AI！｜Big Technology Podcast - BigGo 財經",
+   "source": "BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZUXVyRmhlUnRSeWU0cHhPTGNzUjY5TEtRNmxHbm9yU0JxZTY4WGdxWVhyNHRpc25iYXlkT3Z5Nk9HRlo5cW1SNFBIMk9tYXN5YzhHN1VDNXByLWVGZFE3c1pPNA?oc=5",
+   "date": "2026-12-26 01:30",
+   "publishedAt": "2026-12-26T01:30:09+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "2026 年回顧：這一年真的屬於代理 AI！｜Big Technology Podcast - BigGo 財經",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "When Do ChatGPT Limits Reset? 5-Hour, Weekly & Reset Types - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtTC16ZjY5emRZVlhaUUZjemtNbHV1YnB6ZlBCdWN2RVpSV0FKU1FnaGNWdHdaMkhkYlRIcHB6cXFsSGhSQzUwSFNnNA?oc=5",
+   "date": "2026-12-26 00:58",
+   "publishedAt": "2026-12-26T00:58:18+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "When Do ChatGPT Limits Reset? 5-Hour, Weekly & Reset Types - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns - Wccftech",
+   "source": "Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5",
+   "date": "2026-12-26 00:54",
+   "publishedAt": "2026-12-26T00:54:23+08:00",
+   "summary": "",
+   "models": [
     "Claude"
    ],
+   "tag": "安全",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns - Wccftech",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Chinese AI Firm StartLux Bans Anthropic’s Claude in New Open-Source Release - Coin Edition",
+   "source": "Coin Edition",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkN1RmJJdk1aZXRNQ0dkSjA1NHBxUEJBUl9xVExtRG8wU28ybDVVck5xdkh0LVBQVF9RM005SU5zVTF3NzBXei04RFJIdEpTOXFvSk9LcFJQZkM1Q0VrNWpRd2EwRlhWUVRyWTB2akZGNGhqUGxYWWk4SExnak9sa3VObFM0YUY4ZjFJdC1zWTlGMUNIZ0VVaXpFamc?oc=5",
+   "date": "2026-12-26 00:48",
+   "publishedAt": "2026-12-26T00:48:23+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "政策",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Chinese AI Firm StartLux Bans Anthropic’s Claude in New Open-Source Release - Coin Edition",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself - The Cool Down",
+   "source": "The Cool Down",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkdxSjZsWE1fMHZBWER1T0YyLW5MVFB3dlduUkVvSG12a2pkOTNwMHM0d0plSGgtRDRUMW5SOWdHeUJfQnhic29hZUlzNGEwZWlCNVVLbFZTNlhKeWZESXNrOUpxYUNaRmRhSDNJdFUtRm93TnFMYlBLREdFWmlwM3o1NlgyaWx2OTJsNS1tVkZoVDBNWnc?oc=5",
+   "date": "2026-12-26 00:44",
+   "publishedAt": "2026-12-26T00:44:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude users cancel subscriptions over AI training limits Anthropic won't apply to itself - The Cool Down",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Gemini 4 Carbon Finds Likely DNA Clue in Unsolved Newborn Death - ClashReport",
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnJ6WHUyTWQ2d2hHQ3YyYnBvYXNEYllWS29nV19ZLUFLWG0tcXlYZm5LWllqRjExTWdXVnp6dVpLaUhEVlZMeGNpaXdnRmZqc1FOS1hIVFg5bmUxMkpHSnVHTjA2YnVwVGxxbVFzWEk3S29XWVppVUE4anVGQ0Y0aGJlTUpncHQ1Mk92aU11dFJtVXRMSXMxNTNPSEM2TlRTckxZcjZ1b2FuM2xKSlNhaS1TMVYyZjQ?oc=5",
+   "date": "2026-12-26 00:28",
+   "publishedAt": "2026-12-26T00:28:00+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Gemini 4 Carbon Finds Likely DNA Clue in Unsolved Newborn Death - ClashReport",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+   "date": "2026-12-26 00:09",
+   "publishedAt": "2026-12-26T00:09:50+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 21,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Code 之父最新分享：如何用好現在的 Claude Code - 鉅亨號",
+   "source": "鉅亨號",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMTTJHLXpmempSM2tINmdVemwzd1l6OHF0WEF0eDZxQXFBUHNwWnVXbF9oYWhpS1ZuX01GSHNkZjZURWJsdnc2YQ?oc=5",
+   "date": "2026-12-26 00:00",
+   "publishedAt": "2026-12-26T00:00:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Claude Code 之父最新分享：如何用好現在的 Claude Code - 鉅亨號",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假 - TechNews 科技新報",
+   "source": "TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFVjQ1RQN29pNFkyWkVQYTMtemR2dzBoazFyc24tb1BKVktoWEFCU00zMnBLTlQxRzJxVzM2WlN2YTFhMVFmVnpMSUZUaHluVll1OXRtUnZzVG03ejEwQ21LMy1jczI4VzlUNlg1OXI2MllReUVtZkREVUpiQ185UHRhZVBSUW9rN3FxbHR3UWhuZw?oc=5",
+   "date": "2026-12-25 23:48",
+   "publishedAt": "2026-12-25T23:48:34+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假 - TechNews 科技新報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Ling-3.3-flash 對決 Claude Haiku 5.5：大規模應用下誰勝出 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50Y0VHUjQ3bXdibWdLX0QwbzVEY1Rfbk01S2xtcUw0bFVCTTdsbHJZMU56bHB0RHo0eWVuOWpUMXVZaUtMZ0JQVG16SDZ2WlM4dHhXRy1MMzk0YU1XSW1TTWZEbDlBN0xmY20wWjYzMzVvbXdHMkF5bEJpcw?oc=5",
+   "date": "2026-12-25 23:41",
+   "publishedAt": "2026-12-25T23:41:44+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Ling-3.3-flash 對決 Claude Haiku 5.5：大規模應用下誰勝出 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Ling-3.3-flash vs Mistral 5 Flash: Price and Licence - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFUEFEY1c4VXF0RXBVV2pqSm9oYkI4OEhFZjFMWnlHVjU4T0ItTHRZSmVEMmRJZ09LZzZOMllKbm15TEx2ZTI1VWEyemZJSEswQldjS3JlU3c0TDYzdFNWUE10dE1KZG1WTTdTc2FlS0tjdw?oc=5",
+   "date": "2026-12-25 23:39",
+   "publishedAt": "2026-12-25T23:39:23+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 13,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Ling-3.3-flash vs Mistral 5 Flash: Price and Licence - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "討論牆 | 外媒評選2026年度AI模型 Anthropic與OpenAI分奪編程與工具應用首選 - LINE TODAY",
+   "source": "LINE TODAY",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zM2F0MGNhWXcyM1A2bW83RXVldzRWMXpWdExrUTQ2SjFvcXhHandqWXBrMkctLVRHaDlZQUE2Nmx3U3gwS2R5X2xOcDVxU3VZVkZmRHRnQk1JSTAzdF9GdDZ2N1o?oc=5",
+   "date": "2026-12-25 23:31",
+   "publishedAt": "2026-12-25T23:31:13+08:00",
+   "summary": "",
+   "models": [],
    "tag": "產品發表",
    "camps": [
     "openai",
@@ -175,23 +962,204 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "Popular to-do app Things now works with ChatGPT and Claude",
-     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    "zh-TW": {
+     "title": "討論牆 | 外媒評選2026年度AI模型 Anthropic與OpenAI分奪編程與工具應用首選 - LINE TODAY",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "date": "2026-12-24 21:08",
-   "publishedAt": "2026-12-24T21:08:03+08:00",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
+   "title": "Former Google, DeepMind AI chief Wu Yonghui exits ByteDance weeks after CEO takes over seed unit - The News International",
+   "source": "The News International",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnI5UHBtNXBVTzY1VGhIV0hfeEpYUXhxbWVJWnpKbnlBSzdrTXpIT1lnaG5sREQ0RFJPaThpNFZBSXRSbV9kMm1namF2enpwSkpjRU1KQ1B0R3NwdkhWMGF5SkFhb2ppZFdHSW5ZUnZwSW4yN3p5Y1d3SUJYbkRTMEEtOVFFYWxCME95X1FFY1lMb25yOW5JckxueW05MC0zaEZIZUFUVTluU2JRUU1adEtJT1pzVzVRWGQzUURkMDljd3Q3SmJlVFZaQ18xbUExUU5R0gHPAUFVX3lxTE12Z1hhR056R1NBTThleGNNTTF2bWl1V3FHQldXX0ZSX3B3d3NHVHBlbE1zN2hybkwtSHlrRjdFbExSNXA3N2F5TmVxTnBKcWRUTHlDQzBJM0FEMTd4b1NmSGY0SW5JOXJsSlVqS3BJdGJlNGhjWE5ybDc0c0FvRzk2UHh3WGN3YnZSZXh6RlZLMkt0ZVRYOHltcGhzM29xTEQ2U2JqWk05djVnWkFfSU9VWTRaeVZhcmNDXzFjSVducnVrT2gwd2pqdHZLSzM4QQ?oc=5",
+   "date": "2026-12-25 23:05",
+   "publishedAt": "2026-12-25T23:05:00+08:00",
+   "summary": "",
    "models": [],
-   "tag": "政策",
+   "tag": "產品發表",
+   "camps": [
+    "google"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Former Google, DeepMind AI chief Wu Yonghui exits ByteDance weeks after CEO takes over seed unit - The News International",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI人工智能代理日前失控 生成中式風格遊戲世界用中文寫詩 - TVB",
+   "source": "TVB",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNazc1VkNHTXJHN1g1UEVkQlRGTUwyaWgyVE1aOHpoZE1kYS02MEl3bkJ5RmpWWEhReU40ZFp3LUlVUEVVSGh4TTkzR3JMcUFCeTFud1VWRDFUQW1EdHFobzlfclJzRlMydTd0b3FOY2IxRGp0eHdfb2xIMU8zdzlWZEQtaG0wbGpUbkFDV1NvM0VDRGN1U1lKd202STRZWU5iXzdYQWVNSHhidVhBc2tsVGZXU3JRNlpZRWJQWlVJNVQ0R2F6YkZGZGpNUUNHQmdZbm5UN3BtaGlBT09VblZwdFpOb0pFSXhMYXRrWlJkUzlRSWNyVFNqYmFzeUIta1RHczdmbE11SUJ0TUo3NlhiODFZaTFtQVlieHQ0M2l2czFxWXl3a0R0em1nUENuaDhabk9PRWMxQVJLZUJEYmNCN2xObGllbXB1Qnl3TUJrN25KRWF5TWEwX1ctdC1ERFh3SXQzbV9TNG5VaEVNcW1SQUwyZnBrczZqUEtj?oc=5",
+   "date": "2026-12-25 23:01",
+   "publishedAt": "2026-12-25T23:01:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI人工智能代理日前失控 生成中式風格遊戲世界用中文寫詩 - TVB",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 Scores 92.1% on DualEntry Accounting AI - shattered.io",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkNpeUJEdUNpOVlCTHBCZ3JYaG9vbWxkNnRubTJDd2tpaGFMVm1vZmZILUVBWEl4YTVzSU4zTGF3bE9YVG5DZ2NmTnFYZTZhOWp6UGZ5REpWM3gxLXRGRjJTZlFHMzJEUVNpTmROeWprRHdsUGpPUG9jWXQwbVlBX1kwYVlzU0FjN3dHdVdZeTYzMGxhVkRfckwxQWdpQQ?oc=5",
+   "date": "2026-12-25 22:47",
+   "publishedAt": "2026-12-25T22:47:34+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude Opus 5.6 Scores 92.1% on DualEntry Accounting AI - shattered.io",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Steam 逾50萬則評價研究曝光 近63%對生成式AI持負面態度 - GameApps.hk",
+   "source": "GameApps.hk",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcV84ei1Xc3hfNXpMWFEtYzc2THl0VFdWUDhBdW5naHY2QUF4SDdDSDR1b1FXV2hIWXhaSXdSMVdjV0RnSldtM1o2TFpZUnBYS3BTN0FBOTBlVnFOOTBxeTIwUHc0T0ZpNzM2d3JfVTRkdEdEWGVZTDBFdWNycV9UVlhhVW44YXdCMlJXdmljUDk?oc=5",
+   "date": "2026-12-25 22:46",
+   "publishedAt": "2026-12-25T22:46:25+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "研究",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Steam 逾50萬則評價研究曝光 近63%對生成式AI持負面態度 - GameApps.hk",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude API Models: Scan Your Repo in 12 Steps, 70 Min - shattered.io",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVKNGtJTllrdEVxTkh6TDRKVndxSG9ERU96dDVrRGx2VG1aRXI2T2tUMWJkdDVYMXY2bG1JZmx6MXJVM2tRbjdhVFBzdkVhZGhSM0s0NC12aWZBMGRJZTVETzJVWjVDeE1xd0k1Q2NBTkFBaDdFcEtvVXl4Z1NLUjlnNWg?oc=5",
+   "date": "2026-12-25 22:43",
+   "publishedAt": "2026-12-25T22:43:48+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Claude API Models: Scan Your Repo in 12 Steps, 70 Min - shattered.io",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "外媒評選2026年度AI模型 Anthropic與OpenAI分奪編程與工具應用首選 - 商傳媒 - SUN MEDIA",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQOC1xanZXLVRmOHdLaUsyVFFWTERydzRpWV8zVHNjZ2E2Rng2V011RElTRWt1NUFnVkh2R2hsYzhnTzdaT1M1NkdyamU2R1JGZVNrS2w2VGIzbHYyLThZek5OcHZWa09EeVo5alZyLWJSeFFaQ2dLVGwwa3J0OG41aUZzWmxXMWw0RXA5dWdCZmVlczZ3VU9EYjBHMHR4X0pJcVo1bDV4LS1ZNU1MQXVzbmcwNERZRFRPZG5DSWI5OVZ0VE9vdU1MZ1NVM1FIZUhiZFpYcXNpR1I1bU9hcFZOQzZuYVgxa0MxZXcxMURjMk01TkJxd2oySnRUS3RaMHJLemJPMTZNc1gzWjVQeHpMU0pUMGd5b1ZRUndwaXJxS3MxWl9CT08xdjJaRDdjYS1VQV9fVDRCR2RjWmViNTNXSUs5Z04tV1VEekkwOFY5RW9IcDNsN3FCWkdWZ2FQSXAyYks1ZTlLVmhjUzFZaEpkV1Itbw?oc=5",
+   "date": "2026-12-25 22:37",
+   "publishedAt": "2026-12-25T22:37:23+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 20,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 1,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "外媒評選2026年度AI模型 Anthropic與OpenAI分奪編程與工具應用首選 - 商傳媒 - SUN MEDIA",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "We've Used 2-3% Of The Compute Of Our Competitors And Achieved Similar Results: Mistral CEO Arthur Mensch - OfficeChai",
+   "source": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRzhHN1pJUXRvUW1jcURUU3lfX3pkUWlzUUxQdHlPMHFFOVF2UFNHaXRuMGFyMG9VSkF1c0hTdnBMX2FHUTlYalN6eFlCeHd3UTA4dlFLakE3QjNmSEk0dWxqWm1tcFJVVGtYczgtM2FKNlRUQUh6Q0d5NUdYWF9xcTJDRW8taXJuNnVIak10ZC1vV1FCX3Y0a3lfN2VwVkJidEFEVFpwazRNYVY5bzRObTBFbnYwdENjMDUzMVhwS1o3NGF1RVY5Ng?oc=5",
+   "date": "2026-12-25 22:34",
+   "publishedAt": "2026-12-25T22:34:46+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
    "camps": [
     "other"
    ],
@@ -207,112 +1175,27 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "
-    }
-   }
-  },
-  {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "date": "2026-12-24 18:50",
-   "publishedAt": "2026-12-24T18:50:37+08:00",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "openai"
-   ],
-   "press": false,
-   "heat": 11,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and"
-    }
-   }
-  },
-  {
-   "title": "AI is giving people an extreme case of future shock",
-   "source": "MIT Tech Review",
-   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "date": "2026-12-24 18:00",
-   "publishedAt": "2026-12-24T18:00:00+08:00",
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "anthropic"
-   ],
-   "press": false,
-   "heat": 11,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "AI is giving people an extreme case of future shock",
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau"
-    }
-   }
-  },
-  {
-   "title": "Donating Agent Skills to the Agentic AI Foundation",
-   "source": "Anthropic News",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "date": "2026-12-24 06:47",
-   "publishedAt": "2026-12-24T06:47:22.558797+08:00",
-   "summary": "",
-   "models": [],
-   "tag": "官方發布",
-   "camps": [
-    "other"
-   ],
-   "press": true,
-   "heat": 15,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 1,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Donating Agent Skills to the Agentic AI Foundation",
+     "title": "We've Used 2-3% Of The Compute Of Our Competitors And Achieved Similar Results: Mistral CEO Arthur Mensch - OfficeChai",
      "summary": ""
     }
    }
   },
   {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "date": "2026-12-24 06:19",
-   "publishedAt": "2026-12-24T06:19:38+08:00",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "models": [],
-   "tag": "安全",
+   "title": "ChatGPT Mac App Not Working? How to Fix It (2026) - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PdmpQYzNLTVpNWGJra0V1akFsckY5NTh5N1dXakM5dWpVeDZTenhwUjVsRk1xUE1VeWdQS0JTMlhrcGJiWlVFTjJsX2xwMTZSU190dVBR?oc=5",
+   "date": "2026-12-25 22:12",
+   "publishedAt": "2026-12-25T22:12:25+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
    "camps": [
     "openai"
    ],
    "press": false,
-   "heat": 7,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -323,25 +1206,58 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+     "title": "ChatGPT Mac App Not Working? How to Fix It (2026) - Fello AI",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "date": "2026-12-24 02:51",
-   "publishedAt": "2026-12-24T02:51:10+08:00",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
-   "models": [],
-   "tag": "研究",
+   "title": "OpenAI adds stereo sound to paid ChatGPT and Codex - Observatorio Blockchain",
+   "source": "Observatorio Blockchain",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTZZRy01QXFXcGVQSTNaa3BZSW1MVk5yMlVnenBkUDdMdkdObDh3cEtCNVlVc0dDZnNqSEJISFdxTDlWTnJJdlVtOTFLSmRnRlJwMkJfLW1pV1BLZnlCRGtOMUZ4TkhUcm5MODZsaDJCaGRha3M4b25aemhzRWFmQjNuc3ItY0JGS3c?oc=5",
+   "date": "2026-12-25 22:00",
+   "publishedAt": "2026-12-25T22:00:00+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI adds stereo sound to paid ChatGPT and Codex - Observatorio Blockchain",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5",
+   "date": "2026-12-25 21:35",
+   "publishedAt": "2026-12-25T21:35:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "商業",
    "camps": [
     "anthropic"
    ],
    "press": false,
-   "heat": 6,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -352,54 +1268,27 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f"
+     "title": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts - BigGo Finance",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "date": "2026-12-24 02:12",
-   "publishedAt": "2026-12-24T02:12:10+08:00",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "models": [],
-   "tag": "商業",
-   "camps": [
-    "other"
+   "title": "Mistral AI Launches Dedicated Science Unit to Challenge Rivals - n24.com.tr",
+   "source": "n24.com.tr",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1drbWtHNDQ1cnlsYkxpY0Fxam1QSDBHeTJxbDlJV2VFWXVCaXBVN2ZYdTlDcE81ckdRNm9UYUhIcGl1eU50ZEwxQy1VdmR1b2dVNXV5ODM1SHBkUkVzVjREM2pPNkZLUHpybXdWV3g0Sy1VcHBFQkcxS2gwaUFBVXduY0lRQVc4QThMUGpTRlNtUkM0SlkwTmZiTFl1Vks5?oc=5",
+   "date": "2026-12-25 21:33",
+   "publishedAt": "2026-12-25T21:33:13+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
    ],
-   "press": false,
-   "heat": 6,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-    }
-   }
-  },
-  {
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "date": "2026-12-24 00:43",
-   "publishedAt": "2026-12-24T00:43:29+08:00",
-   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "models": [],
    "tag": "產品發表",
    "camps": [
     "other"
    ],
    "press": false,
-   "heat": 6,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -410,25 +1299,25 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-     "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+     "title": "Mistral AI Launches Dedicated Science Unit to Challenge Rivals - n24.com.tr",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "date": "2026-12-24 00:07",
-   "publishedAt": "2026-12-24T00:07:21+08:00",
-   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+   "title": "Google推新資安AI模型 修補漏洞成本砍半 - 民生電子報",
+   "source": "民生電子報",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HUGdiUzZPOWI1Vndua2dCaFo5Q3BEZjE0bnE5SWdKRVhKOGRjOTFjQ2Q1eGpjQkNEc1dBY282emNzMXl1?oc=5",
+   "date": "2026-12-25 21:28",
+   "publishedAt": "2026-12-25T21:28:35+08:00",
+   "summary": "",
    "models": [],
    "tag": "安全",
    "camps": [
-    "anthropic"
+    "google"
    ],
    "press": false,
-   "heat": 5,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -436,21 +1325,21 @@
    "also": [],
    "lines": [],
    "score": null,
-   "lang": "en",
+   "lang": "zh",
    "i18n": {
-    "en": {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear"
+    "zh-TW": {
+     "title": "Google推新資安AI模型 修補漏洞成本砍半 - 民生電子報",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Claude is refusing to do a ton of math now",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "date": "2026-12-23 23:13",
-   "publishedAt": "2026-12-23T23:13:22+08:00",
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt",
+   "title": "Anthropic files patent applications on 8 Claude biology ideas - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSzRYSVcwQUJabk1JYlN0SHRXRkdFTjVSdlVDb1ZpSWlHSWRvNVAxay1lV3ZlYk9VNWJLUGkxUy10QVhYSm5jZGxBNTFGa3Qyc0M3OXVSYTJqc0xEZEVJNnRrTW54eTBVaXhJTlFxQVN6SUVreTNDSS1panRrdHd6eWc3SlFfMmdaRm1MMS1UdjVQVUFaV1Fr?oc=5",
+   "date": "2026-12-25 21:24",
+   "publishedAt": "2026-12-25T21:24:14+08:00",
+   "summary": "",
    "models": [
     "Claude"
    ],
@@ -459,7 +1348,7 @@
     "anthropic"
    ],
    "press": false,
-   "heat": 5,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -470,25 +1359,27 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Claude is refusing to do a ton of math now",
-     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt"
+     "title": "Anthropic files patent applications on 8 Claude biology ideas - Pasquale Pillitteri",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Friend’s AI pendant is now $999 per month",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "date": "2026-12-23 22:03",
-   "publishedAt": "2026-12-23T22:03:21+08:00",
-   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett",
-   "models": [],
+   "title": "Why Is ChatGPT So Slow? Causes and 8 Fixes That Actually Work - Fello AI",
+   "source": "Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kUzF5Y1otenY2cW1wLXBHRmJHRElBbkJDNlVVT1RsdWtBUE92YkxHMkhvLVdIbFphekFjMEJ6RUQxbUdSa3BoNEI2SGx2a0pwWTRWUWtB?oc=5",
+   "date": "2026-12-25 21:06",
+   "publishedAt": "2026-12-25T21:06:25+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
    "tag": "產品發表",
    "camps": [
-    "other"
+    "openai"
    ],
    "press": false,
-   "heat": 5,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -499,25 +1390,27 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "Friend’s AI pendant is now $999 per month",
-     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett"
+     "title": "Why Is ChatGPT So Slow? Causes and 8 Fixes That Actually Work - Fello AI",
+     "summary": ""
     }
    }
   },
   {
-   "title": "This $99 phone has a vibe-codable OS",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "date": "2026-12-23 18:39",
-   "publishedAt": "2026-12-23T18:39:56+08:00",
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to ",
-   "models": [],
+   "title": "Ling-3.3-flash 對比 Gemini 3.8 Flash：已棄用 vs 開放 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT1VabWJHX1pzcnpvT2stRVRGX1VKZC14Z21hTndwV3RSaTBOVnU2eGNNU0tOQXhlOHlhOUlsZHhLalNYQUk0eXo4WDU1dXE0RXhDa2hvQzdndlFLTHFkNENJb2RreXZEeExsLWVWUmR4dFJ3NFRrWEZuMA?oc=5",
+   "date": "2026-12-25 21:01",
+   "publishedAt": "2026-12-25T21:01:21+08:00",
+   "summary": "",
+   "models": [
+    "Gemini"
+   ],
    "tag": "產品發表",
    "camps": [
-    "other"
+    "google"
    ],
    "press": false,
-   "heat": 4,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -528,54 +1421,58 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "This $99 phone has a vibe-codable OS",
-     "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to "
+     "title": "Ling-3.3-flash 對比 Gemini 3.8 Flash：已棄用 vs 開放 - OrcaRouter",
+     "summary": ""
     }
    }
   },
   {
-   "title": "Animating worlds",
-   "source": "OpenAI Blog",
-   "url": "https://openai.com/index/animating-worlds",
-   "date": "2026-12-23 08:00",
-   "publishedAt": "2026-12-23T08:00:00+08:00",
-   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "models": [],
-   "tag": "產品發表",
-   "camps": [
-    "other"
-   ],
-   "press": false,
-   "heat": 0,
-   "image": "",
-   "views": 0,
-   "comments": 0,
-   "dupes": 0,
-   "also": [],
-   "lines": [],
-   "score": null,
-   "lang": "en",
-   "i18n": {
-    "en": {
-     "title": "Animating worlds",
-     "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    }
-   }
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "source": "OpenAI Blog",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "date": "2026-12-23 08:00",
-   "publishedAt": "2026-12-23T08:00:00+08:00",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "title": "OpenAI重啟脫序AI模型 曾自辦婚禮還產下「數位女兒」 - 民生電子報",
+   "source": "民生電子報",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9LMmxkbE56elpSejd3UGpFb2xEd0xZVHJYWVU1NmQxQTk1UWhCM1ZyRGlST0FwRVlnLVVwMDU2VDFOWnpZ?oc=5",
+   "date": "2026-12-25 20:17",
+   "publishedAt": "2026-12-25T20:17:33+08:00",
+   "summary": "",
    "models": [],
    "tag": "產品發表",
    "camps": [
     "openai"
    ],
    "press": false,
-   "heat": 0,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "OpenAI重啟脫序AI模型 曾自辦婚禮還產下「數位女兒」 - 民生電子報",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 in GitHub Copilot is off by default - OpenTools",
+   "source": "OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2pnaGJfNklIU1RLZ1dMX3lOYVpYZEdNcElsQWpZd1BXdHZEVzhRazhaMU1aT0tVVFU0NFpVNHBaLTd2eEpJZnpiNXVDN2hzMVZQMFY1RzRfTjNfcVVHM0xQazFTWmZ1SVhmcjlxM2s4OEx2UGhxNGZJTjJ0TklZZDRyX1FwM0VXRThfejNnNERWUQ?oc=5",
+   "date": "2026-12-25 20:17",
+   "publishedAt": "2026-12-25T20:17:12+08:00",
+   "summary": "",
+   "models": [
+    "Claude",
+    "Copilot"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic",
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
    "image": "",
    "views": 0,
    "comments": 0,
@@ -586,8 +1483,370 @@
    "lang": "en",
    "i18n": {
     "en": {
-     "title": "A Sonnet for Another Machine",
-     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+     "title": "Claude Opus 5.6 in GitHub Copilot is off by default - OpenTools",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Eightco Holdings 聚焦 OpenAI ：AI 應用日益普及研發投資預計達2120 億美元| 美國財經| 財經 | 世界新聞網 - 世界新聞網",
+   "source": "世界新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3TUlpUmpxZTJkQXZEYzFIdk9naGd1cWc0cWZ5NlNJUS1XRFdrQVZDY2hjdFlBQ3dTQ1BNQzBFaGpQY3hFd0ZZel9YRzZOTFZFSHZEM0s0TmNtY1NuOWRFWF9wS1lFRWs?oc=5",
+   "date": "2026-12-25 20:15",
+   "publishedAt": "2026-12-25T20:15:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "商業",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Eightco Holdings 聚焦 OpenAI ：AI 應用日益普及研發投資預計達2120 億美元| 美國財經| 財經 | 世界新聞網 - 世界新聞網",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Stanford Researcher Says Claude Opus Silently Removed Protein Sequences From His Model's Training Data Over Biosafety Concerns - OfficeChai",
+   "source": "OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1dSQ2RXRDFocG8zUmRvZm1aTmx5czAxa0llYmlSYmpWcVVGMmFYVXpnNjBMUlFidGxRRXNlSGJXY2pUc1JKSG1xYUFtdFo5Vm9nSHJwZml3aktYU1ZUbEttM1M1VDItX2gtTGZ4UDl0Q1B5NmZJb0FjUElSUkxreGVRX3RYWmtDLUtRYmpnZUdhNjRxTkxHQmhmMUc2LWZVLUROcllCcll6UXZGc0plNmlxRUFUYnZBXzgzRWp5ZEFNVVZqeURhUWIyUUR6TF9fa043WEdmajhfd2RST2xvOFJlV2RCOFE?oc=5",
+   "date": "2026-12-25 20:12",
+   "publishedAt": "2026-12-25T20:12:32+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "安全",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Stanford Researcher Says Claude Opus Silently Removed Protein Sequences From His Model's Training Data Over Biosafety Concerns - OfficeChai",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "AI race, record investments, security concerns shape global tech sector in 2026 - US Muslims",
+   "source": "US Muslims",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTJFaW5oR2RMSWRSTWh6MXMtWWVaZF9pd0FWQzJ3b3VrU2NVMWN2Y0RiLUhUZ1EzNUx4Y3RHTWFGNUE1QklUUmNaZC1mcjNjTDZHRUQwdExhU2pUTzhKTFNYSXhwWFduV2Q3YzEwNjlFNXBPZE1DX2h2YTNreG8zbEhkOUpkTmxiUkV4Nm1PNlNXUXVTd28xdTFpVXpfN2R3TWFzYTRfOENtUHlzZDVsekZRNUd0d9IBxgFBVV95cUxOTFJCN2o0U3BVdjJHMFNYbWVsM2RYLW4tcEpKaGhqdzVkRjRXQnlCMW9iYkktOWgwZXVUeWN2TThUc1dNUHB1bThDcWxJSE1ad3g1a0Z4emFkZ1VCWHJ4SnljQmpGdTE0YWJDaVZhOXktVmJpMng3S0x0TkdOTnJWWERPYkkyQXFhdWItX0lmZUxmX0hHWnczVkVyaC1xdGd0cTI4SVNFMkxqZHNKNVQ0U1hkMFZHYlRYY0FXamtxMzVLTmlwNFE?oc=5",
+   "date": "2026-12-25 20:11",
+   "publishedAt": "2026-12-25T20:11:58+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "AI race, record investments, security concerns shape global tech sector in 2026 - US Muslims",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "OpenAI gives ChatGPT and Codex a sound crew - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGaDhVdW5paDJvanBJaF9DRm12N3RkUy1fbnJlZlJEWGZGRDRtOVRqTm9rTi1jbVlzT25fd25IRlVzUQ?oc=5",
+   "date": "2026-12-25 20:09",
+   "publishedAt": "2026-12-25T20:09:32+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "OpenAI gives ChatGPT and Codex a sound crew - Digg",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Mistral Discovery AI Science Team - App Developer Magazine",
+   "source": "App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41VjhMUjdWYVVid2VycUhYZzRWRWpMN2ZXUlFZU282SlljUURpbDZiQTJJbXItaXlidnN4WVZkWUJjMy1Ga0pvRFZjSno0cjBKYkxJc3ljRmdCQVh1M19yWWRiSE1WbkttcmlNNms5M29HLXBoNmc?oc=5",
+   "date": "2026-12-25 20:00",
+   "publishedAt": "2026-12-25T20:00:07+08:00",
+   "summary": "",
+   "models": [
+    "Mistral"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "other"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Mistral Discovery AI Science Team - App Developer Magazine",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Which DeepSeek? A benchmark critique runs into conflicting version labels - Digg",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLSDZoOUFCOWlUV2x4UUpHQkZodk05V0swamk2aHNEdTJ6NFp0b3Zad0NRcGlmdklBREtFSXBBckxWdw?oc=5",
+   "date": "2026-12-25 19:55",
+   "publishedAt": "2026-12-25T19:55:44+08:00",
+   "summary": "",
+   "models": [
+    "DeepSeek"
+   ],
+   "tag": "研究",
+   "camps": [
+    "cn"
+   ],
+   "press": false,
+   "heat": 12,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Which DeepSeek? A benchmark critique runs into conflicting version labels - Digg",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Anthropic Faces Claude Cancellations Over Opus 5.6 Research Limits - ClashReport",
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXy1BcUwtOGFUNUUwY3pETFI1c2dzS3AtcTFJX2V3dDNTQWIwSmU2T0xlU2pZTXpjUUZjMEl3b2FSOW4xQUU0bFZjaWV6SmNtcUJyVy1jVHN1MzRRZVhLdU4tNlotVUo2ZEFmYXF0Tmp1TjRVekJadW45eDVLWHhEQnl0VDI2UGl6czZuYndaY2JlUGUwVU85VEF4SlhaTHZsNWM4aF9PNGxyOExqbE15MFFtdG8zV2pwd2hpVHZFVHo?oc=5",
+   "date": "2026-12-25 19:45",
+   "publishedAt": "2026-12-25T19:45:00+08:00",
+   "summary": "",
+   "models": [
+    "Claude"
+   ],
+   "tag": "研究",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Anthropic Faces Claude Cancellations Over Opus 5.6 Research Limits - ClashReport",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "India ChatGPT’s largest market by weekly users: OpenAI - DD India",
+   "source": "DD India",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0Z5ZE9PX3dOSU5tNGxPeWxKbWtCek5lU01QUkhWY19PYUpvUGRQRG9lVHVpY0dFbmlreGFRX1FOVi1Ya1FESHJoWTFKeVF3VDN1MzZ4UkFUTXcwb25CSVIzWnJkdXlWN2V1WXlVT2ZRQ3NiQUJCelRyc3lVOVY4Vy1zWHE4Y0dOV3lr?oc=5",
+   "date": "2026-12-25 19:44",
+   "publishedAt": "2026-12-25T19:44:10+08:00",
+   "summary": "",
+   "models": [
+    "ChatGPT"
+   ],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "India ChatGPT’s largest market by weekly users: OpenAI - DD India",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Agent V 對上 GPT-Ada 於 MI355X：Inferact 的初步主張 - OrcaRouter",
+   "source": "OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DNHlCek9wd2l6WmVlYy1wOTFmd25SSTVIUW1GLTBwRmRvdHFHOVduSzZMemN4QmpuSHVablM3YjhodlF5SjNHaFJYM1JrTmhBTGxXUmphdU9GX1V2OWU0YWpMOFhGMUI2R0h6cVVVRGFDRnNpMVMzeEZISXk3YWc?oc=5",
+   "date": "2026-12-25 19:41",
+   "publishedAt": "2026-12-25T19:41:04+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "Agent V 對上 GPT-Ada 於 MI355X：Inferact 的初步主張 - OrcaRouter",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "花旗-Anthropic(ANT.US)-企業智能龍頭-首次覆蓋摘要| 美股 - 鉅亨號",
+   "source": "鉅亨號",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KNzgxdGxkT0pCSC1fd3pYVE9MQWJPSDRHeGJnNUd3MWU2ZHhyNjVBVEpUaUpCT3Q1cUQweFN6Sm9Cc1Z2cW82bA?oc=5",
+   "date": "2026-12-25 19:40",
+   "publishedAt": "2026-12-25T19:40:00+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "anthropic"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "zh",
+   "i18n": {
+    "zh-TW": {
+     "title": "花旗-Anthropic(ANT.US)-企業智能龍頭-首次覆蓋摘要| 美股 - 鉅亨號",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Amazon discute possíveis parcerias com a Meta e a OpenAI para permitir que agentes de IA recomendem produtos de seu catálogo - FT - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aZUFMRVFManlKd2VzNTdkWkFDQ0xIWnd5eDR2QkdKS1Q5THJkdVJZTHpqZ2VqbHk4WmVjX2xDc19EY0N6b0M1M0dncHdpdnFvWEJPZjMtTDhYbWVTNXJGVmRScXFITzg3cmFwQ01nbDVyWHJPc3g4?oc=5",
+   "date": "2026-12-25 19:07",
+   "publishedAt": "2026-12-25T19:07:36+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon discute possíveis parcerias com a Meta e a OpenAI para permitir que agentes de IA recomendem produtos de seu catálogo - FT - TradingView",
+     "summary": ""
+    }
+   }
+  },
+  {
+   "title": "Amazon valuta possibili collaborazioni con Meta e OpenAI per permettere agli agenti di intelligenza artificiale di consigliare prodotti dal suo catalogo - FT - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5abE1Bd19ocGJXUlI0c3Q4SnRYdHM4U21OZXVEczczVlZ3XzJpVGJqdHFfV3o5akRUMVE2QzR1SWNOclpwMFNVTUJpV0dScnBIZ2tEM21jMFRlV281dFlSdDhUd09xQk42YVN0VElkUGNDTkVsUVNV?oc=5",
+   "date": "2026-12-25 19:07",
+   "publishedAt": "2026-12-25T19:07:34+08:00",
+   "summary": "",
+   "models": [],
+   "tag": "產品發表",
+   "camps": [
+    "openai",
+    "other"
+   ],
+   "press": false,
+   "heat": 11,
+   "image": "",
+   "views": 0,
+   "comments": 0,
+   "dupes": 0,
+   "also": [],
+   "lines": [],
+   "score": null,
+   "lang": "en",
+   "i18n": {
+    "en": {
+     "title": "Amazon valuta possibili collaborazioni con Meta e OpenAI per permettere agli agenti di intelligenza artificiale di consigliare prodotti dal suo catalogo - FT - TradingView",
+     "summary": ""
     }
    }
   }
